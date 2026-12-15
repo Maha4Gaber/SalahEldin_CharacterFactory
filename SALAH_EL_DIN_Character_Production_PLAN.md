@@ -461,6 +461,11 @@ Character categories:
 8. Never overwrite approved assets.
 9. Never delete or mass-modify files without explicit approval.
 10. Use Windows-compatible instructions and paths.
+11. Use a full-body, straight-on front view for single-image Meshy input. The
+    character must face the camera; do not use a profile or three-quarter view.
+12. Save Meshy input images in `meshy/input_images/<CHARACTER_ID>/` and keep
+    historical source images in the character's asset-specific `references/`
+    folder. AI-generated concept images are not historical evidence.
 
 ## COPILOT RESPONSIBILITIES
 

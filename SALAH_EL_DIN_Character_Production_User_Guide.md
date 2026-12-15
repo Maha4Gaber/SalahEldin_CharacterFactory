@@ -79,12 +79,24 @@ approval_status: Not Approved
 ## مواصفات الصورة المناسبة
 
 1.  الشخصية كاملة من الرأس إلى القدمين.
-2.  خلفية بسيطة.
-3.  الجسم واضح وغير محجوب.
-4.  الذراعان بعيدتان قليلًا عن الجسم.
-5.  لا توجد أجزاء مقصوصة.
-6.  الإضاءة متوازنة.
-7.  الملابس والمعدات واضحة.
+2.  مواجهة مباشرة للكاميرا من الأمام؛ لا تستخدمي زاوية جانبية أو ثلاثة أرباع.
+3.  خلفية بسيطة.
+4.  الجسم واضح وغير محجوب.
+5.  الذراعان بعيدتان قليلًا عن الجسم.
+6.  لا توجد أجزاء مقصوصة.
+7.  الإضاءة متوازنة.
+8.  الملابس والمعدات واضحة.
+
+احفظي صور المصادر التاريخية في مجلد المراجع الخاص بالشخصية:
+
+`characters/<nation>/<period>/<CHARACTER_NAME>/references/`
+
+احفظي صورة الإدخال المستخدمة في Meshy داخل مجلد خاص بالشخصية:
+
+`meshy/input_images/<CHARACTER_ID>/<CHARACTER_ID>_REFERENCE_FRONT_vNNN.png`
+
+استخدمي صورة أمامية كاملة تواجه الكاميرا مباشرة. الصورة المولدة بالذكاء
+الاصطناعي مدخل للنمذجة فقط وليست مرجعًا تاريخيًا.
 
 ## صورة واحدة أم أكثر؟
 
@@ -112,13 +124,14 @@ Rank: [RANK OR UNKNOWN]
 
 Visual requirements:
 - Full body visible from head to boots.
+- Straight-on front view, with the character facing the camera.
 - Neutral A-pose.
-- Front three-quarter view.
 - Plain neutral background.
 - Even studio lighting.
 - Realistic human anatomy.
 - Natural clothing fit.
 - Clear separation between clothing and equipment.
+- Do not use a profile or three-quarter view.
 
 Historical constraints:
 - Do not invent insignia, badges, medals, flags, text, or equipment.
@@ -203,7 +216,10 @@ This image is a modeling concept reference only, not a historically verified doc
 
 اسم الملف:
 
-`EGY_1948_INFANTRY_PRIVATE_A01_MESHY_v001.glb`
+`<CHARACTER_ID>_MESHY_v001.glb`
+
+احفظي ملف Meshy الأصلي في `meshy/generations/`. هذا ملف توليد وسيط، وليس
+تصدير اللعبة المعتمد.
 
 ------------------------------------------------------------------------
 
@@ -637,9 +653,12 @@ Never automatically mark the asset Approved.
 7.  صدّري إلى مجلد `exports/glb/`.
 8.  لا تكتبي فوق إصدار سابق.
 
+ملف Meshy الأصلي يبقى في `meshy/generations/`، أما ملف GLB الذي تمت مراجعته
+ومعالجته للتسليم فيحفظ في `exports/glb/`.
+
 اسم الملف:
 
-`EGY_1948_INFANTRY_PRIVATE_A01_v001.glb`
+`<CHARACTER_ID>_v001.glb`
 
 ------------------------------------------------------------------------
 
@@ -731,15 +750,19 @@ Next Action:
 characters/
 └── egyptian/
     └── 1948/
-        └── infantry_private_A01/
+        └── EGY_1948_INFANTRY_SOLDIER_A01/
             ├── references/
             ├── specification/
-            ├── meshy/
-            ├── blender/
-            ├── textures/
-            ├── exports/
             └── reports/
+
+meshy/input_images/EGY_1948_INFANTRY_SOLDIER_A01/
+meshy/generations/
+exports/glb/
 ```
+
+Store the Meshy input image in the named subfolder under `meshy/input_images/`.
+Keep the raw generated GLB in `meshy/generations/` and the reviewed game export
+in `exports/glb/`, using the matching character ID and version in filenames.
 
 لا تضعي كل الشخصيات في مجلد واحد دون تنظيم.
 

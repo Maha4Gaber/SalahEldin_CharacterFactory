@@ -4,6 +4,16 @@ This file is the index for reusable prompts. The full prompt text and execution
 safety requirements remain in the project user guide to avoid maintaining
 duplicate copies.
 
+## Reference image rule
+
+- Use a full-body, straight-on front view for single-image Meshy input. The
+  character must face the camera; do not use a profile or three-quarter view.
+- Save each Meshy input image in `meshy/input_images/<CHARACTER_ID>/` using
+  `<CHARACTER_ID>_REFERENCE_FRONT_vNNN.png`.
+- Keep historical source images separate in the character's `references/`
+  folder; generated concept images are not historical evidence.
+- AI-generated concept images are modeling inputs, not historical evidence.
+
 ## Meshy prompts
 
 See section 5, **Meshy AI Prompt Library**, in

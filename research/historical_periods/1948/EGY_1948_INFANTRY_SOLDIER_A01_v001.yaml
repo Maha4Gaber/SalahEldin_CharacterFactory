@@ -1,0 +1,33 @@
+asset_id: EGY_1948_INFANTRY_SOLDIER_A01_v001
+period: "1948"
+nation_or_force: Egyptian
+role: Infantry soldier
+rank: UNKNOWN
+body_type: Pending
+uniform_reference_status: Probable
+headgear_status: Probable
+footwear_status: Pending
+equipment_status: Unverified
+insignia_status: Unverified
+visual_style: Optimized Realism
+pose: A-pose
+target_engine: Three.js
+target_format: GLB
+reference_ids:
+  - REF-1948-001
+  - REF-1948-002
+  - REF-1948-003
+approval_status: Not Approved
+research_notes:
+  - "This is a research draft, not an approved historical design."
+  - "Owner-approved scope: check clothing for this first prototype only; do not verify other characters in this step."
+  - "A secondary web transcription attributes a 1948-49 Egyptian infantry clothing plate to Osprey MAA 128 and describes a light-khaki one-piece twill jacket and commonly used khaki beret. Treat these details as Probable until checked against the original plate."
+  - "Footwear is still Pending because the consulted lead does not establish it."
+  - "Rank, equipment, and insignia are outside this clothing-only check and remain Unverified."
+  - "The book is a bibliographic lead; its relevant pages have not yet been reviewed."
+  - "The photograph record is a lead; confirm provenance, inspect the original, and assess visible details before using it as evidence."
+  - "Do not infer rank, insignia, equipment, or unit from these leads alone."
+next_actions:
+  - "Consult the relevant Egyptian Army section and plates in REF-1948-001; record page numbers and specific claims."
+  - "Compare the clothing summary in REF-1948-003 with the original Osprey plate and note any differences."
+  - "Use REF-1948-002 and the Government Press Office archive only to corroborate clothing details that are actually visible."

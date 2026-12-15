@@ -40,6 +40,12 @@ the represented periods.
 8. Use Windows-compatible instructions and paths.
 9. Show scripts and explain their effects before execution.
 10. Never mark an asset Approved; that decision belongs to the project owner.
+11. Use a full-body, straight-on front view for single-image Meshy input. The
+    character must face the camera; do not use a profile or three-quarter view.
+12. Save each Meshy input image in `meshy/input_images/<CHARACTER_ID>/`.
+    Keep historical source images in the character's asset-specific
+    `references/` folder. AI-generated concept images are modeling inputs,
+    not historical evidence.
 
 ## Production phases
 
