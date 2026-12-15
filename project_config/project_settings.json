@@ -1,0 +1,26 @@
+{
+  "project_name": "SALAH EL-DIN: THE UNTOLD GENERATION",
+  "production_system": "Hybrid Production",
+  "visual_style": "Optimized Realism",
+  "historical_timeline": {
+    "start_year": 1948,
+    "end_year": 2011
+  },
+  "target_engine": "Three.js",
+  "primary_delivery_format": "GLB",
+  "tools": {
+    "dcc": "Blender",
+    "ai_3d_generation": "Meshy AI",
+    "code_editor": "Visual Studio Code",
+    "blender_executable_path": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe"
+  },
+  "specialized_ai_tools_monthly_budget_usd": {
+    "minimum": 20,
+    "maximum": 30
+  },
+  "safety": {
+    "preserve_source_assets": true,
+    "require_script_review_before_execution": true,
+    "require_owner_approval_for_asset_approval": true
+  }
+}

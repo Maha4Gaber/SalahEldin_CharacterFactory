@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Character Production Specification",
+  "description": "Historical and technical metadata for a character asset.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "asset_id": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}_[A-Z0-9]+(?:_[A-Z0-9]+)*_v[0-9]{3}$"
+    },
+    "period": {
+      "type": "string",
+      "description": "Historical year or period label, for example 1948 or 1979_1989."
+    },
+    "nation_or_force": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "rank": {
+      "type": "string",
+      "description": "Use UNKNOWN when the rank is not established by references."
+    },
+    "body_type": {
+      "type": "string"
+    },
+    "uniform_reference_status": {
+      "$ref": "#/$defs/referenceStatus"
+    },
+    "headgear_status": {
+      "$ref": "#/$defs/referenceStatus"
+    },
+    "footwear_status": {
+      "$ref": "#/$defs/referenceStatus"
+    },
+    "equipment_status": {
+      "$ref": "#/$defs/referenceStatus"
+    },
+    "insignia_status": {
+      "$ref": "#/$defs/referenceStatus"
+    },
+    "visual_style": {
+      "const": "Optimized Realism"
+    },
+    "pose": {
+      "type": "string"
+    },
+    "target_engine": {
+      "const": "Three.js"
+    },
+    "target_format": {
+      "const": "GLB"
+    },
+    "reference_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "approval_status": {
+      "enum": [
+        "Not Approved",
+        "Draft",
+        "Under Review",
+        "Needs Fixes",
+        "Approved",
+        "Rejected"
+      ]
+    }
+  },
+  "required": [
+    "asset_id",
+    "period",
+    "nation_or_force",
+    "role",
+    "rank",
+    "visual_style",
+    "pose",
+    "target_engine",
+    "target_format",
+    "reference_ids",
+    "approval_status"
+  ],
+  "$defs": {
+    "referenceStatus": {
+      "enum": [
+        "Verified",
+        "Probable",
+        "Unverified",
+        "Pending"
+      ]
+    }
+  }
+}
