@@ -19,6 +19,159 @@
       "version": "v002",
       "sha256": "50c609553ca0341c26055a3d6e4f81e93cbc182e44b2fd644055d7bca4043d7a",
       "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1948_INFANTRY_OFFICER_A01",
+      "character_name": "Infantry officer — 1948",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1948_INFANTRY_OFFICER_A01/Reference/EGY_1948_INFANTRY_OFFICER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "85e67178251e77ebc1803625a3db32c5b9e9e9c41d4aa06840dcc47a5dee7306",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1956_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1956",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1956_INFANTRY_SOLDIER_A01/Reference/EGY_1956_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "23a3fb602690c47cd6ec0143d2f5ae6e12f3fb52843c2bab28a32256a22bfe43",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1956_ARMORED_TANK_CREW_A01",
+      "character_name": "Armored vehicle crew — 1956",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1956_ARMORED_TANK_CREW_A01/Reference/EGY_1956_ARMORED_TANK_CREW_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "204f875c632ebf9f48c32e4b464dee06fc6083d82466cc9a1d2d8d7caa05b1c2",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1956_ARTILLERY_CREW_A01",
+      "character_name": "Artillery crew — 1956",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1956_ARTILLERY_CREW_A01/Reference/EGY_1956_ARTILLERY_CREW_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "b709471739933574630b4cad599f949c535691c7dd837447e5c5ac703cb7790c",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1967_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1967",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1967_INFANTRY_SOLDIER_A01/Reference/EGY_1967_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "d919fc54c373632a51e78f251e86f19bbce1aa5fd23c426e4249877a60ebc722",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1967_ARMORED_TANK_CREW_A01",
+      "character_name": "Armored vehicle crew — 1967",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1967_ARMORED_TANK_CREW_A01/Reference/EGY_1967_ARMORED_TANK_CREW_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "d8027e0c11202cb5d9d8a6f5ad42b6fa71336ef8ef479d130502b93808fb2c58",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1973_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1973_INFANTRY_SOLDIER_A01/Reference/EGY_1973_INFANTRY_SOLDIER_A01_REFERENCE_v002.png",
+      "version": "v002",
+      "sha256": "41378a875e0c78b6aaf6106449b08ac8ba20630b24c2060c293cedc03f8526cf",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1973_INFANTRY_OFFICER_A01",
+      "character_name": "Infantry officer — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1973_INFANTRY_OFFICER_A01/Reference/EGY_1973_INFANTRY_OFFICER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "268ca820c2ec709b51fc229d8639e588eeadcccf8e2e0c989544b8adfaa18426",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1973_ARMORED_TANK_CREW_A01",
+      "character_name": "Armored vehicle crew — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1973_ARMORED_TANK_CREW_A01/Reference/EGY_1973_ARMORED_TANK_CREW_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "bdacc88f9faf1a4ac11760168313c6210d758064a20d75b1146b673ab79514ed",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1973_ARTILLERY_CREW_A01",
+      "character_name": "Artillery crew — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1973_ARTILLERY_CREW_A01/Reference/EGY_1973_ARTILLERY_CREW_A01_REFERENCE_v002.png",
+      "version": "v002",
+      "sha256": "d443e58b47ed29f6353e97c7004526fa711ecebab63f35e15cb65ce9fdf24503",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1973_FIELD_MEDIC_A01",
+      "character_name": "Military medical personnel — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1973_FIELD_MEDIC_A01/Reference/EGY_1973_FIELD_MEDIC_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "98f7b14301e7216e6ecc1b258074f6f52621d14105b741f0c50726c783f8bea4",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1973_SIGNAL_OPERATOR_A01",
+      "character_name": "Military communications personnel — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1973_SIGNAL_OPERATOR_A01/Reference/EGY_1973_SIGNAL_OPERATOR_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "d1b1c0801792a1e34ca6633b0ae175bd65b3e38226152c9541a281444833a849",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1973_FIELD_ENGINEER_A01",
+      "character_name": "Military engineer — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1973_FIELD_ENGINEER_A01/Reference/EGY_1973_FIELD_ENGINEER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "7ff6001f1ae9b1be6142fb716f48174cc21f42edc1b67c25ee8bf25cf3755b44",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1973_AIR_DEFENSE_CREW_A01",
+      "character_name": "Air-defense crew — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1973_AIR_DEFENSE_CREW_A01/Reference/EGY_1973_AIR_DEFENSE_CREW_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "3c1e2586159b6c6a32a8b8bd83e2194237630f1400217afb6bb029fa1ce4fac7",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1979_1989",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1979_1989_INFANTRY_SOLDIER_A01/Reference/EGY_1979_1989_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "3752203a84f3f2e75681c73eda1585862e5c7f38fea4e2082a52e531f9f5de9f",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "EGY_1979_1989_FIELD_MEDIC_A01",
+      "character_name": "Military medical personnel — 1979_1989",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1979_1989_FIELD_MEDIC_A01/Reference/EGY_1979_1989_FIELD_MEDIC_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "48db0c978c349a3859b8f55adfd9c1054164d54676040a0bfde0a1d5b3276ff0",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "EGY_1990_2011_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1990_2011",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reference/EGY_1990_2011_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "6b6b27da273353237f593130d0100f478c31eb4eac8ff8c924f5eab8d099dbb3",
+      "approved_date": "UNKNOWN"
     }
   ],
   "note": "Contains only characters with an explicitly user-approved reference image. This queue does not approve or authorize 3D production."

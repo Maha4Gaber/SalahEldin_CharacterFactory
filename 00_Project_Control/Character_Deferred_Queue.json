@@ -1,6 +1,33 @@
 {
   "queue_name": "DEFERRED_QUEUE",
   "schema_version": "1.0",
-  "entries": [],
-  "note": "Empty by design; catalog records are not queued without user selection."
+  "entries": [
+    {
+      "character_id": "EGY_1967_INFANTRY_OFFICER_A01",
+      "character_name": "Infantry officer — 1967",
+      "status": "DEFERRED",
+      "deferred_stage": "IMAGE_GENERATED_PENDING_REVIEW",
+      "next_gate_after_return": "USER_IMAGE_REVIEW",
+      "reference_image": "characters\\egyptian\\EGY_1967_INFANTRY_OFFICER_A01\\Reference\\EGY_1967_INFANTRY_OFFICER_A01_REFERENCE_v001.png",
+      "reference_image_sha256": "27329e3a5874ab01d92d0fcbcbacc6e6aa2f09f1addf847f0545640aa80031a5",
+      "reference_approved": false
+    },
+    {
+      "character_id": "EGY_1967_SIGNAL_OPERATOR_A01",
+      "character_name": "Military communications personnel — 1967",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false
+    },
+    {
+      "character_id": "EGY_1973_MILITARY_POLICE_A01",
+      "character_name": "Military police personnel — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "PROMPT_PENDING_APPROVAL",
+      "next_gate_after_return": "USER_APPROVAL_BEFORE_IMAGE_GENERATION",
+      "reference_approved": false
+    }
+  ],
+  "note": "Deferred characters retain their work and remain in the selected reference scope until the user changes that scope."
 }

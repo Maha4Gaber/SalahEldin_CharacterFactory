@@ -1,7 +1,8 @@
 {
   "queue_name": "3D_PRODUCTION_QUEUE",
-  "status": "UNLOCKED",
+  "status": "LOCKED",
   "phase_approval_date": "2026-12-17",
+  "lock_reason": "User paused 3D on 2026-12-17. Resume only after the entire approved reference-image scope is complete and the user explicitly authorizes 3D again.",
   "entries": [
     {
       "character_id": "EGY_1948_INFANTRY_SOLDIER_A01",
@@ -32,5 +33,5 @@
       "glb_received": false
     }
   ],
-  "note": "The user explicitly approved the 3D phase after the selected reference batch was complete. Process entries sequentially. Meshy generation is user-performed; do not mark a GLB received until the expected file exists."
+  "note": "Previous 3D phase and prompt approvals and queue entries are preserved, but 3D is paused. Do not start Meshy, Blender, QC, or other new 3D work while locked. Resumption requires completion of the full reference scope and new explicit user authorization."
 }

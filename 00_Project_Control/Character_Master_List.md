@@ -1,6 +1,6 @@
 # Character Master List
 
-**Status:** Catalog approved; Phase 2 started for the user-selected first candidate  
+**Status:** Catalog approved; all 139 records selected for continuous reference production, subject to individual START approval  
 **Individual candidate records in this draft:** 139  
 **Scope:** Record count only; not the game’s final character total. Mission linkage is unconfirmed.
 
@@ -106,14 +106,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** PHASE_2_RESEARCHED; COMPARABLE_UNIFORM_LEAD; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
+- **Reference Research Status:** PHASE_2_RESEARCHED; COMPARABLE_UNIFORM_LEAD; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED; PROMPT_APPROVED; REFERENCE_APPROVED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Rank/outfit variant; insignia require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; USER_APPROVED; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User approved v001 on 2026-12-17: characters/egyptian/EGY_1948_INFANTRY_OFFICER_A01/Reference/EGY_1948_INFANTRY_OFFICER_A01_REFERENCE_v001.png; SHA-256 85e67178251e77ebc1803625a3db32c5b9e9e9c41d4aa06840dcc47a5dee7306. Exact rank, unit, event and appearance remain unknown; enlisted uniform lead is not officer-specific. Apparent shoulder tabs were disclosed before approval and remain historically unverified. 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -141,14 +141,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_CONTEXT_ONLY; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED; PROMPT_APPROVED; REFERENCE_APPROVED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; USER_APPROVED; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User approved v001 on 2026-12-17: characters/egyptian/EGY_1956_INFANTRY_SOLDIER_A01/Reference/EGY_1956_INFANTRY_SOLDIER_A01_REFERENCE_v001.png; SHA-256 23a3fb602690c47cd6ec0143d2f5ae6e12f3fb52843c2bab28a32256a22bfe43. Exact rank, unit, event and appearance remain unknown; period captured-soldier photo does not establish active-duty kit or color. 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -176,14 +176,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; ARMORED_VEHICLE_CONTEXT_ONLY; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Vehicle kit and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_ARMOR
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START on 2026-12-17. Exact rank, crew position, vehicle, unit and appearance remain unknown. 1956 armored-vehicle sources do not establish this candidate's uniform. Reference v001 explicitly approved; 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -211,14 +211,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; GUN_CONTEXT_ONLY; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Equipment and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_ARTILLERY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, unit, weapon assignment and appearance remain unknown. The museum gun record does not establish the candidate's role or uniform. Reference v001 explicitly approved; 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -246,14 +246,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_CONTEXT_ONLY; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, unit, location and appearance remain unknown. No inspected 1967 Egyptian infantry uniform source established this candidate's visual details. Reference v001 explicitly approved; 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -281,14 +281,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_CONTEXT_ONLY; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Rank/outfit variant; insignia require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START and approved the prompt, then deferred reference v001 without image approval. Preserve v001 for review after RETURN. Exact rank, unit, location and appearance remain unknown; 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -316,14 +316,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; ARMORED_VEHICLE_CONTEXT_ONLY; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Vehicle kit and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_ARMOR
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, crew position, vehicle, unit and appearance remain unknown. Vehicle references do not establish this candidate's uniform. Reference v001 explicitly approved; 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -355,10 +355,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Devices and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED
 - **Variant Group:** EGY_SIGNALS
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research; candidate deferred, remains in selected scope, and requires START after RETURN. Exact event and appearance are not established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -386,14 +386,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_COMPARATOR_WITH_LIMITATIONS; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, unit and appearance remain unknown. A monochrome 1973 comparator supports broad headwear and upper-clothing approximations only; provenance has limitations. v001 preserved; revised v002 explicitly approved. 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -421,14 +421,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_COMPARATOR_WITH_LIMITATIONS; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Rank/outfit variant; insignia require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, unit and appearance remain unknown. A monochrome 1973 soldier comparator supports broad approximations but does not establish officer-specific appearance. Reference v001 explicitly approved. 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -456,14 +456,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_COMPARATOR_WITH_LIMITATIONS; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Vehicle kit and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_ARMOR
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, crew position, vehicle, unit and appearance remain unknown. A 1973 soldier comparator suggests a light upper garment but does not establish armored-crew dress. Reference v001 explicitly approved. 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -491,14 +491,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_COMPARATOR_WITH_LIMITATIONS; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Equipment and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_ARTILLERY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, unit, artillery assignment and appearance remain unknown. A 1973 soldier comparator supports broad approximations but does not establish artillery-crew dress. v001 preserved; revised v002 explicitly approved. 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -526,14 +526,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_COMPARATOR_WITH_LIMITATIONS; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Medical kit and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_MEDICAL
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, specialty, unit and appearance remain unknown. Medical-service context and a 1973 soldier comparator do not establish this candidate's appearance. Reference v001 explicitly approved. 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -561,14 +561,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_COMPARATOR_WITH_LIMITATIONS; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Devices and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_SIGNALS
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, unit, device and appearance remain unknown. Signals sources provide context; a 1973 soldier comparator does not establish signals attire. Reference v001 explicitly approved. 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -596,14 +596,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_COMPARATOR_WITH_LIMITATIONS; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Tools and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_ENGINEERING
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected START. Exact rank, unit, tools and appearance remain unknown. Engineering sources provide context; a 1973 soldier comparator does not establish engineer attire. Reference v001 explicitly approved. 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -631,14 +631,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_COMPARATOR_WITH_LIMITATIONS; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** System and kit not specified.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_AIR_DEFENSE
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User explicitly approved reference v001 after disclosure of helmet straps visible despite the prompt. Rank, unit, system and crew-specific appearance remain unknown; 3D is locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -666,14 +666,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_PHOTO_COMPARATOR_WITH_LIMITATIONS; ROLE_SPECIFIC_DETAILS_UNVERIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Organization and markings require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED
 - **Variant Group:** EGY_MIL_POLICE
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User deferred at prompt review; research and unapproved concept prompt preserved. After RETURN resume prompt approval. Role account uncorroborated; rank, unit, duty and military-police attire unknown; 3D locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -701,14 +701,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; EARLY_1980S_EXERCISE_PHOTO_COMPARATOR; UNIT_AND_DATING_LIMITATIONS
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** Reference v001 explicitly approved after disclosure of possible shoulder tabs. Design and role-specific accuracy unverified; early-1980s comparator is not representative of the entire period. 3D locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -736,14 +736,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_LAW_TRANSCRIPTION_AND_EXERCISE_PHOTO_COMPARATOR; MEDICAL_UNIFORM_UNKNOWN
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Medical kit and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_MEDICAL
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** Reference v001 explicitly approved. Early-1980s soldier comparator is not medical-specific; uniform and unmarked bag are approximations. Duty, rank and medical markings unknown; 3D locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -771,14 +771,14 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; 1991_COALITION_REVIEW_PHOTO_COMPARATOR; UNIT_AND_PERIOD_LIMITATIONS
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** Reference v001 explicitly approved. The 1991 review comparator does not establish infantry field attire or a uniform across 1990-2011; design remains approximate. 3D locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -810,8 +810,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Medical kit and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** EGY_MEDICAL
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -845,8 +845,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_INFANTRY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -880,8 +880,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_INFANTRY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -915,8 +915,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_INFANTRY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -950,8 +950,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Vehicle kit and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_ARMOR
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -985,8 +985,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_INFANTRY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1020,8 +1020,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Rank/outfit variant; insignia require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_INFANTRY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1055,8 +1055,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Vehicle kit and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_ARMOR
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1090,8 +1090,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Medical kit and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_MEDICAL
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1125,8 +1125,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Devices and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_SIGNALS
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1160,8 +1160,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_INFANTRY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1195,8 +1195,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period outfit research required.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** GBR_INFANTRY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1230,8 +1230,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Rank/insignia require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** GBR_INFANTRY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1265,8 +1265,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Equipment and uniform require research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** GBR_ARMOR
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1300,8 +1300,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Inclusion and period details require confirmation.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** GBR_AIRBORNE
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1335,8 +1335,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Role and equipment require confirmation.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** GBR_AIR
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1370,8 +1370,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_M
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1405,8 +1405,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_F
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1440,8 +1440,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_OLDER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1475,8 +1475,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_CHILD
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1510,8 +1510,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_M
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1545,8 +1545,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_F
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1580,8 +1580,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_OLDER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1615,8 +1615,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_CHILD
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1650,8 +1650,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_M
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1685,8 +1685,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_F
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1720,8 +1720,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_OLDER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1755,8 +1755,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_CHILD
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1790,8 +1790,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_M
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1825,8 +1825,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_F
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1860,8 +1860,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_OLDER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1895,8 +1895,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_CHILD
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1930,8 +1930,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable body plus period-specific outfit; role details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MEDICAL
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -1965,8 +1965,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable body plus period-specific outfit; role details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_WORKER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2000,8 +2000,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable body plus period-specific outfit; role details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_WORKER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2035,8 +2035,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable body plus period-specific outfit; role details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_WORKER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2070,8 +2070,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable body plus period-specific outfit; role details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_WORKER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2105,8 +2105,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable body plus period-specific outfit; role details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_WORKER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2140,8 +2140,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable body plus period-specific outfit; role details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_YOUTH
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2175,8 +2175,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_M
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2210,8 +2210,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_F
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2245,8 +2245,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_OLDER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2280,8 +2280,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_CHILD
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2315,8 +2315,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_M
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2350,8 +2350,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_F
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2385,8 +2385,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_OLDER
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2420,8 +2420,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_CHILD
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2455,8 +2455,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_GBR_MALE_ADULT
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2490,8 +2490,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_GBR_FEMALE_ADULT
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2525,8 +2525,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Service-role clothing/equipment variant on reusable body; all details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** POL_EGY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2560,8 +2560,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Service-role clothing/equipment variant on reusable body; all details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** POL_EGY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2595,8 +2595,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Service-role clothing/equipment variant on reusable body; all details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** POL_EGY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2630,8 +2630,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Service-role clothing/equipment variant on reusable body; all details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MED
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2665,8 +2665,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Service-role clothing/equipment variant on reusable body; all details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_EMERGENCY
 - **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -2700,8 +2700,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Special identity/head candidate; body reuse only after evidence-based review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** HIST_EGYPTIAN
 - **Notes:** Research candidate only; no in-game appearance confirmed. Verify identity, role, dates, source quality, and mission link before inclusion or depiction.
 - **Evidence / Reference Requirements:** Reliable identity/portrait and period-role sources required; verify original/archival provenance and rights.
@@ -2735,8 +2735,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Special identity/head candidate; body reuse only after evidence-based review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** HIST_EGYPTIAN
 - **Notes:** Research candidate only; no in-game appearance confirmed. Verify identity, role, dates, source quality, and mission link before inclusion or depiction.
 - **Evidence / Reference Requirements:** Reliable identity/portrait and period-role sources required; verify original/archival provenance and rights.
@@ -2770,8 +2770,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Special identity/head candidate; body reuse only after evidence-based review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** HIST_EGYPTIAN
 - **Notes:** Research candidate only; no in-game appearance confirmed. Verify identity, role, dates, source quality, and mission link before inclusion or depiction.
 - **Evidence / Reference Requirements:** Reliable identity/portrait and period-role sources required; verify original/archival provenance and rights.
@@ -2805,8 +2805,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Special identity/head candidate; body reuse only after evidence-based review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** HIST_EGYPTIAN
 - **Notes:** Research candidate only; no in-game appearance confirmed. Verify identity, role, dates, source quality, and mission link before inclusion or depiction.
 - **Evidence / Reference Requirements:** Reliable identity/portrait and period-role sources required; verify original/archival provenance and rights.
@@ -2840,8 +2840,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Special identity/head candidate; body reuse only after evidence-based review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** HIST_ISRAELI
 - **Notes:** Research candidate only; no in-game appearance confirmed. Verify identity, role, dates, source quality, and mission link before inclusion or depiction.
 - **Evidence / Reference Requirements:** Reliable identity/portrait and period-role sources required; verify original/archival provenance and rights.
@@ -2875,8 +2875,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Special identity/head candidate; body reuse only after evidence-based review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** HIST_ISRAELI
 - **Notes:** Research candidate only; no in-game appearance confirmed. Verify identity, role, dates, source quality, and mission link before inclusion or depiction.
 - **Evidence / Reference Requirements:** Reliable identity/portrait and period-role sources required; verify original/archival provenance and rights.
@@ -2910,8 +2910,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Special identity/head candidate; body reuse only after evidence-based review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** HIST_ISRAELI
 - **Notes:** Research candidate only; no in-game appearance confirmed. Verify identity, role, dates, source quality, and mission link before inclusion or depiction.
 - **Evidence / Reference Requirements:** Reliable identity/portrait and period-role sources required; verify original/archival provenance and rights.
@@ -2945,8 +2945,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Special identity/head candidate; body reuse only after evidence-based review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** HIST_ISRAELI
 - **Notes:** Research candidate only; no in-game appearance confirmed. Verify identity, role, dates, source quality, and mission link before inclusion or depiction.
 - **Evidence / Reference Requirements:** Reliable identity/portrait and period-role sources required; verify original/archival provenance and rights.
@@ -2980,8 +2980,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Special identity/head candidate; body reuse only after evidence-based review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** HIST_BRITISH
 - **Notes:** Research candidate only; no in-game appearance confirmed. Verify identity, role, dates, source quality, and mission link before inclusion or depiction.
 - **Evidence / Reference Requirements:** Reliable identity/portrait and period-role sources required; verify original/archival provenance and rights.
@@ -3015,8 +3015,8 @@
 - **Story / Mission Link Status:** NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Unique story identity candidate; body reuse unknown until narrative details.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** FIC_LEAD
 - **Notes:** Starter-catalog role archetype only; no personal name, backstory, appearance, or mission supplied.
 - **Evidence / Reference Requirements:** Approved story bible, character notes, and mission/cutscene roster required; historical sources are not applicable.
@@ -3050,8 +3050,8 @@
 - **Story / Mission Link Status:** NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Unique story identity candidate; body reuse unknown until narrative details.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** FIC_FAMILY
 - **Notes:** Starter-catalog role archetype only; no personal name, backstory, appearance, or mission supplied.
 - **Evidence / Reference Requirements:** Approved story bible, character notes, and mission/cutscene roster required; historical sources are not applicable.
@@ -3085,8 +3085,8 @@
 - **Story / Mission Link Status:** NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Unique story identity candidate; body reuse unknown until narrative details.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** FIC_COMPANION
 - **Notes:** Starter-catalog role archetype only; no personal name, backstory, appearance, or mission supplied.
 - **Evidence / Reference Requirements:** Approved story bible, character notes, and mission/cutscene roster required; historical sources are not applicable.
@@ -3120,8 +3120,8 @@
 - **Story / Mission Link Status:** NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Unique story identity candidate; body reuse unknown until narrative details.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** FIC_COMMAND
 - **Notes:** Starter-catalog role archetype only; no personal name, backstory, appearance, or mission supplied.
 - **Evidence / Reference Requirements:** Approved story bible, character notes, and mission/cutscene roster required; historical sources are not applicable.
@@ -3155,8 +3155,8 @@
 - **Story / Mission Link Status:** NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Unique story identity candidate; body reuse unknown until narrative details.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** FIC_CIVILIAN
 - **Notes:** Starter-catalog role archetype only; no personal name, backstory, appearance, or mission supplied.
 - **Evidence / Reference Requirements:** Approved story bible, character notes, and mission/cutscene roster required; historical sources are not applicable.
@@ -3190,8 +3190,8 @@
 - **Story / Mission Link Status:** NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Unique story identity candidate; body reuse unknown until narrative details.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** FIC_OPPOSITION
 - **Notes:** Starter-catalog role archetype only; no personal name, backstory, appearance, or mission supplied.
 - **Evidence / Reference Requirements:** Approved story bible, character notes, and mission/cutscene roster required; historical sources are not applicable.
@@ -3225,8 +3225,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Branch-specific outfit/equipment variant; references and mission relevance required.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** EGY_NAVAL
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3260,8 +3260,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Branch-specific outfit/equipment variant; references and mission relevance required.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** EGY_AIR
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3295,8 +3295,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Branch-specific outfit/equipment variant; references and mission relevance required.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** EGY_NAVAL
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3330,8 +3330,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Branch-specific outfit/equipment variant; references and mission relevance required.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** EGY_AIR
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3365,8 +3365,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Branch-specific outfit/equipment variant; references and mission relevance required.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_NAVAL
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3400,8 +3400,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Branch-specific outfit/equipment variant; references and mission relevance required.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** ISR_AIR
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3435,8 +3435,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Branch-specific outfit/equipment variant; references and mission relevance required.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** GBR_NAVAL
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3470,8 +3470,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_FARMER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3505,8 +3505,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_WORKER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3540,8 +3540,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_SHOP
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3575,8 +3575,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_DRIVER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3610,8 +3610,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_GOV
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3645,8 +3645,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_TEACHER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3680,8 +3680,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MEDICAL
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3715,8 +3715,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MEDIA
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3750,8 +3750,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_STUDENT
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3785,8 +3785,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MEDIA
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3820,8 +3820,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MEDICAL
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3855,8 +3855,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_TEACHER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3890,8 +3890,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MEDIA
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3925,8 +3925,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_COMMUNITY
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3960,8 +3960,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_FISHER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -3995,8 +3995,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_WORKER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4030,8 +4030,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_GOV
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4065,8 +4065,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_TEACHER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4100,8 +4100,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MEDICAL
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4135,8 +4135,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MEDIA
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4170,8 +4170,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_MEDIA
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4205,8 +4205,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_STUDENT
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4240,8 +4240,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_FISHER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4275,8 +4275,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with a period-specific occupational outfit/equipment variant; exact details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_WORKER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4310,8 +4310,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender body with period-specific clothing; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_M
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4345,8 +4345,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender body with period-specific clothing; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_F
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4380,8 +4380,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender body with period-specific clothing; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_OLDER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4415,8 +4415,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender body with period-specific clothing; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_CHILD
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4450,8 +4450,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender body with period-specific clothing; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_M
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4485,8 +4485,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender body with period-specific clothing; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_ADULT_F
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4520,8 +4520,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender body with period-specific clothing; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_OLDER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4555,8 +4555,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender body with period-specific clothing; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** CIV_CHILD
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4590,8 +4590,8 @@
 - **Story / Mission Link Status:** BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Role-specific appearance variant; nationality, source, and scene details require confirmation.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** INTL_MEDIA
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4625,8 +4625,8 @@
 - **Story / Mission Link Status:** BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Role-specific appearance variant; nationality, source, and scene details require confirmation.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** INTL_DIPLOMAT
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4660,8 +4660,8 @@
 - **Story / Mission Link Status:** BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Role-specific appearance variant; nationality, source, and scene details require confirmation.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** INTL_AID
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4695,8 +4695,8 @@
 - **Story / Mission Link Status:** BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Role-specific appearance variant; nationality, source, and scene details require confirmation.
 - **Production Priority:** P3
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** INTL_CROWD
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4730,8 +4730,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Role-specific outfit/equipment variant; organization and markings need period research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** POL_EGY_TRAFFIC_OFFICER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4765,8 +4765,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Role-specific outfit/equipment variant; organization and markings need period research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** POL_EGY_TRAFFIC_OFFICER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4800,8 +4800,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Role-specific outfit/equipment variant; organization and markings need period research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** POL_EGY_TRAFFIC_OFFICER
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4835,8 +4835,8 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Role-specific outfit/equipment variant; organization and markings need period research.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** POL_EGY_GATE_GUARD
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
@@ -4870,8 +4870,8 @@
 - **Story / Mission Link Status:** BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable body plus period-specific civilian outfit; event link pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
 - **Variant Group:** GBR_MEDIA
 - **Notes:** Candidate archetype only; no exact mission, appearance, clothing, equipment, or historical details are established.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.

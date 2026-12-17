@@ -1,5 +1,7 @@
 # Character Brief — EGY_1948_INFANTRY_SOLDIER_A01
 
+**CURRENT OVERRIDE:** The user has locked 3D again. Preserve the approved Meshy prompt below, but do not perform Meshy or other new 3D work until the complete reference scope is finished and the user explicitly authorizes resumption.
+
 **Status:** REFERENCE_APPROVED — MESHY PROMPT APPROVED; AWAITING USER GENERATION  
 **Catalog status:** Approved  
 **Character action:** START selected by user  

@@ -1,6 +1,1061 @@
 {
   "queue_name": "ACTIVE_QUEUE",
   "schema_version": "1.0",
-  "entries": [],
-  "note": "No active candidates remain; the selected reference batch is complete. Further candidates require explicit user selection. 3D production remains separately locked pending user approval."
+  "selection_scope": "ALL_CATALOG_RECORDS_SELECTED_2026-12-17",
+  "entries": [
+    {
+      "character_id": "EGY_1990_2011_FIELD_MEDIC_A01",
+      "character_name": "Military medical personnel — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1948_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1956_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1967_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1967_ARMORED_TANK_CREW_A01",
+      "character_name": "Armored vehicle crew — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1973_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1973_INFANTRY_OFFICER_A01",
+      "character_name": "Infantry officer — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1973_ARMORED_TANK_CREW_A01",
+      "character_name": "Armored vehicle crew — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1973_FIELD_MEDIC_A01",
+      "character_name": "Military medical personnel — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1973_SIGNAL_OPERATOR_A01",
+      "character_name": "Military communications personnel — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "GBR_1956_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "GBR_1956_INFANTRY_OFFICER_A01",
+      "character_name": "Infantry officer — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "GBR_1956_ARMORED_CREW_A01",
+      "character_name": "Armored vehicle crew — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "GBR_1956_PARATROOPER_A01",
+      "character_name": "Paratrooper candidate — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "GBR_1956_AIRCREW_A01",
+      "character_name": "Aircrew candidate — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1948_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1948_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1948_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1948_CHILD_A01",
+      "character_name": "Child civilian — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1956_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1956_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1956_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1956_CHILD_A01",
+      "character_name": "Child civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1967_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1967_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1967_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1967_CHILD_A01",
+      "character_name": "Child civilian — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1973_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1973_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1973_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1973_CHILD_A01",
+      "character_name": "Child civilian — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1973_MEDICAL_VOLUNTEER_A01",
+      "character_name": "Civilian medical volunteer — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1973_TRANSPORT_WORKER_A01",
+      "character_name": "Civilian transport worker — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1979_1989_MARKET_WORKER_A01",
+      "character_name": "Market/shop worker — 1979_1989",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1979_1989_TRANSPORT_WORKER_A01",
+      "character_name": "Civilian transport worker — 1979_1989",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_MARKET_WORKER_A01",
+      "character_name": "Market/shop worker — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_TRANSPORT_WORKER_A01",
+      "character_name": "Civilian transport worker — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_YOUTH_A01",
+      "character_name": "Youth civilian — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1967_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1967_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1967_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1967_CHILD_A01",
+      "character_name": "Child civilian — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1973_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1973_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1973_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1973_CHILD_A01",
+      "character_name": "Child civilian — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_GBR_1956_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_GBR_1956_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "POL_EGY_1956_PATROL_OFFICER_A01",
+      "character_name": "Egyptian police patrol officer — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "POL_EGY_1973_PATROL_OFFICER_A01",
+      "character_name": "Egyptian police patrol officer — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "POL_EGY_1990_2011_PATROL_OFFICER_A01",
+      "character_name": "Egyptian police patrol officer — 1990–2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_AMBULANCE_WORKER_A01",
+      "character_name": "Egyptian civilian ambulance worker — 1990–2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_FIREFIGHTER_A01",
+      "character_name": "Egyptian civilian firefighter — 1990–2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "HIST_EGY_FAROUK_A01",
+      "character_name": "Farouk I",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "HIST_EGY_NASSER_A01",
+      "character_name": "Gamal Abdel Nasser",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "HIST_EGY_SADAT_A01",
+      "character_name": "Anwar Sadat",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "HIST_EGY_MUBARAK_A01",
+      "character_name": "Hosni Mubarak",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "HIST_ISR_BEN_GURION_A01",
+      "character_name": "David Ben-Gurion",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "HIST_ISR_DAYAN_A01",
+      "character_name": "Moshe Dayan",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "HIST_ISR_MEIR_A01",
+      "character_name": "Golda Meir",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "HIST_ISR_RABIN_A01",
+      "character_name": "Yitzhak Rabin",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "HIST_GBR_EDEN_A01",
+      "character_name": "Anthony Eden",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "FIC_MAIN_HERO_001",
+      "character_name": "Main playable protagonist (identity not supplied)",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "FIC_FAMILY_MEMBER_001",
+      "character_name": "Protagonist family member (identity not supplied)",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "FIC_ALLIED_COMPANION_001",
+      "character_name": "Allied companion (identity not supplied)",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "FIC_FIELD_COMMANDER_001",
+      "character_name": "Fictional field commander (identity not supplied)",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "FIC_CIVILIAN_WITNESS_001",
+      "character_name": "Fictional civilian witness (identity not supplied)",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "FIC_OPPOSING_CHARACTER_001",
+      "character_name": "Fictional opposing character (identity not supplied)",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "EGY_1956_NAVAL_CREW_SAILOR_A01",
+      "character_name": "Naval crew candidate — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "EGY_1956_AIRCREW_A01",
+      "character_name": "Aircrew candidate — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "EGY_1973_NAVAL_CREW_SAILOR_A01",
+      "character_name": "Naval crew candidate — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "EGY_1973_AIRCREW_A01",
+      "character_name": "Aircrew candidate — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1973_NAVAL_CREW_SAILOR_A01",
+      "character_name": "Naval crew candidate — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "ISR_1973_AIRCREW_A01",
+      "character_name": "Aircrew candidate — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "GBR_1956_NAVAL_CREW_SAILOR_A01",
+      "character_name": "Naval crew candidate — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1948_FARMER_A01",
+      "character_name": "Farmer — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1948_WORKER_A01",
+      "character_name": "Laborer / worker — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1948_SHOPKEEPER_A01",
+      "character_name": "Shopkeeper — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1948_DRIVER_A01",
+      "character_name": "Civilian driver — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1956_GOVERNMENT_CLERK_A01",
+      "character_name": "Government clerk — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1956_TEACHER_A01",
+      "character_name": "Teacher — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1967_DOCTOR_A01",
+      "character_name": "Civilian doctor — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1967_JOURNALIST_A01",
+      "character_name": "Journalist — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1967_STUDENT_A01",
+      "character_name": "Student — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1967_PHOTOGRAPHER_A01",
+      "character_name": "Photographer — 1967",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1973_NURSE_A01",
+      "character_name": "Civilian nurse — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1973_TEACHER_A01",
+      "character_name": "Teacher — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1973_JOURNALIST_A01",
+      "character_name": "Journalist — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1979_1989_RELIGIOUS_FIGURE_A01",
+      "character_name": "Religious community figure — 1979_1989",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1979_1989_FISHERMAN_A01",
+      "character_name": "Fisher — 1979_1989",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1979_1989_CONSTRUCTION_WORKER_A01",
+      "character_name": "Construction worker — 1979_1989",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_GOVERNMENT_CLERK_A01",
+      "character_name": "Government clerk — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_TEACHER_A01",
+      "character_name": "Teacher — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_DOCTOR_A01",
+      "character_name": "Civilian doctor — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_JOURNALIST_A01",
+      "character_name": "Journalist — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_PHOTOGRAPHER_A01",
+      "character_name": "Photographer — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_STUDENT_A01",
+      "character_name": "Student — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_FISHERMAN_A01",
+      "character_name": "Fisher — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_CONSTRUCTION_WORKER_A01",
+      "character_name": "Construction worker — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1948_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1948_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1948_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1948_CHILD_A01",
+      "character_name": "Child civilian — 1948",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1956_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1956_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1956_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_ISR_1956_CHILD_A01",
+      "character_name": "Child civilian — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_INTL_1956_JOURNALIST_A01",
+      "character_name": "International journalist — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_INTL_1956_DIPLOMAT_A01",
+      "character_name": "International diplomat — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_INTL_1956_AID_WORKER_A01",
+      "character_name": "International aid worker — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_INTL_1956_VISITOR_A01",
+      "character_name": "Foreign visitor — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "POL_EGY_1956_TRAFFIC_OFFICER_A01",
+      "character_name": "Egyptian traffic officer — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "POL_EGY_1973_TRAFFIC_OFFICER_A01",
+      "character_name": "Egyptian traffic officer — 1973",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "POL_EGY_1990_2011_TRAFFIC_OFFICER_A01",
+      "character_name": "Egyptian traffic officer — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "POL_EGY_1990_2011_GATE_GUARD_A01",
+      "character_name": "Egyptian facility gate guard — 1990_2011",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    },
+    {
+      "character_id": "CIV_GBR_1956_JOURNALIST_A01",
+      "character_name": "British journalist — 1956",
+      "status": "NOT_STARTED",
+      "current_stage": "AWAITING_USER_START",
+      "next_gate": "USER_START_BEFORE_RESEARCH",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    }
+  ],
+  "note": "Full catalog was selected for continuous reference production by the user. Queue membership is not permission to research or generate: announce each character and obtain individual START, prompt approval, and image approval in sequence. Approved references are recorded separately; 3D remains locked."
 }

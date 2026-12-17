@@ -1,5 +1,7 @@
 # Meshy Generation Checklist — EGY_1948_INFANTRY_SOLDIER_A01
 
+**CURRENT OVERRIDE:** 3D is LOCKED. Do not begin Meshy generation. The prior 3D phase and prompt approvals are preserved as history; resumption requires completion of the full reference scope and a new explicit user authorization.
+
 **Status:** AWAITING_USER_MESHY_GENERATION  
 **3D phase authorization:** Explicitly approved by the user on 2026-12-17.  
 **Generation responsibility:** User performs Meshy generation manually. No generation has started and no GLB has been received.

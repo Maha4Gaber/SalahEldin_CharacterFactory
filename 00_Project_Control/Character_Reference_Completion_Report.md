@@ -1,5 +1,7 @@
 # Reference Image Completion Report
 
+**Historical snapshot:** This earlier batch report does not describe the current full-catalog reference scope. On 2026-12-17 the user selected all 139 catalog records for continuous reference production and locked 3D again; see `Production_Progress.md` for current status.
+
 **Report date:** 2026-12-17  
 **Outcome:** Reference-image phase complete for the selected Active Queue batch; awaiting explicit user approval to begin 3D production.  
 **Scope:** This report covers user-selected candidates only. It does not claim that every Master Catalog character has a reference image.
