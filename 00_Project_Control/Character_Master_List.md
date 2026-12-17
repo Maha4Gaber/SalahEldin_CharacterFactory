@@ -40,10 +40,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Period-specific outfit variant; shared body after review.
 - **Production Priority:** PENDING
-- **Current Scope Status:** ACTIVE_QUEUE; USER_APPROVED; MISSION_LINK_PENDING
-- **Character Production Status:** PHASE_3_REFERENCE_APPROVED; 3D_WORK_NOT_STARTED
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; USER_APPROVED; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Canonical stable ID matching suffix-free image/GLB basenames. Preserve YAML asset_id EGY_1948_INFANTRY_SOLDIER_A01_v001 unchanged. Rank remains UNKNOWN. Reference image v001 is user-approved and saved under characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Reference/. Pre-existing legacy assets remain untouched; no 3D work has started.
+- **Notes:** Canonical stable ID matching suffix-free image/GLB basenames. Preserve YAML asset_id EGY_1948_INFANTRY_SOLDIER_A01_v001 unchanged. Rank remains UNKNOWN. REFERENCE_APPROVED: characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Reference/EGY_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png; SHA-256 80a5acdc4e80246b488071f39862e378cab4672bd45e45ec288a0f87a9e94edb. Legacy assets preserved; 3D production locked.
 - **Evidence / Reference Requirements:** REF-1948-001 through REF-1948-010 include secondary leads, institutional catalog records, and reviewed historical photographs; each source's scope and limitations are documented in the brief and source register.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
@@ -65,21 +65,21 @@
 - **Approximate Age Range:** UNKNOWN
 - **Body Type:** Reusable candidate; exact body proportions and appearance TBD.
 - **Historical Context:** Candidate archetype for 1948; exact event, unit, location, and appearance are not established in the workspace.
-- **Outfit Requirements:** Period/faction references required; details unspecified pending research.
-- **Headwear Requirements:** UNKNOWN; verify from period-specific references.
-- **Footwear Requirements:** UNKNOWN; verify from period-specific references.
-- **Equipment Requirements:** UNKNOWN; do not infer.
-- **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
+- **Outfit Requirements:** SUPPORTED APPROXIMATION (low confidence): plain muted light-khaki field jacket/tunic based only on an unverified transcription describing an Egyptian infantry corporal's 1948–49 clothing. Matching-tone trousers are a PLAUSIBLE INTERPRETATION. Neither is candidate-specific; exact cut/material unknown.
+- **Headwear Requirements:** SUPPORTED APPROXIMATION (low confidence): plain khaki beret without badge, based only on the unverified same-period transcription; not candidate-specific.
+- **Footwear Requirements:** UNKNOWN historically; a generic dark closed footwear silhouette may be used only as a non-specific artistic interpretation.
+- **Equipment Requirements:** UNKNOWN; omit webbing, ammunition, backpack, and personal equipment unless stronger candidate-appropriate evidence is found.
+- **Weapon Requirements:** UNKNOWN; omit. No specific weapon or model is supported for this candidate.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; COMPARABLE_UNIFORM_LEAD; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED; PROMPT_APPROVED; REFERENCE_APPROVED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Rank/outfit variant; exact rank unverified.
 - **Production Priority:** PENDING
-- **Current Scope Status:** MASTER_CATALOG_ONLY; NOT_IN_ACTIVE_QUEUE; MISSION_LINK_PENDING
-- **Character Production Status:** CATALOG_CANDIDATE; NOT_SELECTED; NO_PRODUCTION_APPROVAL
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; USER_APPROVED; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** EGY_INFANTRY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
-- **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
+- **Notes:** User selected START on 2026-12-17. Exact rank, appearance, unit, event, and location remain unverified; the corporal plate is only a same-army/period approximation lead. v001 was returned for modification and preserved. User approved v002 as the official reference: `characters/egyptian/EGY_1948_INFANTRY_NCO_A01/Reference/EGY_1948_INFANTRY_NCO_A01_REFERENCE_v002.png`; SHA-256 `50c609553ca0341c26055a3d6e4f81e93cbc182e44b2fd644055d7bca4043d7a`. 3D remains locked pending explicit phase approval.
+- **Evidence / Reference Requirements:** REF-1948-001, 003, 004, and 007 provide broad context and comparable visual leads; original plate remains unconsulted and candidate-specific rank/equipment are unknown.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Combat/AI ally-or-enemy NPC candidate; alignment and playable status pending mission roster.
 
@@ -106,7 +106,7 @@
 - **Equipment Requirements:** UNKNOWN; do not infer.
 - **Weapon Requirements:** UNKNOWN; assign only with period-specific evidence.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; COMPARABLE_UNIFORM_LEAD; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Rank/outfit variant; insignia require research.
 - **Production Priority:** PENDING

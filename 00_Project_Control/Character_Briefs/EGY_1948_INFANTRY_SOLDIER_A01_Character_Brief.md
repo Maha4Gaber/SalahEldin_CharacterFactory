@@ -1,9 +1,9 @@
 # Character Brief — EGY_1948_INFANTRY_SOLDIER_A01
 
-**Status:** REFERENCE IMAGE APPROVED — 3D WORK NOT STARTED  
+**Status:** REFERENCE_APPROVED — MESHY PROMPT APPROVED; AWAITING USER GENERATION  
 **Catalog status:** Approved  
 **Character action:** START selected by user  
-**Production boundary:** One reference image has been generated and awaits approval. No 3D or Meshy work has started.
+**Production boundary:** The reference image is approved and the user authorized the 3D phase. Meshy generation remains manual and has not started.
 
 ## Identity and scope
 
@@ -88,11 +88,46 @@ The Nitzanim photograph's available reproduction shows soldiers in a field posit
 - **Generation authorization:** User approved the proposed prompt and authorized this reference image on 2026-12-17.
 - **Approved file:** `characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Reference/EGY_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png`
 - **Current decision:** APPROVE selected by user on 2026-12-17.
+- **SHA-256:** `80a5acdc4e80246b488071f39862e378cab4672bd45e45ec288a0f87a9e94edb`
 - **Visual check:** Full body and neutral studio background are visible; the render follows the plain khaki clothing/beret proposal and omits weapons, webbing, and insignia. These are render observations, not historical verification.
 - **Legacy assets:** The pre-existing `REFERENCE_FRONT_v001.png`, GLB files, and YAML research draft remain unchanged. The YAML still labels its separate draft `Not Approved`; it was not treated as approval for the new image.
 
-No Meshy prompt is part of this phase.
+## Meshy Image-to-3D preparation
+
+- **3D phase:** Explicitly authorized by the user on 2026-12-17.
+- **Character stage:** `AWAITING_USER_MESHY_GENERATION`
+- **Approved input image:** `characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Reference/EGY_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png`
+- **Expected user-generated file:** `characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Generation/EGY_1948_INFANTRY_SOLDIER_A01_GENERATION_v001.glb`
+- **Generation status:** NOT_STARTED; user performs Meshy generation. No GLB has been received.
+- **Prompt status:** Explicitly approved by the user on 2026-12-17.
+
+### Proposed Meshy prompt
+
+> Create a full-body realistic 3D game character strictly based on the uploaded approved reference image.
+>
+> Character ID: `EGY_1948_INFANTRY_SOLDIER_A01`  
+> Historical year: 1948  
+> Faction: Egyptian military  
+> Role: Infantry soldier  
+> Rank: UNKNOWN; do not add rank markings.
+>
+> Create a complete humanoid character with the same front-facing silhouette, plain muted light-khaki long-sleeved jacket or tunic, matching trousers, plain unbadged khaki beret, and generic dark closed footwear shown in the approved image. Keep clothing and material details restrained and non-specific. The reference does not establish a specific unit, location, face, weapon, equipment, or the back of the uniform; keep unseen or unknown details plain and conservative.
+>
+> Do not add a weapon, ammunition, webbing, pouches, backpack, personal equipment, rank insignia, unit badge, medals, flags, text, logos, or decorative details. Do not modernize the outfit, borrow details from another army or period, or imply a named person or specific battle.
+>
+> Make clean, coherent geometry suitable for later inspection and rigging, with natural clothing fit, clear separation between body parts, arms slightly away from the torso, and no floating accessories or fused fingers. Use an A-pose if the tool provides a suitable pose setting; otherwise preserve a neutral symmetrical full-body pose. This is a first-pass model and must be inspected in Blender; successful generation is not final approval.
+
+### Suggested Meshy settings
+
+- Generation: Image to 3D using the approved reference above.
+- Topology: Smart Topology if available for the game-asset test.
+- Pose: A-pose if available and compatible with the reference.
+- Output: GLB.
+- Rigging: Separate experiment and inspection; do not assume it passes.
+- Check the current credit cost before the user starts a generation.
+
+The user approved the prompt for a manual Meshy run. No Meshy request has been made by the assistant, no generation has started, and no GLB has been received.
 
 ## Approval gate
 
-The user approved the master catalog, selected START for this candidate, and updated the visual-reference policy to permit clearly labeled historical approximations. The user approved the proposed prompt and the generated reference image. The approved image is saved in the character's Reference folder. No Meshy or other 3D production has started.
+The user approved the master catalog, selected START for this candidate, and updated the visual-reference policy to permit clearly labeled historical approximations. The user approved the proposed prompt and reference image, then explicitly authorized the 3D phase. The approved reference is saved in the character's Reference folder. The proposed Meshy prompt awaits user approval; Meshy generation remains manual and has not started.

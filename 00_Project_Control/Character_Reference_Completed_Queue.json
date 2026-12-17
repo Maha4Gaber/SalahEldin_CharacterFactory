@@ -1,0 +1,25 @@
+{
+  "queue_name": "REFERENCE_COMPLETED_QUEUE",
+  "schema_version": "1.0",
+  "entries": [
+    {
+      "character_id": "EGY_1948_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1948",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Reference/EGY_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "80a5acdc4e80246b488071f39862e378cab4672bd45e45ec288a0f87a9e94edb",
+      "approved_date": "2026-12-17"
+    },
+    {
+      "character_id": "EGY_1948_INFANTRY_NCO_A01",
+      "character_name": "Infantry NCO candidate — 1948",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1948_INFANTRY_NCO_A01/Reference/EGY_1948_INFANTRY_NCO_A01_REFERENCE_v002.png",
+      "version": "v002",
+      "sha256": "50c609553ca0341c26055a3d6e4f81e93cbc182e44b2fd644055d7bca4043d7a",
+      "approved_date": "2026-12-17"
+    }
+  ],
+  "note": "Contains only characters with an explicitly user-approved reference image. This queue does not approve or authorize 3D production."
+}

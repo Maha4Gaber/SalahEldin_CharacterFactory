@@ -1,19 +1,6 @@
 {
   "queue_name": "ACTIVE_QUEUE",
   "schema_version": "1.0",
-  "entries": [
-    {
-      "character_id": "EGY_1948_INFANTRY_SOLDIER_A01",
-      "character_name": "Infantry soldier — 1948",
-      "user_decision": "START",
-      "status": "PHASE_3_REFERENCE_APPROVED; WAITING_BEFORE_3D",
-      "current_stage": "REFERENCE_IMAGE_APPROVED",
-      "next_gate": "USER_AUTHORIZATION_BEFORE_MESHY_OR_3D",
-      "approved_reference_path": "characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Reference/EGY_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
-      "approved_reference_version": "v001",
-      "image_generation_authorized": false,
-      "mesh_generation_authorized": false
-    }
-  ],
-  "note": "Only explicitly selected candidates enter the active queue. Later phases remain gated by their required user approvals."
+  "entries": [],
+  "note": "No active candidates remain; the selected reference batch is complete. Further candidates require explicit user selection. 3D production remains separately locked pending user approval."
 }

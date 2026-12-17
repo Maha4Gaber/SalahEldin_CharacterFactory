@@ -1,0 +1,36 @@
+{
+  "queue_name": "3D_PRODUCTION_QUEUE",
+  "status": "UNLOCKED",
+  "phase_approval_date": "2026-12-17",
+  "entries": [
+    {
+      "character_id": "EGY_1948_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1948",
+      "status": "AWAITING_USER_MESHY_GENERATION",
+      "approved_reference_path": "characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Reference/EGY_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "reference_version": "v001",
+      "reference_sha256": "80a5acdc4e80246b488071f39862e378cab4672bd45e45ec288a0f87a9e94edb",
+      "mesh_prompt_path": "characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Generation/EGY_1948_INFANTRY_SOLDIER_A01_MESHY_GENERATION_CHECKLIST.md",
+      "mesh_prompt_status": "APPROVED_BY_USER",
+      "mesh_prompt_approved_date": "2026-12-17",
+      "expected_generation_filename": "EGY_1948_INFANTRY_SOLDIER_A01_GENERATION_v001.glb",
+      "generation_method": "USER_PERFORMED_MESHY_IMAGE_TO_3D",
+      "mesh_generation_status": "NOT_STARTED",
+      "glb_received": false
+    },
+    {
+      "character_id": "EGY_1948_INFANTRY_NCO_A01",
+      "character_name": "Infantry NCO candidate — 1948",
+      "status": "QUEUED",
+      "approved_reference_path": "characters/egyptian/EGY_1948_INFANTRY_NCO_A01/Reference/EGY_1948_INFANTRY_NCO_A01_REFERENCE_v002.png",
+      "reference_version": "v002",
+      "reference_sha256": "50c609553ca0341c26055a3d6e4f81e93cbc182e44b2fd644055d7bca4043d7a",
+      "mesh_prompt_status": "NOT_STARTED",
+      "expected_generation_filename": "EGY_1948_INFANTRY_NCO_A01_GENERATION_v001.glb",
+      "generation_method": "USER_PERFORMED_MESHY_IMAGE_TO_3D",
+      "mesh_generation_status": "NOT_STARTED",
+      "glb_received": false
+    }
+  ],
+  "note": "The user explicitly approved the 3D phase after the selected reference batch was complete. Process entries sequentially. Meshy generation is user-performed; do not mark a GLB received until the expected file exists."
+}
