@@ -54,3 +54,7 @@ These are gaps against the v2 plan and the required selection/queue workflow. No
 ## Preservation
 
 This audit changed no existing assets, source records, configuration, or production status. It does not certify any existing reference image, GLB, or historical detail.
+
+## Status after the initial audit
+
+Phase 1 deliverables have since been created in `00_Project_Control/`, and the user approved the master catalog on 2026-12-17. `EGY_1948_INFANTRY_SOLDIER_A01` is the only active-queue entry and is awaiting review of its Phase 2 brief. The audit findings above describe the initial workspace state; they are not a claim that those control files remain missing.

@@ -45,4 +45,4 @@ There are also format/naming differences between the catalog, schema, naming rul
 
 ## Current gate
 
-Phase 0 findings are documented in the accompanying workspace audit. Phase 1 inventory work has **not** started. No images or character models were generated or edited for this review. The next production activity is to resolve the catalog inputs and then prepare the inventory; the completed catalog must be presented for explicit user approval before Phase 2.
+Phase 0 findings are documented in the accompanying workspace audit. The 139-record Phase 1 catalog was approved by the user on 2026-12-17. The user selected START and approved the Phase 2 brief for continued research for `EGY_1948_INFANTRY_SOLDIER_A01`. Reviewed primary photos do not establish this candidate's outfit; a secondary uniform transcription is only a probable lead for a corporal variant. The image prompt remains on hold. The mission/event roster remains missing, so all candidate mission links are explicitly pending. No images or character models were generated or edited. Phase 3 remains unauthorized.

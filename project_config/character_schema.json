@@ -5,8 +5,23 @@
   "type": "object",
   "additionalProperties": false,
   "properties": {
+    "character_id": {
+      "type": "string",
+      "description": "Permanent, version-free character identity. Asset versions belong in filenames.",
+      "allOf": [
+        {
+          "pattern": "^(?:[A-Z]{3}|HIST|FIC)_[A-Z0-9]+(?:_[A-Z0-9]+)*$"
+        },
+        {
+          "not": {
+            "pattern": "_v[0-9]{3}$"
+          }
+        }
+      ]
+    },
     "asset_id": {
       "type": "string",
+      "description": "Legacy versioned asset identifier. Do not use as the stable character identity.",
       "pattern": "^[A-Z]{3}_[A-Z0-9]+(?:_[A-Z0-9]+)*_v[0-9]{3}$"
     },
     "period": {
@@ -73,7 +88,7 @@
     }
   },
   "required": [
-    "asset_id",
+    "character_id",
     "period",
     "nation_or_force",
     "role",

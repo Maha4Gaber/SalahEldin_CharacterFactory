@@ -1,0 +1,6 @@
+{
+  "queue_name": "COMPLETED_QUEUE",
+  "schema_version": "1.0",
+  "entries": [],
+  "note": "Empty by design; catalog records are not queued without user selection."
+}

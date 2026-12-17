@@ -1,0 +1,17 @@
+{
+  "queue_name": "ACTIVE_QUEUE",
+  "schema_version": "1.0",
+  "entries": [
+    {
+      "character_id": "EGY_1948_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1948",
+      "user_decision": "START",
+      "status": "PHASE_2_VISUAL_RESEARCH_IN_PROGRESS",
+      "current_stage": "HISTORICAL_RESEARCH_AND_CHARACTER_BRIEF",
+      "next_gate": "ADEQUATE_VISUAL_EVIDENCE_AND_SEPARATE_PHASE_3_AUTHORIZATION",
+      "image_generation_authorized": false,
+      "mesh_generation_authorized": false
+    }
+  ],
+  "note": "Only explicitly selected candidates enter the active queue. Later phases remain gated by their required user approvals."
+}
