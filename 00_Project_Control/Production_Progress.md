@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Phase:** Continuous reference-image production  
-**Gate:** 1990–2011 military medical candidate awaits individual START; 3D LOCKED until the complete reference scope and renewed explicit user authorization
+**Gate:** Next Egyptian civilian candidate awaits individual START; 3D LOCKED until the complete reference scope and renewed explicit user authorization
 
 - Phase 0 review documents are in `Project_Control_00/`.
 - Phase 1 candidate inventory and matrices are in `00_Project_Control/`.
@@ -11,13 +11,13 @@
 - `EGY_1948_INFANTRY_NCO_A01` research and confidence-labeled concept proposal are prepared; the user approved its prompt and authorized image generation. v001 was returned for a direct front-facing view and preserved. The revised v002 image is explicitly user-approved and recorded in the Reference Completed Queue.
 - Phase 3 reference image was approved by the user and saved as `EGY_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png` under the character's `Reference/` folder.
 - Existing legacy reference/GLB files and the YAML draft (which says `Not Approved`) were left unchanged and were not treated as approved outputs.
-- The full catalog is selected for one continuous reference-production scope: 139 selected, 19 approved, 120 remaining, including 3 deferred.
+- The full catalog is selected for one continuous reference-production scope: 139 selected, 34 approved, 105 remaining, including 7 deferred.
 - `Character_Reference_Completion_Report.md` describes an earlier, smaller completed batch; it is not completion of the current expanded scope.
 - Candidate records: 139 (not the final game character total).
 - NEEDS_RESEARCH: 133; fictional UNVERIFIED: 6.
 - Mission links pending: 139; confirmed: 0.
 - IDs are unique, stable, and version-free in master records.
-- Active queue: 117 candidates in catalog order await individual START. Reference Completed Queue contains nineteen approved references. Deferred queue: three candidates. General completed-production queue: empty.
+- Active queue: 98 candidates awaiting individual START. Reference Completed Queue contains thirty-four approved references. Deferred queue: seven candidates. General completed-production queue: empty.
 - User decisions recorded: catalog approved; historical approximation policy updated; A01 and NCO references approved; 3D was authorized but is now locked again; all 139 catalog records selected for reference scope.
 - NCO v002 approved reference: `characters/egyptian/EGY_1948_INFANTRY_NCO_A01/Reference/EGY_1948_INFANTRY_NCO_A01_REFERENCE_v002.png`; SHA-256 `50c609553ca0341c26055a3d6e4f81e93cbc182e44b2fd644055d7bca4043d7a`. v001 remains preserved as a returned revision.
 - 3D Production Queue is LOCKED with both existing entries preserved. A01's previously approved Meshy prompt is preserved, but no Meshy, Blender, or other new 3D work may proceed until the full reference scope is complete and the user explicitly authorizes 3D again. Pre-existing legacy GLBs remain untouched.
@@ -41,5 +41,23 @@
 - Infantry candidate `EGY_1979_1989_INFANTRY_SOLDIER_A01`: reference v001 explicitly approved, SHA-256 `3752203a84f3f2e75681c73eda1585862e5c7f38fea4e2082a52e531f9f5de9f`. Possible shoulder tabs disclosed before approval.
 - Medical candidate `EGY_1979_1989_FIELD_MEDIC_A01`: reference v001 explicitly approved, SHA-256 `48db0c978c349a3859b8f55adfd9c1054164d54676040a0bfde0a1d5b3276ff0`. Medical appearance and bag remain approximations.
 - Infantry candidate `EGY_1990_2011_INFANTRY_SOLDIER_A01`: reference v001 explicitly approved, SHA-256 `6b6b27da273353237f593130d0100f478c31eb4eac8ff8c924f5eab8d099dbb3`. Infantry field appearance remains approximate.
-- Next candidate: `EGY_1990_2011_FIELD_MEDIC_A01`; awaiting individual START before research.
+- Medical candidate `EGY_1990_2011_FIELD_MEDIC_A01`: reference v001 explicitly approved, SHA-256 `890e152310471818e75d65125e1fbccf10b16d8021d8defa0e9a2d6b2360e3d4`. Source dates conflict; uniform and bag are approximations.
+- Infantry candidate `ISR_1948_INFANTRY_SOLDIER_A01`: reference v001 explicitly approved after limitations disclosed; SHA-256 `dc12f34e1ccfd080bca6568eebfbb5d1706ab60122952e7c4058c05fa2dae27b`. Apparent shoulder tabs and helmet chinstrap remain unverified.
+- Infantry candidate `ISR_1956_INFANTRY_SOLDIER_A01`: reference v001 explicitly approved after limitations disclosed; SHA-256 `a5348bda38b912f6c2f980ed8ccdf04bfad33c09fa118c9419435892ea0d00b5`. Helmet chinstrap and boot details remain unverified.
+- Infantry candidate `ISR_1967_INFANTRY_SOLDIER_A01`: reference v001 explicitly approved after limitations disclosed; SHA-256 `cff3f5585adcda387b2b3e2e728918eec1adc320d02c5f6bce53fbcd7cd05f6a`. Untucked shirt styling and other details remain unverified.
+- Armored crew candidate `ISR_1967_ARMORED_TANK_CREW_A01`: reference v001 explicitly approved after limitations disclosed; SHA-256 `9c355b3fefed92196b523778ed6f842e996ec8523cf4e72b9643b6933d61f1a3`. Headgear construction and colors remain unverified.
+- Infantry candidate `ISR_1973_INFANTRY_SOLDIER_A01`: reference v001 explicitly approved after limitations disclosed; SHA-256 `29affc2a47c89e7558be9d20588d7053c246d7e9187901a0ff9480e25f7ed79e`. Infantry role and exact field kit remain unverified.
+- Infantry officer candidate `ISR_1973_INFANTRY_OFFICER_A01`: reference v001 explicitly approved after limitations disclosed; SHA-256 `29b552da80012453617d38e459ccea040fb8932305105b6a017e04a107b2de21`. Officer-specific appearance remains unverified.
+- Armored crew candidate `ISR_1973_ARMORED_TANK_CREW_A01`: reference v001 explicitly approved after limitations disclosed; SHA-256 `98e3d2c8c3486b816b2a8c884a60e74d76cf78cc708ea0f1f32527a064fe6232`. Headwear extrapolated from 1967; not verified for 1973.
+- Medical candidate `ISR_1973_FIELD_MEDIC_A01`: reference v001 explicitly approved after limitations disclosed; SHA-256 `a2cf920d609f1e07855d64b67955a56b03d333c2ef949faaf7b56ffce305c560`. Bag is an interpretation and sits close to one arm.
+- Signals candidate `ISR_1973_SIGNAL_OPERATOR_A01`: reference v001 explicitly approved after limitations disclosed; SHA-256 `e9c686d4e10a9e8ff8e19695edabdf121bf75b1cc61fd2a0b703e7cb6f54a875`. Radio is an unverified interpretation.
+- Deferred candidate: `ISR_1990_2011_INFANTRY_SOLDIER_A01`; v001 is preserved and not approved. SHA-256 `a03c27b7368123fd899f51441b33a1dee2b8921c17e68106d11f2d499db5f15b`. Resume image review after RETURN. Concept reflects 2006 only; chinstrap details unverified.
+- Deferred candidate: `GBR_1956_INFANTRY_SOLDIER_A01`; skipped before research; requires START after RETURN.
+- Infantry officer candidate `GBR_1956_INFANTRY_OFFICER_A01`: reference v001 explicitly approved; SHA-256 `4da78f3afcc604879d99b56853f30ba46a51f1b8d73ceda2442872eff2be8b8d`. Museum photograph not inspected; the appearance is unverified.
+- Deferred candidate: `GBR_1956_ARMORED_CREW_A01`; skipped before research; requires START after RETURN.
+- Paratrooper candidate `GBR_1956_PARATROOPER_A01`: reference v001 explicitly approved; SHA-256 `50cab39aa622e55486a8c29500a98a3cdaeda14ff60a1bb4de5fb59b82718186`. Hood and drawstrings unverified; source photographs not inspected.
+- Deferred candidate: `GBR_1956_AIRCREW_A01`; skipped before research; requires START after RETURN.
+- Civilian candidate `CIV_EGY_1948_MALE_ADULT_A01`: v001 preserved after request for ordinary clothes; v002 explicitly approved. SHA-256 `ee7c3f6f19c8ffe024a1225e1c7f9079ba2976aabe9313ce0eaa3e1d6b565272`. Trousers and shoes still look dress-style; exact clothing is unverified.
+- Civilian candidate `CIV_EGY_1948_FEMALE_ADULT_A01`: reference v001 explicitly approved; SHA-256 `5b6fe826fcc8af622c8c954928f1a8090b2151c0e4b5778a88d3254b83aa838f`. Clothing and hair are interpretations; source photo and full record were not inspected.
+- Civilian candidate `CIV_EGY_1948_OLDER_ADULT_A01`: reference v001 explicitly approved; SHA-256 `f58cb42164e14f1ba1bfcd39a9be3ead2ed718172a5e83b4322f60e794e02409`. Clothing and hair are interpretations; source photo and full record were not inspected.
 - User's project-wide reference pose requirement: in future character images of every type, keep arms slightly away from the torso rather than pressed against the sides. Preserve already approved images unless separately authorized to revise them.

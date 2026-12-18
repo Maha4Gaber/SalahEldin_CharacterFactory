@@ -172,6 +172,141 @@
       "version": "v001",
       "sha256": "6b6b27da273353237f593130d0100f478c31eb4eac8ff8c924f5eab8d099dbb3",
       "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "EGY_1990_2011_FIELD_MEDIC_A01",
+      "character_name": "Military medical personnel — 1990_2011",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/EGY_1990_2011_FIELD_MEDIC_A01/Reference/EGY_1990_2011_FIELD_MEDIC_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "890e152310471818e75d65125e1fbccf10b16d8021d8defa0e9a2d6b2360e3d4",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "ISR_1948_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1948",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/israeli/ISR_1948_INFANTRY_SOLDIER_A01/Reference/ISR_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "dc12f34e1ccfd080bca6568eebfbb5d1706ab60122952e7c4058c05fa2dae27b",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "ISR_1956_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1956",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/israeli/ISR_1956_INFANTRY_SOLDIER_A01/Reference/ISR_1956_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "a5348bda38b912f6c2f980ed8ccdf04bfad33c09fa118c9419435892ea0d00b5",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "ISR_1967_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1967",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/israeli/ISR_1967_INFANTRY_SOLDIER_A01/Reference/ISR_1967_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "cff3f5585adcda387b2b3e2e728918eec1adc320d02c5f6bce53fbcd7cd05f6a",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "ISR_1967_ARMORED_TANK_CREW_A01",
+      "character_name": "Armored vehicle crew — 1967",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/israeli/ISR_1967_ARMORED_TANK_CREW_A01/Reference/ISR_1967_ARMORED_TANK_CREW_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "9c355b3fefed92196b523778ed6f842e996ec8523cf4e72b9643b6933d61f1a3",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "ISR_1973_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/israeli/ISR_1973_INFANTRY_SOLDIER_A01/Reference/ISR_1973_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "29affc2a47c89e7558be9d20588d7053c246d7e9187901a0ff9480e25f7ed79e",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "ISR_1973_INFANTRY_OFFICER_A01",
+      "character_name": "Infantry officer — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/israeli/ISR_1973_INFANTRY_OFFICER_A01/Reference/ISR_1973_INFANTRY_OFFICER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "29b552da80012453617d38e459ccea040fb8932305105b6a017e04a107b2de21",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "ISR_1973_ARMORED_TANK_CREW_A01",
+      "character_name": "Armored vehicle crew — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/israeli/ISR_1973_ARMORED_TANK_CREW_A01/Reference/ISR_1973_ARMORED_TANK_CREW_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "98e3d2c8c3486b816b2a8c884a60e74d76cf78cc708ea0f1f32527a064fe6232",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "ISR_1973_FIELD_MEDIC_A01",
+      "character_name": "Military medical personnel — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/israeli/ISR_1973_FIELD_MEDIC_A01/Reference/ISR_1973_FIELD_MEDIC_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "a2cf920d609f1e07855d64b67955a56b03d333c2ef949faaf7b56ffce305c560",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "ISR_1973_SIGNAL_OPERATOR_A01",
+      "character_name": "Military communications personnel — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/israeli/ISR_1973_SIGNAL_OPERATOR_A01/Reference/ISR_1973_SIGNAL_OPERATOR_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "e9c686d4e10a9e8ff8e19695edabdf121bf75b1cc61fd2a0b703e7cb6f54a875",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "GBR_1956_INFANTRY_OFFICER_A01",
+      "character_name": "Infantry officer — 1956",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/british/GBR_1956_INFANTRY_OFFICER_A01/Reference/GBR_1956_INFANTRY_OFFICER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "4da78f3afcc604879d99b56853f30ba46a51f1b8d73ceda2442872eff2be8b8d",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "GBR_1956_PARATROOPER_A01",
+      "character_name": "Paratrooper candidate — 1956",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/british/GBR_1956_PARATROOPER_A01/Reference/GBR_1956_PARATROOPER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "50cab39aa622e55486a8c29500a98a3cdaeda14ff60a1bb4de5fb59b82718186",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "CIV_EGY_1948_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1948",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/civilians/CIV_EGY_1948_MALE_ADULT_A01/Reference/CIV_EGY_1948_MALE_ADULT_A01_REFERENCE_v002.png",
+      "version": "v002",
+      "sha256": "ee7c3f6f19c8ffe024a1225e1c7f9079ba2976aabe9313ce0eaa3e1d6b565272",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "CIV_EGY_1948_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1948",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/civilians/CIV_EGY_1948_FEMALE_ADULT_A01/Reference/CIV_EGY_1948_FEMALE_ADULT_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "5b6fe826fcc8af622c8c954928f1a8090b2151c0e4b5778a88d3254b83aa838f",
+      "approved_date": "UNKNOWN"
+    },
+    {
+      "character_id": "CIV_EGY_1948_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1948",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/civilians/CIV_EGY_1948_OLDER_ADULT_A01/Reference/CIV_EGY_1948_OLDER_ADULT_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "f58cb42164e14f1ba1bfcd39a9be3ead2ed718172a5e83b4322f60e794e02409",
+      "approved_date": "UNKNOWN"
     }
   ],
   "note": "Contains only characters with an explicitly user-approved reference image. This queue does not approve or authorize 3D production."

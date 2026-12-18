@@ -2,7 +2,7 @@
 
 This roadmap follows `Project_Control_00/Project_Plan _v2.md` and the mandatory character-selection/queue rules. It does not authorize skipping approval gates.
 
-**Current override:** All 139 catalog records are selected for a continuous reference sequence; nineteen references are approved, three candidates are deferred, and 117 active candidates await individual START. The 1967 infantry officer's unapproved image and the 1973 military police's unapproved prompt are preserved. 3D is LOCKED again. Past batch and 3D approvals remain historical records, not authorization to resume; completion of the entire reference scope and a new explicit user approval are required.
+**Current override:** All 139 catalog records are selected for a continuous reference sequence; thirty-four references are approved, seven candidates are deferred, and 98 active candidates await individual START. Deferred work is preserved, including the 1990–2011 Israeli infantry candidate's unapproved image. 3D is LOCKED again. Past batch and 3D approvals remain historical records, not authorization to resume; completion of the entire reference scope and a new explicit user approval are required.
 
 | Step | Work | Gate / evidence required | Status |
 |---|---|---|---|
@@ -31,4 +31,4 @@ At each character boundary, present the exact Character ID and name along with n
 
 ## Immediate next action
 
-Present the `EGY_1990_2011_FIELD_MEDIC_A01` candidate and wait for individual START before research. All deferred candidates remain in the selected scope; after RETURN the 1967 officer's unapproved v001 requires image review, the 1967 signals operator requires START, and the 1973 military police candidate requires prompt approval. After each reference approval, record the result and immediately present the next eligible character in the same conversation. Do not start any new 3D work while the queue is locked.
+Present the next active candidate and wait for START before research. All deferred candidates remain in the selected scope; after RETURN the 1967 officer's and 1990–2011 Israeli infantry candidate's unapproved images require review, the 1967 signals operator and British 1956 infantry soldier, armored crew and aircrew require START, and the 1973 military police candidate requires prompt approval. After each reference approval, record the result and immediately present the next eligible character in the same conversation. Do not start any new 3D work while the queue is locked.

@@ -27,6 +27,40 @@
       "deferred_stage": "PROMPT_PENDING_APPROVAL",
       "next_gate_after_return": "USER_APPROVAL_BEFORE_IMAGE_GENERATION",
       "reference_approved": false
+    },
+    {
+      "character_id": "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1990_2011",
+      "status": "DEFERRED",
+      "deferred_stage": "IMAGE_GENERATED_PENDING_REVIEW",
+      "next_gate_after_return": "USER_IMAGE_REVIEW",
+      "reference_image": "characters\\israeli\\ISR_1990_2011_INFANTRY_SOLDIER_A01\\Reference\\ISR_1990_2011_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+      "reference_image_sha256": "a03c27b7368123fd899f51441b33a1dee2b8921c17e68106d11f2d499db5f15b",
+      "reference_approved": false
+    },
+    {
+      "character_id": "GBR_1956_INFANTRY_SOLDIER_A01",
+      "character_name": "Infantry soldier — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false
+    },
+    {
+      "character_id": "GBR_1956_ARMORED_CREW_A01",
+      "character_name": "Armored vehicle crew — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false
+    },
+    {
+      "character_id": "GBR_1956_AIRCREW_A01",
+      "character_name": "Aircrew candidate — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false
     }
   ],
   "note": "Deferred characters retain their work and remain in the selected reference scope until the user changes that scope."
