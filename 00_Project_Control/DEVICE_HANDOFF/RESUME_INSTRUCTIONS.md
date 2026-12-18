@@ -2,7 +2,7 @@
 
 ## Current handover — 2026-12-18T21:30:54+02:00
 
-1. Confirm this handover commit reached the shared remote, then open the same repository on the other device and pull it safely.
+1. The source device recorded an HTTPS authentication failure. Restore Git authentication there and safely push the local handover commits; confirm they reached the shared remote before opening the same repository on the other device and pulling it safely.
 2. Open an implementation-capable Agent session and send `Project_Control_00/TAKEOVER PROMPT.md`.
 3. Read `CHECKPOINT.md` and verify the child reference is already approved. Do not regenerate it.
 4. Ask for individual START for `CIV_EGY_1956_MALE_ADULT_A01` (catalog position 43). The prior START question was interrupted and unanswered. After START, prepare that character's own research, brief and prompt; obtain explicit prompt approval before generation and separate image approval afterward.

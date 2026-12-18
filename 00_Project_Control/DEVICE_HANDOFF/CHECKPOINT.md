@@ -2,6 +2,7 @@
 
 ## Handover checkpoint — 2026-12-18T21:30:54+02:00
 
+- **Transfer blocked at handover:** Git HTTPS authentication failed after the production checkpoint was committed. An anonymous remote check showed `origin/main` still at the pre-handoff commit. The user must restore Git authentication and safely push the local handover commits; this note is historical and does not prove a later push failed.
 - **Device:** Device 2, as identified earlier in this session; machine identity was not independently verified.
 - **Branch / pre-handoff commit:** `main` / `5722486c980f71b4a5b97befc260dfbfa2a313c6`. At preparation, a successful fetch showed local HEAD and `origin/main` equal. The working tree contained the production and handoff changes listed below; inspect Git for the commit containing this checkpoint and its actual push status.
 - **Last completed:** `CIV_EGY_1948_CHILD_A01`, catalog position 42 of 139; prompt and image v001 explicitly approved.
