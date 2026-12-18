@@ -1,5 +1,9 @@
 # Production Progress
 
+## Device 2 update — 2026-12-18
+
+`CIV_EGY_1948_CHILD_A01` was started, its newly prepared prompt was approved, and reference v001 was generated and explicitly approved. The brief and generation log record the image path, hash, output dimensions and available tool settings. The next candidate is `CIV_EGY_1956_MALE_ADULT_A01`, subject to individual START. 3D remains locked. The earlier progress below is preserved as a historical snapshot.
+
 **Updated:** 2026-12-17  
 **Phase:** Continuous reference-image production  
 **Gate:** Next Egyptian civilian candidate awaits individual START; 3D LOCKED until the complete reference scope and renewed explicit user authorization

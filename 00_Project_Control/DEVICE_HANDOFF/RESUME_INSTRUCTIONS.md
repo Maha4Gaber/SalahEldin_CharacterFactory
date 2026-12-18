@@ -1,5 +1,16 @@
 # RESUME_INSTRUCTIONS.md
 
+## Current handover — 2026-12-18T21:30:54+02:00
+
+1. Confirm this handover commit reached the shared remote, then open the same repository on the other device and pull it safely.
+2. Open an implementation-capable Agent session and send `Project_Control_00/TAKEOVER PROMPT.md`.
+3. Read `CHECKPOINT.md` and verify the child reference is already approved. Do not regenerate it.
+4. Ask for individual START for `CIV_EGY_1956_MALE_ADULT_A01` (catalog position 43). The prior START question was interrupted and unanswered. After START, prepare that character's own research, brief and prompt; obtain explicit prompt approval before generation and separate image approval afterward.
+5. Preserve the two deferred pending-review images and the deferred military-police prompt. Return them to review only after the user authorizes RETURN.
+6. Keep 3D and Meshy locked. Do not upload or generate 3D assets.
+
+**Device 2 update, 2026-12-18:** `CIV_EGY_1948_CHILD_A01` reference v001 is explicitly approved. The next candidate is `CIV_EGY_1956_MALE_ADULT_A01`, awaiting individual START. See `CHECKPOINT.md` and the child character brief for details and limitations. The instructions and stopping checkpoint below describe the earlier handoff.
+
 1. Pull the `main` branch and verify the checkpoint commit.
 2. Read `00_Project_Control/DEVICE_HANDOFF/PROJECT_CONTEXT.md`.
 3. Read the current Project Plan v2 and `00_Project_Control/Production_Progress.md`.

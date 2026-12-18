@@ -2,6 +2,20 @@
 
 This archive preserves character brief prompt text exactly as found in repository Character_Briefs files. It does not rewrite or replace missing prompts. Dimensions, aspect ratios, negative prompts and tool-specific settings are UNVERIFIED_SETTINGS unless confirmed in the repository.
 
+# CIV_EGY_1948_CHILD_A01
+
+Source: `00_Project_Control/Character_Briefs/CIV_EGY_1948_CHILD_A01_Character_Brief.md`
+
+Classification: NEW_PROMPT_APPROVED; generated reference v001 explicitly approved on 2026-12-18. This is not a recovered original prompt. Child-specific historical appearance remains unverified. The actual output was 1024 × 1536; Copilot image-generation tool defaults were used, with size, quality, model and seed unspecified and no separate negative prompt.
+
+> Create an original full-body, historically informed concept-art reference for `CIV_EGY_1948_CHILD_A01`, a generic, unnamed Egyptian child civilian and background-character candidate for 1948. Depict one child with age-appropriate proportions, appearing approximately 8–10 years old for this concept only. Do not assign a particular gender, city, family, social class, event or mission. Do not depict or copy a named or photographed individual.
+>
+> Show the child standing neutrally, facing straight toward the camera, with both arms slightly away from the torso and visible gaps. Use a level frontal view and a plain neutral studio background. Show the complete figure from head to toe, with hands and both feet visible. Use a realistic, restrained presentation consistent with the approved 1948 Egyptian civilian references without copying their faces or identities.
+>
+> As an explicitly unverified artistic interpretation, show a simple loose everyday long-sleeved shirt in a muted light earth or gray tone, plain darker straight trousers and simple dark closed shoes. Show simple hair without headwear and a generic non-identifiable face. These clothing, color, hair and age choices are not established historical facts and are not representative of all Egyptian children. Avoid exaggerated or stereotyped features.
+>
+> Omit uniforms, insignia, medals, weapons, ammunition, military equipment, bags, occupation-specific props, text and logos. Do not claim a specific historical garment, event or individual.
+
 # CIV_EGY_1948_FEMALE_ADULT_A01
 
 Source: `00_Project_Control/Character_Briefs/CIV_EGY_1948_FEMALE_ADULT_A01_Character_Brief.md`

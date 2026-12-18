@@ -44,5 +44,11 @@
 ## Missing/unverified context
 
 - Original ChatGPT conversations are not available in this environment; they were not read or reconstructed.
-- Exact AI image dimensions, aspect ratio, negative prompt and tool configuration are not confirmed in repository files.
+- The original image-generation tool settings and separate negative prompts are not confirmed. For the newly generated child reference, the tool defaults and observed 1024 × 1536 output are recorded in its brief and generation log; they are not verified original settings for other characters.
 - Mission/level/cutscene roster remains missing; mission links are pending.
+
+## Latest handover — 2026-12-18
+
+- `CIV_EGY_1948_CHILD_A01` reference v001 and its newly prepared prompt were explicitly approved. The character's visual historical details remain unverified.
+- `CIV_EGY_1956_MALE_ADULT_A01` is the first active queue entry and awaits its own START before research; no START response was received.
+- Production is paused for handover. Consult `CHECKPOINT.md` and `RESUME_INSTRUCTIONS.md` for the precise next action; the 3D queue remains locked.

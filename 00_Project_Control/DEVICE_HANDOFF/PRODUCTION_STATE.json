@@ -1,15 +1,15 @@
 {
   "project_phase": "2D reference-image production",
   "generation_status": "PAUSED",
-  "current_task": "Handoff prepared; no image generation resumed",
-  "last_completed_character": "CIV_EGY_1948_OLDER_ADULT_A01",
-  "next_incomplete_character": "CIV_EGY_1948_CHILD_A01",
+  "current_task": "Handover: CIV_EGY_1948_CHILD_A01 reference v001 approved; CIV_EGY_1956_MALE_ADULT_A01 awaits individual START",
+  "last_completed_character": "CIV_EGY_1948_CHILD_A01",
+  "next_incomplete_character": "CIV_EGY_1956_MALE_ADULT_A01",
   "catalog_total": 139,
-  "generated_image_files": 40,
-  "approved_character_count": 34,
+  "generated_image_files": 41,
+  "approved_character_count": 35,
   "pending_review_count": 2,
-  "deferred_character_count": 4,
-  "not_started_active_count": 98,
+  "deferred_character_count": 7,
+  "not_started_active_count": 97,
   "failed_or_interrupted_tasks": 0,
   "approved_character_ids": [
     "EGY_1948_INFANTRY_SOLDIER_A01",
@@ -45,7 +45,8 @@
     "GBR_1956_PARATROOPER_A01",
     "CIV_EGY_1948_MALE_ADULT_A01",
     "CIV_EGY_1948_FEMALE_ADULT_A01",
-    "CIV_EGY_1948_OLDER_ADULT_A01"
+    "CIV_EGY_1948_OLDER_ADULT_A01",
+    "CIV_EGY_1948_CHILD_A01"
   ],
   "awaiting_review": {
     "EGY_1967_INFANTRY_OFFICER_A01": "characters/egyptian/EGY_1967_INFANTRY_OFFICER_A01/Reference/EGY_1967_INFANTRY_OFFICER_A01_REFERENCE_v001.png",
@@ -61,7 +62,6 @@
     "GBR_1956_AIRCREW_A01"
   ],
   "active_queue_character_ids": [
-    "CIV_EGY_1948_CHILD_A01",
     "CIV_EGY_1956_MALE_ADULT_A01",
     "CIV_EGY_1956_FEMALE_ADULT_A01",
     "CIV_EGY_1956_OLDER_ADULT_A01",
@@ -166,9 +166,9 @@
     "generation_settings": "UNVERIFIED_SETTINGS — repository has no confirmed dimensions, aspect ratio, negative prompt or generation-tool configuration"
   },
   "3d_queue_status": "LOCKED",
-  "latest_checkpoint_timestamp": "2026-12-18T19:07:53.189+02:00",
+  "latest_checkpoint_timestamp": "2026-12-18T21:30:54+02:00",
   "git_branch": "main",
   "git_remote": "https://github.com/Maha4Gaber/SalahEldin_CharacterFactory.git",
   "git_upstream_tracking": "origin/main",
-  "pre_handoff_commit": "fa4d924003fa628607e78125d15bf26d780f1ba8"
+  "pre_handoff_commit": "5722486c980f71b4a5b97befc260dfbfa2a313c6"
 }

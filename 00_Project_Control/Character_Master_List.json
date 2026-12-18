@@ -1428,10 +1428,10 @@
       "Story / Mission Link Status": "HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED",
       "Character Reusability": "Reusable age/gender base with period-specific outfit; not a named character.",
       "Production Priority": "P3",
-      "Current Scope Status": "ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING",
-      "Character Production Status": "NOT_STARTED; AWAITING_USER_START",
+      "Current Scope Status": "REFERENCE_COMPLETED_QUEUE; USER_APPROVED; MISSION_LINK_PENDING",
+      "Character Production Status": "REFERENCE_APPROVED",
       "Variant Group": "CIV_CHILD",
-      "Notes": "Candidate only; exact event and appearance are not established. Verify before production.",
+      "Notes": "Reference v001 explicitly approved; SHA-256 16981d5bf041708442ee897d18a5ac9fda340e408838452d61ae2124abc7ae96. Child-specific historical appearance remains unverified; 3D locked.",
       "Evidence / Reference Requirements": "Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.",
       "Catalog Inclusion Rationale": "Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.",
       "Potential Game Function": "Background/crowd NPC candidate; scene placement pending."

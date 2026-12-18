@@ -153,6 +153,10 @@ No new GLB generation, Blender QC, or integration work has started.
 | Date not recorded | CIV_EGY_1948_OLDER_ADULT_A01 | Concept prompt | APPROVE AND GENERATE | User approved prompt and authorized image generation; separate image approval required. |
 | Date not recorded | CIV_EGY_1948_OLDER_ADULT_A01 | Reference v001 generated | PENDING USER IMAGE REVIEW | Saved without overwriting; SHA-256 `f58cb42164e14f1ba1bfcd39a9be3ead2ed718172a5e83b4322f60e794e02409`. Not approved; clothing and hair are interpretations. |
 | Date not recorded | CIV_EGY_1948_OLDER_ADULT_A01 | Reference v001 reviewed | APPROVE | Reference explicitly approved after historical limitations disclosed; next candidate: `CIV_EGY_1948_CHILD_A01`. |
+| 2026-12-18T21:00:10+02:00 | CIV_EGY_1948_CHILD_A01 | Candidate announced | START | User authorized starting this character; a new proposed brief and prompt await separate prompt approval. No image generated; 3D remains locked. |
+| 2026-12-18 | CIV_EGY_1948_CHILD_A01 | Concept prompt | APPROVE AND GENERATE | User approved the new prompt and generation with available tool defaults; image approval remains separate. |
+| 2026-12-18 | CIV_EGY_1948_CHILD_A01 | Reference v001 generated | PENDING USER IMAGE REVIEW | Saved without overwriting; SHA-256 `16981d5bf041708442ee897d18a5ac9fda340e408838452d61ae2124abc7ae96`; child-specific historical evidence remains missing. |
+| 2026-12-18 | CIV_EGY_1948_CHILD_A01 | Reference v001 reviewed | APPROVE | User explicitly approved the image; historical appearance remains unverified. Next candidate: `CIV_EGY_1956_MALE_ADULT_A01`. |
 
 For future entries, record the timestamp, announced details, command,
 reason/feedback, confirmation where required, and resulting queue/status

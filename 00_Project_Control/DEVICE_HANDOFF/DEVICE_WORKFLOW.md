@@ -18,6 +18,7 @@
 ## Shared system
 
 - Same GitHub repository, different GitHub accounts.
+- Handover and continuation apply on either device. Confirm the current device and actual repository state rather than inferring them from role labels.
 - Meshy AI uses the same account on both computers.
 - Pull before changes; push only when safely synchronized.
 - Never force-push or overwrite newer remote changes.
