@@ -1,0 +1,16 @@
+{
+  "name": "salah-eldin-character-factory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local, approval-gated 3D character production controller",
+  "scripts": {
+    "3d:preflight": "node scripts/3d-production.mjs preflight",
+    "3d:estimate": "node scripts/3d-production.mjs estimate",
+    "3d:approve": "node scripts/3d-production.mjs approve",
+    "3d:produce": "node scripts/3d-production.mjs produce",
+    "3d:status": "node scripts/3d-production.mjs status",
+    "3d:validate": "node scripts/3d-production.mjs validate",
+    "3d:report": "node scripts/3d-production.mjs report",
+    "test:3d": "node --test scripts/3d-production.test.mjs"
+  }
+}

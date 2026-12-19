@@ -1,0 +1,28 @@
+{
+  "requestId": "REQ-20261219170356-5c89bed2",
+  "planHash": "5c89bed2abb2f7223e55d885918aec1f8f7ca59a629a39fa49794cfb645384bb",
+  "schemaVersion": "1.0",
+  "createdAt": "2026-12-19T17:03:56.902Z",
+  "characterIds": [
+    "EGY_1948_INFANTRY_SOLDIER_A01"
+  ],
+  "operations": [
+    "image-to-3d"
+  ],
+  "totalCredits": null,
+  "snapshotEstimate": 15,
+  "approvalReady": false,
+  "perCharacter": [
+    {
+      "characterId": "EGY_1948_INFANTRY_SOLDIER_A01",
+      "estimates": [
+        {
+          "operation": "image-to-3d",
+          "credits": null,
+          "liveDryRun": false,
+          "error": "Meshy dry-run failed."
+        }
+      ]
+    }
+  ]
+}

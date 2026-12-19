@@ -1,0 +1,28 @@
+{
+  "requestId": "REQ-20261219165612-8cfddc2e",
+  "planHash": "8cfddc2eda0b33c9d648d48869a1d6d5fd8aa28d1821cd74def6146636080718",
+  "schemaVersion": "1.0",
+  "createdAt": "2026-12-19T16:56:12.941Z",
+  "characterIds": [
+    "EGY_1948_INFANTRY_SOLDIER_A01"
+  ],
+  "operations": [
+    "image-to-3d"
+  ],
+  "totalCredits": null,
+  "snapshotEstimate": 15,
+  "approvalReady": false,
+  "perCharacter": [
+    {
+      "characterId": "EGY_1948_INFANTRY_SOLDIER_A01",
+      "estimates": [
+        {
+          "operation": "image-to-3d",
+          "credits": null,
+          "liveDryRun": false,
+          "error": "Meshy CLI is not installed or not on PATH."
+        }
+      ]
+    }
+  ]
+}

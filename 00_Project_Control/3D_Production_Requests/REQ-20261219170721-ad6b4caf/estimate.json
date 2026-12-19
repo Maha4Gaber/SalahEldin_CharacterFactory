@@ -1,0 +1,28 @@
+{
+  "requestId": "REQ-20261219170721-ad6b4caf",
+  "planHash": "ad6b4cafe71a89caa05c5a775cfc26ba768008fa075753c419acec73f0133a2e",
+  "schemaVersion": "1.0",
+  "createdAt": "2026-12-19T17:07:21.083Z",
+  "characterIds": [
+    "EGY_1948_INFANTRY_SOLDIER_A01"
+  ],
+  "operations": [
+    "image-to-3d"
+  ],
+  "totalCredits": null,
+  "snapshotEstimate": 15,
+  "approvalReady": false,
+  "perCharacter": [
+    {
+      "characterId": "EGY_1948_INFANTRY_SOLDIER_A01",
+      "estimates": [
+        {
+          "operation": "image-to-3d",
+          "credits": null,
+          "liveDryRun": false,
+          "error": "Meshy dry-run did not contain a valid estimated credit cost."
+        }
+      ]
+    }
+  ]
+}

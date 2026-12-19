@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "catalog_path": "00_Project_Control/Character_Master_List.json",
+  "approved_reference_queue_path": "00_Project_Control/Character_Reference_Completed_Queue.json",
+  "active_3d_queue_path": "00_Project_Control/Character_3D_Active_Queue.json",
+  "deferred_3d_queue_path": "00_Project_Control/Character_3D_Deferred_Queue.json",
+  "completed_3d_queue_path": "00_Project_Control/Character_3D_Completed_Queue.json",
+  "request_directory": "00_Project_Control/3D_Production_Requests",
+  "mesh_cli_command": "meshy",
+  "mesh_cli_minimum_version": "1.0.1",
+  "mesh_cli_tested_node_majors": [
+    22,
+    24
+  ],
+  "image_to_3d": {
+    "ai_model": "meshy-t2.5",
+    "texture_model": "meshy-n1",
+    "target_polycount": 15000,
+    "target_formats": [
+      "glb"
+    ]
+  },
+  "rig_types": {
+    "EGY_1948_INFANTRY_SOLDIER_A01": "biped"
+  },
+  "default_operations": [
+    "image-to-3d",
+    "rigging",
+    "animation"
+  ],
+  "pricing_snapshot": {
+    "reviewed_on": "2026-12-19",
+    "source": "https://docs.meshy.ai/en/api/pricing",
+    "credits": {
+      "image_to_3d_t2_5_n1": 15,
+      "biped_rigging": 5,
+      "animation_per_action": 3
+    },
+    "use_for_display_only": true
+  },
+  "animation_catalog_files": [
+    "00_Project_Control/MASTER_ANIMATION_CATALOG.json",
+    "00_Project_Control/ANIMATION_PRESETS.json",
+    "00_Project_Control/CHARACTER_ANIMATION_MAP.json",
+    "00_Project_Control/MESHY_ANIMATION_LIBRARY.json"
+  ],
+  "request_max_age_minutes": 60,
+  "task_timeout_seconds": 3600,
+  "quality_policy": {
+    "automatic_acceptance": false,
+    "require_user_final_review": true,
+    "do_not_retry_paid_tasks": true
+  }
+}

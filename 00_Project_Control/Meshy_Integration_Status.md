@@ -6,11 +6,12 @@
 
 ## Local workspace audit
 
-- The `meshy` executable was not found on PATH.
-- `npm.cmd list -g meshy-cli --depth=0` reported an empty global package entry.
-- `MESHY_API_KEY` is not set in the current process environment.
-- Authentication status is **not verified**. Without the CLI, no Meshy auth-status command was run; a stored browser sign-in cannot be inferred from environment variables.
-- No password or API secret was requested or displayed.
+- Official Meshy CLI `1.2.0` is installed globally and detected by the controller.
+- Node.js `26.15.0` ran CLI version, doctor, authentication, balance, catalog, and dry-run commands successfully. The CLI documentation tests Node 22 and 24; generation/download compatibility under Node 26 remains unverified until a paid task is approved.
+- `meshy doctor` passed local setup checks.
+- OAuth/browser device-code authentication is **valid** with the default profile.
+- Live credit balance: **1,455** (1,240 monthly; 215 permanent).
+- No password, API key, access token, or credential-store contents were requested or stored in project files.
 - Existing local Meshy output: 3 GLB files under `meshy/generations/`; none is the planned A01 output path. Do not treat legacy GLBs as approved production deliverables.
 
 ## Current official options reviewed
@@ -33,7 +34,20 @@ For animations, the v2 library endpoint is `GET /openapi/v2/animations/library` 
 
 The official CLI documentation specifies installation with `npm install -g meshy-cli`, verification with `meshy --version` and `meshy doctor`, and interactive account login with `meshy auth login`. The login is a browser device-code flow; it does not require sharing a password. Installation and authentication are separate checks. Do not install or authenticate on the user's behalf without an explicit setup request; do not start a paid task without explicit approval for that task.
 
-No Meshy task IDs, paid jobs, or credit debits were created during this plan update. Failed, timed-out, or uncertain jobs must be reconciled before asking about or attempting a retry.
+No Meshy task IDs, paid jobs, or credit debits were created during this integration setup. Failed, timed-out, or uncertain jobs must be reconciled before asking about or attempting a retry.
+
+## Setup verification — 2026-12-19
+
+- CLI installation: official Meshy CLI `1.2.0`.
+- Local diagnostics: `meshy doctor` passed.
+- Authentication: OAuth device-code login succeeded for the default profile.
+- Live balance: 1,455 credits total (1,240 monthly; 215 permanent).
+- A01 asset preflight: catalog record, approved reference, SHA-256, brief, and source register pass.
+- A01 output target: `characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Generation/EGY_1948_INFANTRY_SOLDIER_A01_GENERATION_v001.glb` is available and no existing file is overwritten.
+- A01 T2.5/N1 endpoint dry-run: valid request and no task submission, but the response did not expose an estimated-credit field.
+- Generic `meshy make --dry-run` returned a 30-credit estimate for its default M7/4K PBR request. That estimate is not substituted for the controller's T2.5/N1 request.
+- Published project snapshot remains 15 credits for T2.5/N1 and is display-only until a live exact estimate succeeds.
+- No credits were spent and no Meshy generation, rigging, animation, subscription, or credit-purchase operation was launched.
 
 ## Official references
 

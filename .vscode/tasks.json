@@ -11,6 +11,91 @@
       "presentation": {
         "reveal": "never"
       }
+    },
+    {
+      "label": "3D: Test Controller",
+      "type": "process",
+      "command": "npm.cmd",
+      "args": ["run", "test:3d"],
+      "problemMatcher": []
+    },
+    {
+      "label": "3D: Preflight",
+      "type": "process",
+      "command": "npm.cmd",
+      "args": ["run", "3d:preflight", "--", "--ids", "${input:characterId}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "3D: Estimate",
+      "type": "process",
+      "command": "npm.cmd",
+      "args": ["run", "3d:estimate", "--", "--ids", "${input:characterId}", "--operations", "${input:operations}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "3D: Approve Estimate",
+      "type": "process",
+      "command": "npm.cmd",
+      "args": ["run", "3d:approve", "--", "--request-id", "${input:requestId}", "--phrase", "${input:approvalPhrase}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "3D: Produce Approved Request",
+      "type": "process",
+      "command": "npm.cmd",
+      "args": ["run", "3d:produce", "--", "--request-id", "${input:requestId}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "3D: Status",
+      "type": "process",
+      "command": "npm.cmd",
+      "args": ["run", "3d:status", "--", "--request-id", "${input:requestIdOptional}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "3D: Validate",
+      "type": "process",
+      "command": "npm.cmd",
+      "args": ["run", "3d:validate", "--", "--request-id", "${input:requestId}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "3D: Report",
+      "type": "process",
+      "command": "npm.cmd",
+      "args": ["run", "3d:report", "--", "--request-id", "${input:requestId}"],
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "characterId",
+      "type": "promptString",
+      "description": "Comma-separated stable Character IDs"
+    },
+    {
+      "id": "operations",
+      "type": "promptString",
+      "description": "Operations: image-to-3d,rigging,animation",
+      "default": "image-to-3d"
+    },
+    {
+      "id": "requestId",
+      "type": "promptString",
+      "description": "3D request ID"
+    },
+    {
+      "id": "requestIdOptional",
+      "type": "promptString",
+      "description": "Optional request ID; leave blank for all",
+      "default": ""
+    },
+    {
+      "id": "approvalPhrase",
+      "type": "promptString",
+      "description": "APPROVE COST: <credits> FOR: <ID1,ID2>"
     }
   ]
 }
