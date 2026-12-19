@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "1.0",
+  "batchId": "BATCH-20261219-001",
+  "characterIds": [
+    "EGY_1973_AIR_DEFENSE_CREW_A01",
+    "EGY_1948_INFANTRY_NCO_A01",
+    "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+    "EGY_1979_1989_FIELD_MEDIC_A01",
+    "POL_EGY_1973_PATROL_OFFICER_A01",
+    "GBR_1956_PARATROOPER_A01",
+    "GBR_1956_INFANTRY_OFFICER_A01",
+    "ISR_1948_INFANTRY_SOLDIER_A01",
+    "ISR_1967_ARMORED_TANK_CREW_A01",
+    "ISR_1973_SIGNAL_OPERATOR_A01",
+    "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+    "CIV_EGY_1948_CHILD_A01",
+    "CIV_EGY_1948_MALE_ADULT_A01",
+    "CIV_EGY_1948_OLDER_ADULT_A01",
+    "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB",
+    "CIV_ISR_1967_OLDER_ADULT_A01"
+  ],
+  "operationsByCharacter": [
+    {
+      "characterId": "EGY_1973_AIR_DEFENSE_CREW_A01",
+      "operations": []
+    },
+    {
+      "characterId": "EGY_1948_INFANTRY_NCO_A01",
+      "operations": []
+    },
+    {
+      "characterId": "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+      "operations": []
+    },
+    {
+      "characterId": "EGY_1979_1989_FIELD_MEDIC_A01",
+      "operations": []
+    },
+    {
+      "characterId": "POL_EGY_1973_PATROL_OFFICER_A01",
+      "operations": []
+    },
+    {
+      "characterId": "GBR_1956_PARATROOPER_A01",
+      "operations": []
+    },
+    {
+      "characterId": "GBR_1956_INFANTRY_OFFICER_A01",
+      "operations": []
+    },
+    {
+      "characterId": "ISR_1948_INFANTRY_SOLDIER_A01",
+      "operations": []
+    },
+    {
+      "characterId": "ISR_1967_ARMORED_TANK_CREW_A01",
+      "operations": []
+    },
+    {
+      "characterId": "ISR_1973_SIGNAL_OPERATOR_A01",
+      "operations": []
+    },
+    {
+      "characterId": "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+      "operations": []
+    },
+    {
+      "characterId": "CIV_EGY_1948_CHILD_A01",
+      "operations": []
+    },
+    {
+      "characterId": "CIV_EGY_1948_MALE_ADULT_A01",
+      "operations": []
+    },
+    {
+      "characterId": "CIV_EGY_1948_OLDER_ADULT_A01",
+      "operations": []
+    },
+    {
+      "characterId": "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB",
+      "operations": []
+    },
+    {
+      "characterId": "CIV_ISR_1967_OLDER_ADULT_A01",
+      "operations": []
+    }
+  ],
+  "totalCredits": null,
+  "publishedSnapshotCredits": null,
+  "profileFingerprint": "7768224fa89edb4917377e52028a10ca26fea962a8f26af7314632313611e1fa",
+  "preflightFingerprint": "260033a1ccafb5ff4d8b01063b83796d1d63bc197bab876b0e3f26e73eab794e",
+  "createdAt": "2026-12-19T22:14:56.626Z",
+  "requestId": "BATCH-20261219-001-59addde371",
+  "planHash": "59addde37126ceb273e0751c945ec460bee605e8e11c10ea1e10ba2239c0cf7d",
+  "costingReady": false,
+  "preflightReady": false,
+  "authorizationReady": false,
+  "authorizationBlockers": [
+    "UNKNOWN_OR_UNVERIFIED_REQUIRED_COST",
+    "PREFLIGHT_BLOCKED",
+    "LIVE_MESHY_BALANCE_NOT_CHECKED"
+  ],
+  "balance": {
+    "status": "NOT_CHECKED",
+    "availableCredits": null,
+    "observedAt": null
+  },
+  "perCharacter": [
+    {
+      "characterId": "EGY_1973_AIR_DEFENSE_CREW_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "EGY_1948_INFANTRY_NCO_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "EGY_1979_1989_FIELD_MEDIC_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "POL_EGY_1973_PATROL_OFFICER_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "GBR_1956_PARATROOPER_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "GBR_1956_INFANTRY_OFFICER_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "ISR_1948_INFANTRY_SOLDIER_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "ISR_1967_ARMORED_TANK_CREW_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "ISR_1973_SIGNAL_OPERATOR_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "CIV_EGY_1948_CHILD_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "CIV_EGY_1948_MALE_ADULT_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "CIV_EGY_1948_OLDER_ADULT_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    },
+    {
+      "characterId": "CIV_ISR_1967_OLDER_ADULT_A01",
+      "status": "UNKNOWN",
+      "totalCredits": null,
+      "operations": [],
+      "reason": "Character production configuration is missing or not verified."
+    }
+  ]
+}

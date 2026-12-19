@@ -1,6 +1,8 @@
 # Batch Production Authorization Policy
 
-No approval is active in the v4 manifest.
+No production or delivery approval is active in the v4 manifest. The batch
+controller now implements the approval binding described here, but the current
+16-character estimate is unknown and therefore cannot be authorized.
 
 ## Required approval record
 
@@ -16,9 +18,10 @@ A future approval must bind all of the following:
 APPROVE BATCH: <BATCH_ID> CREDITS: <MAXIMUM> FOR: <CHARACTER_ID1,CHARACTER_ID2>
 ```
 
-The current controller does **not** implement this format. Do not pass this
-phrase to `3d:approve` or treat it as accepted until a tested batch controller
-implements and verifies the binding.
+Use `npm.cmd run batch:authorize` only after every required cost is verified,
+the manifest-bound estimate is current, a fresh balance record is available,
+and the user has supplied the exact phrase. The current A01 `3d:approve`
+command is separate and must not be used for batch authorization.
 
 ## Safety rules
 
@@ -33,3 +36,5 @@ implements and verifies the binding.
   scope automatically.
 - No Git push is authorized by a production-only approval unless delivery is
   explicitly included.
+- Batch tests use a fake runner only. They do not prove that a real Meshy CLI
+  task request is supported or authorize a live task.

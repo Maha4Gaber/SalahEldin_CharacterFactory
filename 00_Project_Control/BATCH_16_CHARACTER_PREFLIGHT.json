@@ -1,0 +1,1273 @@
+{
+  "schemaVersion": "1.0",
+  "batchId": "BATCH-20261219-001",
+  "checkedAt": "2026-12-19T22:14:27.120Z",
+  "requestedCharacterCount": 16,
+  "uniqueCharacterCount": 16,
+  "masterCatalogRecordCount": 139,
+  "approvedReferenceCount": 14,
+  "active3dCount": 14,
+  "referenceEligibleCount": 14,
+  "readyCount": 0,
+  "needsConfigurationCount": 7,
+  "missingSourceRegisterCount": 7,
+  "missingBriefCount": 0,
+  "deferredCount": 0,
+  "invalidCatalogIdCount": 1,
+  "existingGlbCount": 0,
+  "existingTaskCount": 0,
+  "blockedCount": 16,
+  "authorizationReady": false,
+  "characters": [
+    {
+      "index": 1,
+      "characterId": "EGY_1973_AIR_DEFENSE_CREW_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "Egyptian military",
+      "historicalPeriod": "1973",
+      "role": "Air-defense crew member",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "UNKNOWN; do not infer.",
+      "weaponRequirements": "UNKNOWN; assign only with period-specific evidence.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/egyptian/EGY_1973_AIR_DEFENSE_CREW_A01/Reference/EGY_1973_AIR_DEFENSE_CREW_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "3c1e2586159b6c6a32a8b8bd83e2194237630f1400217afb6bb029fa1ce4fac7",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/egyptian/EGY_1973_AIR_DEFENSE_CREW_A01/Reference/EGY_1973_AIR_DEFENSE_CREW_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/EGY_1973_AIR_DEFENSE_CREW_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-1973-010",
+          "REF-1973-002"
+        ],
+        "matchedIds": [
+          "REF-1973-010",
+          "REF-1973-002"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://commons.wikimedia.org/wiki/File:Egyptian_soldier,_1973.jpg",
+          "https://english.ahram.org.eg/News/337243.aspx"
+        ],
+        "matchedUrls": [
+          "https://commons.wikimedia.org/wiki/File:Egyptian_soldier,_1973.jpg",
+          "https://english.ahram.org.eg/News/337243.aspx"
+        ],
+        "missingUrls": [],
+        "ready": true
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "NEEDS_CONFIGURATION"
+    },
+    {
+      "index": 2,
+      "characterId": "EGY_1948_INFANTRY_NCO_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "Egyptian military",
+      "historicalPeriod": "1948",
+      "role": "NCO candidate",
+      "clothingRequirements": "SUPPORTED APPROXIMATION (low confidence): plain muted light-khaki field jacket/tunic based only on an unverified transcription describing an Egyptian infantry corporal's 1948–49 clothing. Matching-tone trousers are a PLAUSIBLE INTERPRETATION. Neither is candidate-specific; exact cut/material unknown.",
+      "equipmentRequirements": "UNKNOWN; omit webbing, ammunition, backpack, and personal equipment unless stronger candidate-appropriate evidence is found.",
+      "weaponRequirements": "UNKNOWN; omit. No specific weapon or model is supported for this candidate.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [
+        "REF-1948-001"
+      ],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/egyptian/EGY_1948_INFANTRY_NCO_A01/Reference/EGY_1948_INFANTRY_NCO_A01_REFERENCE_v002.png",
+        "version": "v002",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "50c609553ca0341c26055a3d6e4f81e93cbc182e44b2fd644055d7bca4043d7a",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/egyptian/EGY_1948_INFANTRY_NCO_A01/Reference/EGY_1948_INFANTRY_NCO_A01_REFERENCE_v001.png",
+          "characters/egyptian/EGY_1948_INFANTRY_NCO_A01/Reference/EGY_1948_INFANTRY_NCO_A01_REFERENCE_v002.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/EGY_1948_INFANTRY_NCO_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-1948-007",
+          "REF-1948-003",
+          "REF-1948-004",
+          "REF-1948-001"
+        ],
+        "matchedIds": [
+          "REF-1948-007",
+          "REF-1948-003",
+          "REF-1948-004",
+          "REF-1948-001"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://www.jstor.org/stable/4283094",
+          "https://collections.yadvashem.org/en/photos/99913",
+          "https://www.junpin360.com/material/book/2012-10-24/1425.html",
+          "https://www.ospreypublishing.com/us/arab-armies-of-the-middle-east-wars-194873-9780850454512/"
+        ],
+        "matchedUrls": [
+          "https://www.jstor.org/stable/4283094",
+          "https://collections.yadvashem.org/en/photos/99913",
+          "https://www.junpin360.com/material/book/2012-10-24/1425.html",
+          "https://www.ospreypublishing.com/us/arab-armies-of-the-middle-east-wars-194873-9780850454512/"
+        ],
+        "missingUrls": [],
+        "ready": true
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "NEEDS_CONFIGURATION"
+    },
+    {
+      "index": 3,
+      "characterId": "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "Egyptian military",
+      "historicalPeriod": "1979_1989",
+      "role": "Infantry soldier",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "UNKNOWN; do not infer.",
+      "weaponRequirements": "UNKNOWN; assign only with period-specific evidence.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/egyptian/EGY_1979_1989_INFANTRY_SOLDIER_A01/Reference/EGY_1979_1989_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "3752203a84f3f2e75681c73eda1585862e5c7f38fea4e2082a52e531f9f5de9f",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/egyptian/EGY_1979_1989_INFANTRY_SOLDIER_A01/Reference/EGY_1979_1989_INFANTRY_SOLDIER_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/EGY_1979_1989_INFANTRY_SOLDIER_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-1980S-001"
+        ],
+        "matchedIds": [
+          "REF-1980S-001"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://commons.wikimedia.org/wiki/File:Egyptian_soldiers_line_up_in_a_column_to_await_further_orders_during_Exercise_Bright_Star_%2782_DF-ST-82-10154.jpg",
+          "https://catalog.archives.gov/id/6347656"
+        ],
+        "matchedUrls": [
+          "https://commons.wikimedia.org/wiki/File:Egyptian_soldiers_line_up_in_a_column_to_await_further_orders_during_Exercise_Bright_Star_%2782_DF-ST-82-10154.jpg"
+        ],
+        "missingUrls": [
+          "https://catalog.archives.gov/id/6347656"
+        ],
+        "ready": false
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "MISSING_SOURCE_REGISTER"
+    },
+    {
+      "index": 4,
+      "characterId": "EGY_1979_1989_FIELD_MEDIC_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "Egyptian military",
+      "historicalPeriod": "1979_1989",
+      "role": "Military medical support",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "UNKNOWN; do not infer.",
+      "weaponRequirements": "UNKNOWN; assign only with period-specific evidence.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/egyptian/EGY_1979_1989_FIELD_MEDIC_A01/Reference/EGY_1979_1989_FIELD_MEDIC_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "48db0c978c349a3859b8f55adfd9c1054164d54676040a0bfde0a1d5b3276ff0",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/egyptian/EGY_1979_1989_FIELD_MEDIC_A01/Reference/EGY_1979_1989_FIELD_MEDIC_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/EGY_1979_1989_FIELD_MEDIC_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-1980S-002",
+          "REF-1980S-001"
+        ],
+        "matchedIds": [
+          "REF-1980S-002",
+          "REF-1980S-001"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://mksegypt.org/ar/laws/24506",
+          "https://commons.wikimedia.org/wiki/File:Egyptian_soldiers_line_up_in_a_column_to_await_further_orders_during_Exercise_Bright_Star_%2782_DF-ST-82-10154.jpg"
+        ],
+        "matchedUrls": [
+          "https://mksegypt.org/ar/laws/24506",
+          "https://commons.wikimedia.org/wiki/File:Egyptian_soldiers_line_up_in_a_column_to_await_further_orders_during_Exercise_Bright_Star_%2782_DF-ST-82-10154.jpg"
+        ],
+        "missingUrls": [],
+        "ready": true
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "NEEDS_CONFIGURATION"
+    },
+    {
+      "index": 5,
+      "characterId": "POL_EGY_1973_PATROL_OFFICER_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Police & Security",
+      "faction": "Egyptian public security",
+      "historicalPeriod": "1973",
+      "role": "Police patrol officer candidate",
+      "clothingRequirements": "No direct 1973 police-uniform reference identified; clothing details remain unverified.",
+      "equipmentRequirements": "N/A unless the confirmed narrative requires it.",
+      "weaponRequirements": "N/A unless confirmed by narrative.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/egyptian/POL_EGY_1973_PATROL_OFFICER_A01/Reference/POL_EGY_1973_PATROL_OFFICER_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "d1736cc537f0ba0084d00be536b5ce6534fe35f596b42c1daae11b8c34af364a",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/egyptian/POL_EGY_1973_PATROL_OFFICER_A01/Reference/POL_EGY_1973_PATROL_OFFICER_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/POL_EGY_1973_PATROL_OFFICER_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [],
+        "matchedIds": [],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://english.ahram.org.eg/NewsContent/1/2/478756/Egypt/Society/In-Photos-Egypt;s-unsung-war-photographers--Immort.aspx",
+          "https://www.rosalux.de/en/news/id/51541/in-egypt-the-police-are-soldiers-for-the-regime"
+        ],
+        "matchedUrls": [
+          "https://english.ahram.org.eg/NewsContent/1/2/478756/Egypt/Society/In-Photos-Egypt;s-unsung-war-photographers--Immort.aspx"
+        ],
+        "missingUrls": [
+          "https://www.rosalux.de/en/news/id/51541/in-egypt-the-police-are-soldiers-for-the-regime"
+        ],
+        "ready": false
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "MISSING_SOURCE_REGISTER"
+    },
+    {
+      "index": 6,
+      "characterId": "GBR_1956_PARATROOPER_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "British military (event confirmation required)",
+      "historicalPeriod": "1956",
+      "role": "Paratrooper candidate",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "UNKNOWN; do not infer.",
+      "weaponRequirements": "UNKNOWN; assign only with period-specific evidence.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/british/GBR_1956_PARATROOPER_A01/Reference/GBR_1956_PARATROOPER_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "50cab39aa622e55486a8c29500a98a3cdaeda14ff60a1bb4de5fb59b82718186",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/british/GBR_1956_PARATROOPER_A01/Reference/GBR_1956_PARATROOPER_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/GBR_1956_PARATROOPER_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-GBR-1956-001",
+          "REF-GBR-1956-002",
+          "REF-GBR-1956-003"
+        ],
+        "matchedIds": [
+          "REF-GBR-1956-001",
+          "REF-GBR-1956-002",
+          "REF-GBR-1956-003"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://www.iwm.org.uk/history/cold-war/end-of-empire/suez-crisis/operation-musketeer",
+          "https://www.iwm.org.uk/collections/item/object/205212447",
+          "https://www.paradata.org.uk/content/4663703-denison-and-parachute-smocks"
+        ],
+        "matchedUrls": [
+          "https://www.iwm.org.uk/history/cold-war/end-of-empire/suez-crisis/operation-musketeer",
+          "https://www.iwm.org.uk/collections/item/object/205212447",
+          "https://www.paradata.org.uk/content/4663703-denison-and-parachute-smocks"
+        ],
+        "missingUrls": [],
+        "ready": true
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "NEEDS_CONFIGURATION"
+    },
+    {
+      "index": 7,
+      "characterId": "GBR_1956_INFANTRY_OFFICER_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "British military (event confirmation required)",
+      "historicalPeriod": "1956",
+      "role": "Infantry officer",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "UNKNOWN; do not infer.",
+      "weaponRequirements": "UNKNOWN; assign only with period-specific evidence.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/british/GBR_1956_INFANTRY_OFFICER_A01/Reference/GBR_1956_INFANTRY_OFFICER_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "4da78f3afcc604879d99b56853f30ba46a51f1b8d73ceda2442872eff2be8b8d",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/british/GBR_1956_INFANTRY_OFFICER_A01/Reference/GBR_1956_INFANTRY_OFFICER_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/GBR_1956_INFANTRY_OFFICER_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-GBR-1956-001",
+          "REF-GBR-1956-002"
+        ],
+        "matchedIds": [
+          "REF-GBR-1956-001",
+          "REF-GBR-1956-002"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://www.iwm.org.uk/history/cold-war/end-of-empire/suez-crisis/operation-musketeer",
+          "https://www.iwm.org.uk/collections/item/object/205212447"
+        ],
+        "matchedUrls": [
+          "https://www.iwm.org.uk/history/cold-war/end-of-empire/suez-crisis/operation-musketeer",
+          "https://www.iwm.org.uk/collections/item/object/205212447"
+        ],
+        "missingUrls": [],
+        "ready": true
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "NEEDS_CONFIGURATION"
+    },
+    {
+      "index": 8,
+      "characterId": "ISR_1948_INFANTRY_SOLDIER_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "Israeli military",
+      "historicalPeriod": "1948",
+      "role": "Infantry soldier",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "UNKNOWN; do not infer.",
+      "weaponRequirements": "UNKNOWN; assign only with period-specific evidence.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/israeli/ISR_1948_INFANTRY_SOLDIER_A01/Reference/ISR_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "dc12f34e1ccfd080bca6568eebfbb5d1706ab60122952e7c4058c05fa2dae27b",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/israeli/ISR_1948_INFANTRY_SOLDIER_A01/Reference/ISR_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/ISR_1948_INFANTRY_SOLDIER_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-ISR-1948-001",
+          "REF-ISR-1948-002"
+        ],
+        "matchedIds": [
+          "REF-ISR-1948-001",
+          "REF-ISR-1948-002"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://commons.wikimedia.org/wiki/File:Israeli_soldiers_in_battle_with_the_Arab_village_of_Sassa.jpg",
+          "https://www.britannica.com/topic/Israel-Defense-Forces"
+        ],
+        "matchedUrls": [
+          "https://commons.wikimedia.org/wiki/File:Israeli_soldiers_in_battle_with_the_Arab_village_of_Sassa.jpg",
+          "https://www.britannica.com/topic/Israel-Defense-Forces"
+        ],
+        "missingUrls": [],
+        "ready": true
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "NEEDS_CONFIGURATION"
+    },
+    {
+      "index": 9,
+      "characterId": "ISR_1967_ARMORED_TANK_CREW_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "Israeli military",
+      "historicalPeriod": "1967",
+      "role": "Armored crew member",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "UNKNOWN; do not infer.",
+      "weaponRequirements": "UNKNOWN; assign only with period-specific evidence.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/israeli/ISR_1967_ARMORED_TANK_CREW_A01/Reference/ISR_1967_ARMORED_TANK_CREW_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "9c355b3fefed92196b523778ed6f842e996ec8523cf4e72b9643b6933d61f1a3",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/israeli/ISR_1967_ARMORED_TANK_CREW_A01/Reference/ISR_1967_ARMORED_TANK_CREW_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/ISR_1967_ARMORED_TANK_CREW_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-1967-001",
+          "REF-ISR-1967-002"
+        ],
+        "matchedIds": [
+          "REF-1967-001",
+          "REF-ISR-1967-002"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://history.state.gov/historicaldocuments/frus1964-68v19/ch2",
+          "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Israeli_Armoured_Unit.jpg"
+        ],
+        "matchedUrls": [
+          "https://history.state.gov/historicaldocuments/frus1964-68v19/ch2",
+          "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Israeli_Armoured_Unit.jpg"
+        ],
+        "missingUrls": [],
+        "ready": true
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "NEEDS_CONFIGURATION"
+    },
+    {
+      "index": 10,
+      "characterId": "ISR_1973_SIGNAL_OPERATOR_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "Israeli military",
+      "historicalPeriod": "1973",
+      "role": "Signals operator",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "UNKNOWN; do not infer.",
+      "weaponRequirements": "UNKNOWN; assign only with period-specific evidence.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/israeli/ISR_1973_SIGNAL_OPERATOR_A01/Reference/ISR_1973_SIGNAL_OPERATOR_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "e9c686d4e10a9e8ff8e19695edabdf121bf75b1cc61fd2a0b703e7cb6f54a875",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/israeli/ISR_1973_SIGNAL_OPERATOR_A01/Reference/ISR_1973_SIGNAL_OPERATOR_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/ISR_1973_SIGNAL_OPERATOR_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-ISR-1973-005",
+          "REF-ISR-1973-006",
+          "REF-ISR-1973-001"
+        ],
+        "matchedIds": [
+          "REF-ISR-1973-005",
+          "REF-ISR-1973-006",
+          "REF-ISR-1973-001"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://www.iwm.org.uk/collections/item/object/205117938",
+          "https://commons.wikimedia.org/wiki/File:0001_FL151618144.jpg",
+          "https://www.amutakesher.org.il/_Uploads/dbsAttachedFiles/Signal_Corps_Yom_Kippur_War_Eng_2.03.pdf",
+          "https://www.timesofisrael.com/the-yom-kippur-war-when-israels-arabs-didnt-rise-up/"
+        ],
+        "matchedUrls": [
+          "https://commons.wikimedia.org/wiki/File:0001_FL151618144.jpg",
+          "https://www.amutakesher.org.il/_Uploads/dbsAttachedFiles/Signal_Corps_Yom_Kippur_War_Eng_2.03.pdf",
+          "https://www.timesofisrael.com/the-yom-kippur-war-when-israels-arabs-didnt-rise-up/"
+        ],
+        "missingUrls": [
+          "https://www.iwm.org.uk/collections/item/object/205117938"
+        ],
+        "ready": false
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "MISSING_SOURCE_REGISTER"
+    },
+    {
+      "index": 11,
+      "characterId": "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Military",
+      "faction": "Israeli military",
+      "historicalPeriod": "1990_2011",
+      "role": "Infantry soldier",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "UNKNOWN; do not infer.",
+      "weaponRequirements": "UNKNOWN; assign only with period-specific evidence.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": false,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "UNAPPROVED_CANDIDATE_FOUND",
+        "path": null,
+        "version": null,
+        "exists": false,
+        "checksumMatches": false,
+        "expectedSha256": null,
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/israeli/ISR_1990_2011_INFANTRY_SOLDIER_A01/Reference/ISR_1990_2011_INFANTRY_SOLDIER_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/ISR_1990_2011_INFANTRY_SOLDIER_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-ISR-2006-001"
+        ],
+        "matchedIds": [
+          "REF-ISR-2006-001"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://www.britannica.com/topic/United-Nations-Resolution-1701",
+          "https://commons.wikimedia.org/wiki/File:Idf_back_from_lebanon.jpg"
+        ],
+        "matchedUrls": [
+          "https://commons.wikimedia.org/wiki/File:Idf_back_from_lebanon.jpg"
+        ],
+        "missingUrls": [
+          "https://www.britannica.com/topic/United-Nations-Resolution-1701"
+        ],
+        "ready": false
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "DEFERRED_REFERENCE_REVIEW",
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "NOT_IN_ACTIVE_3D_QUEUE_OR_DEFERRED",
+        "REFERENCE_EXISTS_BUT_NOT_APPROVED",
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "BLOCKED"
+    },
+    {
+      "index": 12,
+      "characterId": "CIV_EGY_1948_CHILD_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Civilian",
+      "faction": "Egyptian civilian",
+      "historicalPeriod": "1948",
+      "role": "Background/crowd civilian",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "N/A unless the confirmed narrative requires it.",
+      "weaponRequirements": "N/A unless confirmed by narrative.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/civilians/CIV_EGY_1948_CHILD_A01/Reference/CIV_EGY_1948_CHILD_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "16981d5bf041708442ee897d18a5ac9fda340e408838452d61ae2124abc7ae96",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/civilians/CIV_EGY_1948_CHILD_A01/Reference/CIV_EGY_1948_CHILD_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/CIV_EGY_1948_CHILD_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [],
+        "matchedIds": [],
+        "missingIds": [],
+        "sourceUrls": [],
+        "matchedUrls": [],
+        "missingUrls": [],
+        "ready": false
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "SOURCE_REGISTER_LINK_REQUIRED",
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "MISSING_SOURCE_REGISTER"
+    },
+    {
+      "index": 13,
+      "characterId": "CIV_EGY_1948_MALE_ADULT_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Civilian",
+      "faction": "Egyptian civilian",
+      "historicalPeriod": "1948",
+      "role": "Background/crowd civilian",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "N/A unless the confirmed narrative requires it.",
+      "weaponRequirements": "N/A unless confirmed by narrative.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/civilians/CIV_EGY_1948_MALE_ADULT_A01/Reference/CIV_EGY_1948_MALE_ADULT_A01_REFERENCE_v002.png",
+        "version": "v002",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "ee7c3f6f19c8ffe024a1225e1c7f9079ba2976aabe9313ce0eaa3e1d6b565272",
+        "override": {
+          "selected_reference_path": "characters/civilians/CIV_EGY_1948_MALE_ADULT_A01/Reference/CIV_EGY_1948_MALE_ADULT_A01_REFERENCE_v002.png",
+          "preserved_previous_reference_path": "characters/civilians/CIV_EGY_1948_MALE_ADULT_A01/Reference/CIV_EGY_1948_MALE_ADULT_A01_REFERENCE_v001.png",
+          "selected_version": "v002"
+        },
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/civilians/CIV_EGY_1948_MALE_ADULT_A01/Reference/CIV_EGY_1948_MALE_ADULT_A01_REFERENCE_v001.png",
+          "characters/civilians/CIV_EGY_1948_MALE_ADULT_A01/Reference/CIV_EGY_1948_MALE_ADULT_A01_REFERENCE_v002.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/CIV_EGY_1948_MALE_ADULT_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-CIV-EGY-1947-001"
+        ],
+        "matchedIds": [
+          "REF-CIV-EGY-1947-001"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://archivesspace.nyuad.nyu.edu/repositories/3/digital_objects/1638",
+          "https://findingaids.library.nyu.edu/akkasah/ad_mc_002/all/"
+        ],
+        "matchedUrls": [
+          "https://archivesspace.nyuad.nyu.edu/repositories/3/digital_objects/1638"
+        ],
+        "missingUrls": [
+          "https://findingaids.library.nyu.edu/akkasah/ad_mc_002/all/"
+        ],
+        "ready": false
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ],
+        "referenceOverride": "v002"
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "MISSING_SOURCE_REGISTER"
+    },
+    {
+      "index": 14,
+      "characterId": "CIV_EGY_1948_OLDER_ADULT_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Civilian",
+      "faction": "Egyptian civilian",
+      "historicalPeriod": "1948",
+      "role": "Background/crowd civilian",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "N/A unless the confirmed narrative requires it.",
+      "weaponRequirements": "N/A unless confirmed by narrative.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/civilians/CIV_EGY_1948_OLDER_ADULT_A01/Reference/CIV_EGY_1948_OLDER_ADULT_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "f58cb42164e14f1ba1bfcd39a9be3ead2ed718172a5e83b4322f60e794e02409",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/civilians/CIV_EGY_1948_OLDER_ADULT_A01/Reference/CIV_EGY_1948_OLDER_ADULT_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/CIV_EGY_1948_OLDER_ADULT_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [
+          "REF-CIV-EGY-UNDATED-001"
+        ],
+        "matchedIds": [
+          "REF-CIV-EGY-UNDATED-001"
+        ],
+        "missingIds": [],
+        "sourceUrls": [
+          "https://archivesspace.nyuad.nyu.edu/repositories/3/archival_objects/1284",
+          "https://findingaids.library.nyu.edu/akkasah/ad_mc_002/all/"
+        ],
+        "matchedUrls": [
+          "https://archivesspace.nyuad.nyu.edu/repositories/3/archival_objects/1284"
+        ],
+        "missingUrls": [
+          "https://findingaids.library.nyu.edu/akkasah/ad_mc_002/all/"
+        ],
+        "ready": false
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "MISSING_SOURCE_REGISTER"
+    },
+    {
+      "index": 15,
+      "characterId": "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": false,
+      "characterType": null,
+      "faction": null,
+      "historicalPeriod": null,
+      "role": null,
+      "clothingRequirements": null,
+      "equipmentRequirements": null,
+      "weaponRequirements": null,
+      "historicalConfidence": null,
+      "catalogSourceRefs": [],
+      "active3d": false,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "UNAPPROVED_CANDIDATE_FOUND",
+        "path": null,
+        "version": null,
+        "exists": false,
+        "checksumMatches": false,
+        "expectedSha256": null,
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB_REFERENCE_v001.png",
+          "characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB_REFERENCE_v002.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB_Character_Brief.md",
+        "exists": false
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [],
+        "matchedIds": [],
+        "missingIds": [],
+        "sourceUrls": [],
+        "matchedUrls": [],
+        "missingUrls": [],
+        "ready": false
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "CHARACTER_ID_NOT_IN_MASTER_CATALOG",
+          "VARIANT_NOT_A_STABLE_CATALOG_ID"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "CHARACTER_ID_NOT_IN_MASTER_CATALOG",
+        "NOT_IN_ACTIVE_3D_QUEUE_OR_DEFERRED",
+        "REFERENCE_EXISTS_BUT_NOT_APPROVED",
+        "CHARACTER_BRIEF_MISSING",
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "BLOCKED"
+    },
+    {
+      "index": 16,
+      "characterId": "CIV_ISR_1967_OLDER_ADULT_A01",
+      "idFormatValid": true,
+      "duplicateId": false,
+      "catalogRecordExists": true,
+      "characterType": "Civilian",
+      "faction": "Israeli civilian",
+      "historicalPeriod": "1967",
+      "role": "Background/crowd civilian",
+      "clothingRequirements": "Period/faction references required; details unspecified pending research.",
+      "equipmentRequirements": "N/A unless the confirmed narrative requires it.",
+      "weaponRequirements": "N/A unless confirmed by narrative.",
+      "historicalConfidence": "NEEDS_RESEARCH",
+      "catalogSourceRefs": [],
+      "active3d": true,
+      "deferred": false,
+      "completed": false,
+      "reference": {
+        "status": "REFERENCE_APPROVED",
+        "path": "characters/civilians/CIV_ISR_1967_OLDER_ADULT_A01/Reference/CIV_ISR_1967_OLDER_ADULT_A01_REFERENCE_v001.png",
+        "version": "v001",
+        "exists": true,
+        "checksumMatches": true,
+        "expectedSha256": "1f47ba2e78bd26e522c2ea4fb9864d89be4f5b0d184351181aea5a83d1139fac",
+        "override": null,
+        "overrideMatches": true,
+        "candidateFiles": [
+          "characters/civilians/CIV_ISR_1967_OLDER_ADULT_A01/Reference/CIV_ISR_1967_OLDER_ADULT_A01_REFERENCE_v001.png"
+        ]
+      },
+      "brief": {
+        "path": "00_Project_Control/Character_Briefs/CIV_ISR_1967_OLDER_ADULT_A01_Character_Brief.md",
+        "exists": true
+      },
+      "sourceRegister": {
+        "registerPath": "research/source_register.csv",
+        "registerExists": true,
+        "sourceIds": [],
+        "matchedIds": [],
+        "missingIds": [],
+        "sourceUrls": [],
+        "matchedUrls": [],
+        "missingUrls": [],
+        "ready": false
+      },
+      "configuration": {
+        "status": "NEEDS_CONFIGURATION",
+        "rigType": null,
+        "operations": [],
+        "generation": null,
+        "animationPackage": null,
+        "configurationBlockers": [
+          "RIG_TYPE_NOT_VERIFIED",
+          "ACTION_IDS_NOT_VERIFIED"
+        ]
+      },
+      "existing": {
+        "glbFiles": [],
+        "tasks": []
+      },
+      "blockers": [
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ],
+      "status": "MISSING_SOURCE_REGISTER"
+    }
+  ],
+  "noExternalMeshyRequests": true
+}

@@ -6,10 +6,12 @@ Project Plan v4 requires one explicit batch approval for the exact manifest,
 ordered Character IDs, operations, and maximum credits. The approval format
 and binding requirements are in `BATCH_AUTHORIZATION_POLICY.md`.
 
-**The current controller does not implement batch approval.** Do not use its
-single-request `3d:approve` command as batch authorization. The current paid
-executor remains A01-specific, and arbitrary batch production is blocked until
-controller generalization and non-billable tests pass.
+The batch controller implements manifest-bound batch approval, separately from
+the single-request `3d:approve` command. The recorded 16-character batch is
+currently **not approvable**: all character profiles lack verified
+configuration, required costs are unknown, and no live balance evidence is
+recorded. The generalized controller has only been tested with a fake runner;
+real Meshy CLI task compatibility has not been validated.
 
 ## Existing A01 approval
 

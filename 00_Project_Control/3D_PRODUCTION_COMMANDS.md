@@ -2,28 +2,37 @@
 
 Run commands from the repository root. In PowerShell, use `npm.cmd`.
 
-## Non-billable controller checks
+## Local, non-billable batch checks
 
 ```powershell
-npm.cmd run test:3d
-npm.cmd run 3d:preflight -- --ids <CHARACTER_ID>
-npm.cmd run 3d:estimate -- --ids <CHARACTER_ID> --operations image-to-3d,rigging,animation
-npm.cmd run 3d:status
+npm.cmd run test:batch
+npm.cmd run batch:preflight -- --batch-id BATCH-20261219-001
+npm.cmd run batch:estimate -- --batch-id BATCH-20261219-001
+npm.cmd run batch:status -- --batch-id BATCH-20261219-001
 ```
 
-Use exact IDs supplied for the task; do not substitute a prior candidate.
-Multi-ID estimates are partial and must not be treated as complete batch costs.
+The current 16-ID manifest is blocked: 0/16 are production-ready and its
+estimate has unknown costs. Local preflight and estimate do not call Meshy.
+Current generated reports are:
 
-## Paid commands — current limitation
+- `00_Project_Control/BATCH_16_CHARACTER_PREFLIGHT.json`
+- `00_Project_Control/BATCH_16_CHARACTER_PREFLIGHT.csv`
+- `00_Project_Control/BATCH_16_CHARACTER_PREFLIGHT.md`
+- `00_Project_Control/3D_Batch_Requests/BATCH-20261219-001/`
 
-The following existing commands are **not a batch workflow**:
+## Live balance, authorization, and paid operations
 
-```powershell
-npm.cmd run 3d:approve -- --request-id <REQUEST_ID> --phrase "<EXACT APPROVAL>"
-npm.cmd run 3d:produce -- --request-id <REQUEST_ID>
-```
+`batch:balance` performs a live Meshy balance check; it was not run during this
+update. Do not run it until costs are complete and the user wants a live
+balance check. `batch:authorize` and `batch:produce` are also blocked until
+preflight and costing are ready and the user supplies the exact batch
+authorization. Never use A01's `3d:approve` or `3d:produce` commands for this
+batch.
 
-The paid executor is hardcoded to A01. Do not invoke these for future batch
-IDs. Batch-level approval and execution are blocked pending controller
-generalization and fake-runner tests. No command in this plan update submitted
-a Meshy task.
+## Separate Git/LFS delivery
+
+The delivery plan, approval, and `batch:deliver` command are separate from
+production approval. Delivery has not been authorized or run. Local
+delivery-authorization and remote-verification records are ignored by Git;
+post-push verification does not mutate the approved manifest or production
+authorization files.

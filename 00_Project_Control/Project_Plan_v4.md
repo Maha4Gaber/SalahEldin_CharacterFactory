@@ -2,7 +2,7 @@
 
 ## Project Plan v4.0 — Autonomous Batch Production Preparation
 
-**Status:** Active planning and infrastructure update  
+**Status:** Active production plan; batch execution remains gated by preflight
 **Phase:** PHASE 5 — 3D CHARACTER PRODUCTION  
 **Reference-image production:** PAUSED — RESUMABLE AT ANY TIME  
 **Batch state:** Awaiting the user's exact Character ID list  
@@ -10,10 +10,12 @@
 
 ## 1. Scope and authority
 
-This version prepares a controlled workflow for a future, user-authorized batch
-of characters. It does not start production, spend credits, query the Meshy
-balance, modify character assets, or push to GitHub. The next batch must come
-from a separate user instruction containing the exact Character IDs.
+This version governs the exact 16-ID batch recorded in
+`Character_3D_Batch_Manifest.json`. The generalized controller and its
+fake-runner suite are implemented, but this update does not start production,
+spend credits, query the Meshy balance, modify character assets, or push to
+GitHub. The batch is currently blocked by local eligibility and configuration
+gaps.
 
 The Master Character Catalog remains the source of truth. Preserve all 139
 records, IDs, references, briefs, source registers, checksums, and historical
@@ -73,20 +75,27 @@ enter the Completed Queue.
   launch is permitted.
 - The user retains final visual and acceptance authority.
 
-## 5. Controller readiness — blocking limitation
+## 5. Controller readiness and current batch gate
 
-The current `scripts/3d-production.mjs` supports multi-ID preflight and partial
-estimation, but its paid executor and package approval are hardcoded to A01.
-Its estimate does not provide complete, verified operation-by-operation costs
-for arbitrary characters, and it has no tested resumable batch executor or
-batch-level approval phrase.
+The generalized controller is `scripts/batch-production.mjs`; the existing
+`scripts/3d-production.mjs` remains A01-specific. The batch controller supports
+local preflight and estimates, operation-specific pricing, manifest-bound
+approval, sequential checkpointed execution/resume, Blender 3.6 QC, and a
+separately gated Git/LFS delivery flow. Its 36 tests use only a fake runner.
 
-Therefore, the current controller is **not ready to run an autonomous paid
-batch**. Do not use its A01 production command for other IDs or treat this plan
-as executable authorization. Before any batch task, generalize the controller,
-add per-character profiles and batch approval binding, and pass non-billable
-tests using a fake Meshy runner. This update does not retrofit or execute paid
-work.
+The current 16-ID preflight is **blocked: 0 of 16 are production-ready**. It
+found 14 approved references with matching checksums and 14 active queue
+entries, but every profile still lacks verified rig/action configuration;
+seven entries have incomplete source-register coverage, and two IDs are
+blocked by catalog/queue/reference issues. The estimate is `UNKNOWN` for all
+16, with a null total. No balance evidence or production/delivery approval
+exists. Do not run paid work until each blocker is resolved and a new complete
+estimate, fresh balance record, and exact approvals are reviewed.
+
+The Blender 3.6.23 QC script was smoke-tested against a disposable animated
+GLB: it mapped one imported clip, sampled seven frames, rendered eight
+screenshots, and emitted contact-sheet, overview, and report files. No real
+character GLB was processed by the batch QC controller.
 
 ## 6. A01 benchmark and current state
 
@@ -110,16 +119,18 @@ calibration example, not a universal price.
   doctor reports stored OAuth credentials but skips live OAuth/API checks;
   this update did not query the balance.
 - Blender `3.6.23` is installed and is the supported automated QC runtime.
-- Git worktree was clean on branch `main`; the configured upstream was
-  reported in its cached state, but no fetch was performed and remote state is
-  unverified.
+- No Git fetch, commit, push, or remote synchronization was performed for this
+  implementation. The worktree contains the controller changes and generated
+  local preflight artifacts.
 - Git LFS `3.0.1` is installed. LFS tracking is configured for new binary
   assets by `.gitattributes`; existing objects are not retroactively migrated.
 - No commit, push, or remote synchronization was performed.
 
 ## 8. Next action
 
-Wait for the user to provide the exact Character IDs for the separate batch
-instruction. Before any paid operation, first resolve the controller
-readiness limitation and present a complete cost/eligibility report. Do not
-start production or create an approval during this plan update.
+Resolve source-register, queue/reference, and per-character rig/action
+configuration blockers for the recorded batch. Re-run preflight and produce
+complete verified costs before any live balance check or approval request.
+Do not treat this plan, the fake-runner tests, or any previous A01 approval as
+production authorization. Do not start production or Git delivery until their
+separate gates pass.

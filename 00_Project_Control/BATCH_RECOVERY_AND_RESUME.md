@@ -25,8 +25,11 @@ each confirmed operation and before moving to the next character.
 - Do not move a character to Completed during recovery until all QC and user
   acceptance gates pass.
 
-## Controller limitation
+## Controller status
 
-The current controller does not yet implement this batch recovery contract.
-This policy is not permission to run `3d:produce` for arbitrary IDs. Complete
-and test controller generalization before any paid batch.
+`scripts/batch-production.mjs` implements checkpointed, task-ID-based batch
+resume and uncertainty/budget stops. Its fake-runner tests cover these paths;
+no real Meshy task has been submitted for the current batch, so live task
+reconciliation has not been exercised. Do not use the A01-specific
+`3d:produce` command for arbitrary IDs. The current batch remains blocked by
+its preflight and incomplete character profiles.

@@ -1,6 +1,39 @@
 # Production Progress
 
-## Project Plan v4.0 — batch production preparation (2026-12-19)
+## Latest batch controller implementation update (2026-12-19)
+
+- The 16 exact IDs from `characters/first.txt` are recorded in
+  `Character_3D_Batch_Manifest.json`. The manifest is `PREFLIGHT_BLOCKED`;
+  there is no production or GitHub delivery authorization.
+- Local preflight: Master Catalog 139; 14/16 batch references approved with
+  matching checksums; 14 active queue entries; 0/16 production-ready; seven
+  source-register gaps; all 16 character profiles need verified rig/action
+  configuration; two IDs are blocked by catalog/queue/reference issues.
+- No GLB exists under the 16 requested character output folders. The five
+  pre-existing A01 GLBs in the wider workspace were not modified.
+- The non-billable estimate records unknown costs for all 16 characters, with
+  a null total. No live balance check was made; no paid or delivery approval
+  was created.
+- `scripts/batch-production.mjs` now implements preflight, cost gating,
+  manifest-bound batch authorization, sequential task checkpointing/resume,
+  no-overwrite output handling, Blender 3.6 QC, final acceptance, and separate
+  Git/LFS delivery authorization.
+- Validation: 36/36 fake-runner batch tests and 9/9 existing A01 controller
+  tests passed. Blender 3.6.23 smoke-tested the generic QC script on a
+  disposable animated GLB, producing seven samples, eight screenshots, a
+  contact sheet, overview, and report. No production GLB was run through batch
+  QC.
+- Git delivery now keeps approval and verification records local-only and
+  ignored; the post-push flow does not mutate the approved manifest or
+  production authorization. No fetch, commit, push, or remote verification was
+  performed.
+- No Meshy CLI/API task, balance query, authentication flow, credit spend,
+  purchase, or subscription change was performed.
+
+The earlier sections below are historical snapshots; use this implementation
+update and the current batch manifest/preflight for present status.
+
+## Historical — Project Plan v4.0 batch production preparation (2026-12-19)
 
 - Phase: `PHASE 5 — 3D CHARACTER PRODUCTION`; reference production remains
   `PAUSED — RESUMABLE AT ANY TIME`.

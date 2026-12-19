@@ -4,10 +4,10 @@
 
 ### Character Production User Guide
 
-**الإصدار:** 1.1\
+**الإصدار:** 1.2\
 **الأدوات:** Meshy AI + Blender + GitHub Copilot + Three.js
 
-> **Official workflow update — Project Plan v4.0 (2026-12-19):** Phase 5 — 3D Character Production is active. Reference-image production is paused and may resume at any time, but no new reference image may be generated until the user explicitly resumes that phase. Only the user's exact batch Character IDs may be considered; queue membership never authorizes production. The current controller is A01-specific and is not ready for paid batch execution. The v4 gates below override older instructions in this guide.
+> **Official workflow update — Project Plan v4.0 (2026-12-19):** Phase 5 — 3D Character Production is active. Reference-image production is paused and may resume at any time, but no new reference image may be generated until the user explicitly resumes that phase. Only the user's exact batch Character IDs may be considered; queue membership never authorizes production. A generalized controller is implemented and fake-tested, but the recorded 16-character batch is blocked: 0/16 production-ready and its total estimate is unknown. The v4 gates below override older instructions in this guide.
 
 هذا الدليل هو مرجع التشغيل العملي لإنتاج شخصية جديدة، من تجهيز المراجع
 والصور إلى توليد المجسم وتنظيفه وفحصه وتصديره للعبة.
@@ -38,7 +38,7 @@
 8.  افحصي GLB والهيكل والحركة بصريًا وتقنيًا باستخدام Blender 3.6، ثم قدمي الأدلة للمستخدم.
 9.  لا تضعي الشخصية في Completed إلا بعد اجتياز QC وموافقة المستخدم. لا تنتقلي تلقائيًا إلى دفعة أخرى.
 
-**حالة التنفيذ الحالية:** هذه السياسة موثقة، لكن controller الحالي لا يدعم تنفيذ دفعة مدفوعة عامة؛ لا تستخدمي أمر الإنتاج الحالي إلا ضمن طلب A01 المحدد والقديم.
+**حالة التنفيذ الحالية:** controller الدفعات موجود في `scripts/batch-production.mjs`، لكن الدفعة الحالية غير مؤهلة للإنتاج: 14 مرجعًا معتمدًا وبصماتها صحيحة، و0 من 16 شخصية جاهزة، مع نقص في سجل المصادر وإعدادات rig/actions. شغّلي أوامر الفحص المحلي فقط؛ لا تفحصي الرصيد ولا تبدئي الإنتاج المدفوع حتى اكتمال الأهلية والتكلفة وموافقة المستخدم.
 
 ------------------------------------------------------------------------
 
@@ -818,18 +818,27 @@ Keep the approved reference in `Reference/`, the untouched generated GLB in `Gen
 
 ## 17. إعداد الإنتاج الجماعي v4
 
-- قائمة الشخصيات الدقيقة تأتي من المستخدم في تعليمات منفصلة.
+- لا تستخدمي إلا IDs الدقيقة التي زود بها المستخدم وسجلت في الـ manifest؛ لا تضيفي أو تستبدلي أي ID تلقائيًا.
 - المرجع المعتمد شرط أهلية؛ لا تنتقلي تلقائيًا من Master Catalog إلى طابور 3D.
 - مرجع العمل هو `00_Project_Control/Project_Plan_v4.md` و
   `00_Project_Control/AUTONOMOUS_BATCH_PRODUCTION_WORKFLOW.md`.
-- ملف `00_Project_Control/Character_3D_Batch_Manifest.json` ينتظر القائمة؛
-  لا توجد دفعة أو موافقة نشطة الآن.
-- **توقفي قبل أي إنتاج مدفوع:** `scripts/3d-production.mjs` ما زال يحصر منفذ
-  الإنتاج المدفوع في A01 ولا يملك موافقة دفعة عامة أو استئنافًا مختبرًا.
-  يجب تعميمه واختباره دون Meshy قبل تنفيذ دفعة.
+- الدفعة `BATCH-20261219-001` موثقة في
+  `00_Project_Control/Character_3D_Batch_Manifest.json`. نتيجة الفحص الحالية:
+  14 مرجعًا معتمدًا ببصمات صحيحة، 7 فجوات في سجل المصادر، كل الملفات
+  الشخصية الستة عشر تحتاج تحقق rig/actions، وشخصيتان محجوبتان بسبب ID أو
+  queue/reference. التكلفة الإجمالية `UNKNOWN` ولا يوجد رصيد مباشر مسجل.
+- استخدمي `npm.cmd run batch:preflight` و`npm.cmd run batch:estimate`
+  للفحوصات المحلية غير المدفوعة. لا تشغلي `batch:balance` إلا بعد اكتمال
+  التكلفة وطلب المستخدم لفحص مباشر. لا تشغلي `batch:authorize` أو
+  `batch:produce` قبل موافقة صريحة مرتبطة بالـ manifest والميزانية.
+- منفذ A01 القديم `scripts/3d-production.mjs` ليس بديلًا عن controller
+  الدفعات. اختبارات controller الدفعات تعمل على fake runner فقط ولا تثبت
+  توافق Meshy CLI الفعلي.
+- التسليم إلى Git/LFS له موافقة منفصلة. سجل التحقق بعد الدفع محلي فقط ولا
+  يغير ملفات manifest أو تفويض الإنتاج بعد إنشاء commit.
 - لا رفع إلى GitHub أثناء إعداد الخطة. راجعي سياسة LFS والتسليم المنفصلة قبل
   أي دفع لاحق.
 
 ------------------------------------------------------------------------
 
-**نهاية دليل المستخدم --- User Guide v1.1**
+**نهاية دليل المستخدم --- User Guide v1.2**

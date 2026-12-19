@@ -6,6 +6,8 @@
   "deferred_3d_queue_path": "00_Project_Control/Character_3D_Deferred_Queue.json",
   "completed_3d_queue_path": "00_Project_Control/Character_3D_Completed_Queue.json",
   "request_directory": "00_Project_Control/3D_Production_Requests",
+  "source_register_path": "research/source_register.csv",
+  "blender_36_executable_path": "C:\\Program Files\\Blender Foundation\\Blender 3.6\\blender.exe",
   "mesh_cli_command": "meshy",
   "mesh_cli_minimum_version": "1.0.1",
   "mesh_cli_tested_node_majors": [
@@ -63,6 +65,40 @@
     },
     "use_for_display_only": true
   },
+  "batch_pricing": {
+    "image_to_3d_configurations": {
+      "meshy-t2.5/meshy-n1": {
+        "credits": 15,
+        "source": "https://docs.meshy.ai/en/api/pricing",
+        "verified": true,
+        "verification_basis": "OFFICIAL_PUBLISHED_STANDALONE_PRICE",
+        "reviewed_on": "2026-12-19"
+      }
+    },
+    "rigging_check": {
+      "credits": 1,
+      "source": "https://docs.meshy.ai/en/api/pricing",
+      "verified": true,
+      "verification_basis": "OFFICIAL_PUBLISHED_STANDALONE_PRICE",
+      "reviewed_on": "2026-12-19"
+    },
+    "rigging": {
+      "credits": 5,
+      "source": "https://docs.meshy.ai/en/api/pricing",
+      "verified": true,
+      "verification_basis": "OFFICIAL_PUBLISHED_STANDALONE_PRICE",
+      "reviewed_on": "2026-12-19"
+    },
+    "animation_per_action": {
+      "credits": 3,
+      "source": "https://docs.meshy.ai/en/api/pricing",
+      "verified": true,
+      "verification_basis": "OFFICIAL_PUBLISHED_STANDALONE_PRICE",
+      "reviewed_on": "2026-12-19",
+      "maximum_actions_per_task": 10
+    }
+  },
+  "batch_authorization_max_age_minutes": 60,
   "workflow_calibration_samples": {
     "EGY_1990_2011_INFANTRY_SOLDIER_A01": {
       "evidence_type": "USER_REPORTED_MANUAL_PRODUCTION",
@@ -81,6 +117,137 @@
       "do_not_apply_as_generic_price": true,
       "calibration_status": "ACTUAL_USER_RESULT_PENDING_TRANSACTION_RECONCILIATION",
       "calibrated_on": "2026-12-19"
+    }
+  },
+  "character_profiles": {
+    "EGY_1973_AIR_DEFENSE_CREW_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "EGY_1948_INFANTRY_NCO_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "EGY_1979_1989_INFANTRY_SOLDIER_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "EGY_1979_1989_FIELD_MEDIC_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "POL_EGY_1973_PATROL_OFFICER_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "GBR_1956_PARATROOPER_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "GBR_1956_INFANTRY_OFFICER_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "ISR_1948_INFANTRY_SOLDIER_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "ISR_1967_ARMORED_TANK_CREW_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "ISR_1973_SIGNAL_OPERATOR_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "ISR_1990_2011_INFANTRY_SOLDIER_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["DEFERRED_REFERENCE_REVIEW", "RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "CIV_EGY_1948_CHILD_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["SOURCE_REGISTER_LINK_REQUIRED", "RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "CIV_EGY_1948_MALE_ADULT_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"],
+      "referenceOverride": "v002"
+    },
+    "CIV_EGY_1948_OLDER_ADULT_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
+    },
+    "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["CHARACTER_ID_NOT_IN_MASTER_CATALOG", "VARIANT_NOT_A_STABLE_CATALOG_ID"]
+    },
+    "CIV_ISR_1967_OLDER_ADULT_A01": {
+      "status": "NEEDS_CONFIGURATION",
+      "rigType": null,
+      "operations": [],
+      "generation": null,
+      "animationPackage": null,
+      "configurationBlockers": ["RIG_TYPE_NOT_VERIFIED", "ACTION_IDS_NOT_VERIFIED"]
     }
   },
   "animation_catalog_files": [

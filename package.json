@@ -12,6 +12,19 @@
     "3d:status": "node scripts/3d-production.mjs status",
     "3d:validate": "node scripts/3d-production.mjs validate",
     "3d:report": "node scripts/3d-production.mjs report",
-    "test:3d": "node --test scripts/3d-production.test.mjs"
+    "test:3d": "node --test scripts/3d-production.test.mjs",
+    "batch:preflight": "node scripts/batch-production.mjs preflight",
+    "batch:estimate": "node scripts/batch-production.mjs estimate",
+    "batch:balance": "node scripts/batch-production.mjs balance",
+    "batch:authorize": "node scripts/batch-production.mjs authorize",
+    "batch:produce": "node scripts/batch-production.mjs produce",
+    "batch:resume": "node scripts/batch-production.mjs resume",
+    "batch:status": "node scripts/batch-production.mjs status",
+    "batch:qc": "node scripts/batch-production.mjs qc",
+    "batch:accept": "node scripts/batch-production.mjs accept",
+    "batch:delivery-plan": "node scripts/batch-production.mjs delivery-plan",
+    "batch:authorize-delivery": "node scripts/batch-production.mjs authorize-delivery",
+    "batch:deliver": "node scripts/batch-production.mjs deliver",
+    "test:batch": "node --test scripts/batch-production.test.mjs"
   }
 }

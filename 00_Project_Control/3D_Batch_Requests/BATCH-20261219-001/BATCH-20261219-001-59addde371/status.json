@@ -1,0 +1,90 @@
+{
+  "batchId": "BATCH-20261219-001",
+  "requestId": "BATCH-20261219-001-59addde371",
+  "planHash": "59addde37126ceb273e0751c945ec460bee605e8e11c10ea1e10ba2239c0cf7d",
+  "status": "BLOCKED",
+  "characterStates": [
+    {
+      "characterId": "EGY_1973_AIR_DEFENSE_CREW_A01",
+      "status": "NEEDS_CONFIGURATION",
+      "tasks": []
+    },
+    {
+      "characterId": "EGY_1948_INFANTRY_NCO_A01",
+      "status": "NEEDS_CONFIGURATION",
+      "tasks": []
+    },
+    {
+      "characterId": "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+      "status": "MISSING_SOURCE_REGISTER",
+      "tasks": []
+    },
+    {
+      "characterId": "EGY_1979_1989_FIELD_MEDIC_A01",
+      "status": "NEEDS_CONFIGURATION",
+      "tasks": []
+    },
+    {
+      "characterId": "POL_EGY_1973_PATROL_OFFICER_A01",
+      "status": "MISSING_SOURCE_REGISTER",
+      "tasks": []
+    },
+    {
+      "characterId": "GBR_1956_PARATROOPER_A01",
+      "status": "NEEDS_CONFIGURATION",
+      "tasks": []
+    },
+    {
+      "characterId": "GBR_1956_INFANTRY_OFFICER_A01",
+      "status": "NEEDS_CONFIGURATION",
+      "tasks": []
+    },
+    {
+      "characterId": "ISR_1948_INFANTRY_SOLDIER_A01",
+      "status": "NEEDS_CONFIGURATION",
+      "tasks": []
+    },
+    {
+      "characterId": "ISR_1967_ARMORED_TANK_CREW_A01",
+      "status": "NEEDS_CONFIGURATION",
+      "tasks": []
+    },
+    {
+      "characterId": "ISR_1973_SIGNAL_OPERATOR_A01",
+      "status": "MISSING_SOURCE_REGISTER",
+      "tasks": []
+    },
+    {
+      "characterId": "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+      "status": "BLOCKED",
+      "tasks": []
+    },
+    {
+      "characterId": "CIV_EGY_1948_CHILD_A01",
+      "status": "MISSING_SOURCE_REGISTER",
+      "tasks": []
+    },
+    {
+      "characterId": "CIV_EGY_1948_MALE_ADULT_A01",
+      "status": "MISSING_SOURCE_REGISTER",
+      "tasks": []
+    },
+    {
+      "characterId": "CIV_EGY_1948_OLDER_ADULT_A01",
+      "status": "MISSING_SOURCE_REGISTER",
+      "tasks": []
+    },
+    {
+      "characterId": "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB",
+      "status": "BLOCKED",
+      "tasks": []
+    },
+    {
+      "characterId": "CIV_ISR_1967_OLDER_ADULT_A01",
+      "status": "MISSING_SOURCE_REGISTER",
+      "tasks": []
+    }
+  ],
+  "spentCredits": 0,
+  "errors": []
+}
