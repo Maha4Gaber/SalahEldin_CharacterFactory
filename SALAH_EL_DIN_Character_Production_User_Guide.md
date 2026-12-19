@@ -7,6 +7,8 @@
 **الإصدار:** 1.0\
 **الأدوات:** Meshy AI + Blender + GitHub Copilot + Three.js
 
+> **Official workflow update — Project Plan v3.0 (2026-12-19):** Phase 5 — 3D Character Production is active. Reference-image production is paused and may resume at any time, but no new reference image may be generated until the user explicitly resumes that phase. The approved reference queue is selected for 3D; the rest of the 139-record catalog is not automatically moved into production. The v3 approval gates below override older instructions in this guide.
+
 هذا الدليل هو مرجع التشغيل العملي لإنتاج شخصية جديدة، من تجهيز المراجع
 والصور إلى توليد المجسم وتنظيفه وفحصه وتصديره للعبة.
 
@@ -26,15 +28,17 @@
 
 ## تسلسل العمل
 
-1.  البحث التاريخي.
-2.  إعداد مواصفات الشخصية.
-3.  تجهيز الصور المرجعية.
-4.  التوليد باستخدام Meshy AI.
-5.  الفحص والمعالجة في Blender.
-6.  اختبار Rigging والـ Animation.
-7.  تصدير GLB.
-8.  اختبار الشخصية في Three.js.
-9.  حفظ تقرير الجودة واعتماد الإصدار.
+1.  اختاري شخصية من طابور 3D النشط، ولا تضيفي شخصية إلا إذا كان لها مرجع معتمد واختيار إنتاج واضح.
+2.  اقرئي المرجع المعتمد وبطاقة الشخصية وسجل المصادر.
+3.  جهزي إعدادات Meshy CLI/API v2 وتحققي من الخيارات الحالية والتكلفة.
+4.  انتظري موافقة المستخدم قبل كل خطوة مدفوعة؛ لا تعيدي المحاولة تلقائيًا عند الفشل أو غموض الحالة.
+5.  قدمي النموذج الأول للمراجعة، ثم افحصي GLB والخامات والهندسة والمقياس والطوبولوجيا.
+6.  لا تبدئي Rigging أو Animation مدفوعًا قبل مراجعة النموذج وموافقة المستخدم.
+7.  افحصي أهلية Rigging والهيكل والعظام، واستخدمي Animation IDs موثقة فقط ومتوافقة مع `rig_type`.
+8.  نزلي الناتج إلى إصدار جديد، وافحصي GLB والـ Skeleton والـ Clips بصريًا وتقنيًا.
+9.  قدمي تقرير QC للمستخدم وسجلي موافقته أو طلبات التصحيح قبل الانتقال للشخصية التالية.
+
+لا يبدأ الإنتاج المتتابع للشخصيات الأخرى قبل نجاح اختبار الشخصية الأولى واعتماد المستخدم له.
 
 ------------------------------------------------------------------------
 
@@ -148,39 +152,40 @@ This image is a modeling concept reference only, not a historically verified doc
 
 ## 4.1 تجهيز المشروع
 
-قبل فتح Meshy:
+قبل إعداد أو إرسال طلب Meshy:
 
 -   جهزي صورة الإدخال.
 -   جهزي بطاقة الشخصية.
 -   اكتبي Asset ID.
 -   تأكدي من وجود مساحة تخزين كافية.
--   حددي عدد المحاولات المسموح بها وفق ميزانية credits.
+-   تحققي من إعدادات Meshy v2 الحالية وتكلفة الطلب.
+-   تحققي من تثبيت CLI وتسجيل الدخول كلٌّ على حدة؛ تثبيت موقع Meshy لا يربط CLI أو Copilot.
+-   لا تطلبي كلمة المرور. استخدمي تدفق تسجيل الدخول الرسمي برمز الجهاز إذا وافق المستخدم على الإعداد.
+-   احصلي على موافقة صريحة قبل أي طلب مدفوع، بما في ذلك إعادة المحاولة.
 
 ## 4.2 خطوات التوليد
 
-1.  افتحي [Meshy AI](https://www.meshy.ai/).
-2.  سجلي الدخول.
-3.  افتحي أداة Image to 3D.
-4.  ارفعي الصورة المرجعية المعتمدة.
-5.  اختاري وضع التوليد المناسب.
-6.  اختاري Smart Topology عند اختبار أصول اللعبة إذا كان متاحًا.
-7.  اختاري A-pose إذا كانت الأداة توفر هذا الاختيار.
-8.  إذا كانت ميزة Multi-view متاحة، أضيفي صورًا متناسقة.
-9.  راجعي عدد credits قبل Generate.
-10. ابدئي التوليد.
+1.  استخدمي CLI الرسمي أو API v2 بعد التحقق من تثبيته والمصادقة بشكل منفصل.
+2.  تأكدي من وجود صورة مرجعية معتمدة وبطاقة شخصية وسجل مصادر.
+3.  راجعي إعدادات الطلب ونسخة النموذج والطوبولوجيا والخامات وصيغة GLB.
+4.  اعرضي التكلفة التقديرية ومعلومات الطلب للمستخدم.
+5.  لا ترسلي الطلب المدفوع حتى يمنح المستخدم موافقة صريحة.
+6.  سجلي task ID والإعدادات الفعلية والتكلفة، وراقبي المهمة قبل تنزيل الناتج.
 
 ## 4.3 إعدادات التجربة الأولى المقترحة
 
-  الإعداد      الاختيار
-  ------------ ------------------------
-  Generation   Image to 3D
-  Topology     Smart Topology
-  Pose         A-pose إن توفر
-  Input        صورة كاملة واضحة
+  الإعداد      الاختيار المبدئي للاختبار
+  ------------ ----------------------------------------------
+  API          Meshy Image-to-3D v2
+  Geometry     meshy-t2.5 (Smart Topology triangles)
+  Texture      meshy-n1 (2K base color from reference image)
+  Polycount    15,000 triangles كبداية؛ تحققي من ملاءمته
+  Input        الصورة المعتمدة للشخصية
   Output       GLB
-  Rigging      تجربة منفصلة وفحص لاحق
+  Cost         تحققي قبل الإرسال؛ التقدير المنشور للاختبار 15 credits
+  Rigging      خطوة منفصلة بعد الموافقة وفحص الأهلية
 
-قد تتغير أسماء الإعدادات ومكانها مع تحديثات Meshy.
+هذه إعدادات مرشحة وليست ضمانًا أو موافقة على الصرف. قد تتغير الإعدادات والأسعار؛ راجعي وثائق Meshy v2 الحالية قبل كل طلب. لا تفترضي وجود إعداد A-pose في API؛ اتبعي وضعية الصورة المعتمدة.
 
 ## 4.4 كيف تختاري النتيجة؟
 
@@ -206,7 +211,7 @@ This image is a modeling concept reference only, not a historically verified doc
 
 ## 4.5 تنزيل الموديل
 
-اختاري GLB عندما يكون متاحًا، واحتفظي بـ:
+اطلبي GLB، واحتفظي بـ:
 
 -   ملف GLB الأصلي.
 -   الصور المرجعية.
@@ -214,12 +219,11 @@ This image is a modeling concept reference only, not a historically verified doc
 -   البرومبت المستخدم.
 -   تقرير المحاولة.
 
-اسم الملف:
+اسم ملف Meshy الخام:
 
-`<CHARACTER_ID>_MESHY_v001.glb`
+`<CHARACTER_ID>_GENERATION_v001.glb`
 
-احفظي ملف Meshy الأصلي في `meshy/generations/`. هذا ملف توليد وسيط، وليس
-تصدير اللعبة المعتمد.
+احفظي الملف الأصلي في مجلد `Generation/` الخاص بالشخصية وفق المسار المعتمد. لا تكتبي فوق أي إصدار موجود؛ افحصي المسار وزيدي رقم الإصدار عند الحاجة. الملف الناتج ليس اعتمادًا نهائيًا ولا تصدير لعبة معتمدًا.
 
 ------------------------------------------------------------------------
 
@@ -434,11 +438,11 @@ Avoid:
 
 اسم الملف:
 
-`EGY_1948_INFANTRY_PRIVATE_A01_SOURCE.blend`
+`<CHARACTER_ID>_SOURCE_v001.blend`
 
 ثم نسخة عمل:
 
-`EGY_1948_INFANTRY_PRIVATE_A01_WORKING.blend`
+`<CHARACTER_ID>_WORKING_v001.blend`
 
 ## 6.2 فحص الـ Mesh
 
@@ -650,15 +654,14 @@ Never automatically mark the asset Approved.
 5.  حددي GLB.
 6.  راجعي إعدادات Mesh وMaterials وArmature وAnimation حسب احتياج
     الشخصية.
-7.  صدّري إلى مجلد `exports/glb/`.
-8.  لا تكتبي فوق إصدار سابق.
+7.  احفظي الملف النهائي المعتمد في `characters/<nation>/<CHARACTER_ID>/Approved/` بإصدار جديد.
+8.  أنشئي نسخة التكامل المطلوبة في `exports/glb/` دون استبدال إصدار سابق.
 
-ملف Meshy الأصلي يبقى في `meshy/generations/`، أما ملف GLB الذي تمت مراجعته
-ومعالجته للتسليم فيحفظ في `exports/glb/`.
+ملف Meshy الأصلي يبقى محفوظًا في `characters/<nation>/<CHARACTER_ID>/Generation/`. احتفظي بالنسخ المهيأة للـ Rigging والـ Animation وتقارير QC كلٌّ في مجلده وإصداره. لا تستبدلي الأصل.
 
 اسم الملف:
 
-`<CHARACTER_ID>_v001.glb`
+`<CHARACTER_ID>_FINAL_APPROVED_v001.glb`
 
 ------------------------------------------------------------------------
 
@@ -749,20 +752,18 @@ Next Action:
 ``` text
 characters/
 └── egyptian/
-    └── 1948/
-        └── EGY_1948_INFANTRY_SOLDIER_A01/
-            ├── references/
-            ├── specification/
-            └── reports/
+    └── EGY_1948_INFANTRY_SOLDIER_A01/
+        ├── Reference/
+        ├── Generation/
+        ├── Blender/
+        ├── Reports/
+        └── Approved/
 
 meshy/input_images/EGY_1948_INFANTRY_SOLDIER_A01/
-meshy/generations/
 exports/glb/
 ```
 
-Store the Meshy input image in the named subfolder under `meshy/input_images/`.
-Keep the raw generated GLB in `meshy/generations/` and the reviewed game export
-in `exports/glb/`, using the matching character ID and version in filenames.
+Keep the approved reference in `Reference/`, the untouched generated GLB in `Generation/`, Blender working files in `Blender/`, reports and task metadata in `Reports/`, and the user-approved final asset in `Approved/`. Use stable versioned names such as `<CHARACTER_ID>_GENERATION_v001.glb`, `<CHARACTER_ID>_RIGGED_v001.glb`, `<CHARACTER_ID>_ANIMATED_v001.glb`, `<CHARACTER_ID>_ANIMATION_CLIPS_v001.glb`, and `<CHARACTER_ID>_FINAL_APPROVED_v001.glb`. Keep a separately versioned game integration copy in `exports/glb/` when needed. `meshy/input_images/<CHARACTER_ID>/` may hold the exact input copy used by a Meshy task; never treat it as a new approved reference.
 
 لا تضعي كل الشخصيات في مجلد واحد دون تنظيم.
 
@@ -802,21 +803,15 @@ in `exports/glb/`, using the matching character ID and version in filenames.
 
 ------------------------------------------------------------------------
 
-# 16. أول مهمة عملية
+# 16. أول اختبار إنتاج 3D
 
-هنبدأ بشخصية جندي مشاة مصري من 1948.
+Phase 5 فعالة. أول مرشح هو `EGY_1948_INFANTRY_SOLDIER_A01` وصورته المرجعية معتمدة بالفعل. راجعي إعدادات Meshy v2 وتقدير credits في قائمة الفحص الخاصة بالشخصية.
 
-الترتيب:
-
-1.  إنشاء مجلد المشروع.
-2.  وضع خطة المشروع ودليل المستخدم داخله.
-3.  فتح المجلد في VS Code.
-4.  إرسال برومبت فحص Phase 0 إلى Copilot.
-5.  مراجعة تقرير Copilot.
-6.  اعتماد بيئة العمل.
-7.  بعدها نبدأ البحث التاريخي وتجهيز أول صورة مرجعية.
-
-**ممنوع نبدأ التوليد قبل اعتماد Phase 0.**
+1.  تحققي من تثبيت Meshy CLI والمصادقة كلٌّ على حدة، بعد موافقة المستخدم على إعداد التكامل.
+2.  اعرضي إعدادات أول طلب مدفوع وتكلفته المتوقعة على المستخدم.
+3.  انتظري موافقته الصريحة قبل إرسال الطلب.
+4.  لا تبدئي إنتاجًا جماعيًا حتى ينجح الاختبار الأول في الفحوصات التقنية والبصرية ويعتمده المستخدم.
+5.  لا تعيدي إرسال طلب مدفوع تلقائيًا بعد فشل أو حالة غير مؤكدة.
 
 ------------------------------------------------------------------------
 

@@ -1,5 +1,17 @@
 # Production Progress
 
+## Official phase update — 2026-12-19
+
+- **Active phase:** PHASE 5 — 3D CHARACTER PRODUCTION.
+- **Reference-image production:** PAUSED — RESUMABLE AT ANY TIME. No more reference images without explicit user resumption.
+- **Audit:** Master Catalog 139; approved references 42; approved-reference files present and checksums verified 42/42; 3D-active selection 42; paused reference work 97 (64 active + 33 deferred); existing GLBs 3; requested animation preset/catalog files 0.
+- **Meshy:** CLI not installed/on PATH. Authentication was not verified. No paid task was launched and no credits were used for this update.
+- **First test:** `EGY_1948_INFANTRY_SOLDIER_A01`, prepared in its Generation checklist. Await explicit approval before paid Image-to-3D generation. No batch production before the first test passes and is approved.
+- **Current queue files:** `Character_3D_Active_Queue.json`, `Character_3D_Deferred_Queue.json`, and `Character_3D_Completed_Queue.json`. The pre-v3 3D queue is preserved as a historical snapshot.
+- **Archives:** Previous v2 plan and pre-v3 3D queue copied into `archive/` without removing the originals.
+
+The historical progress entries below are preserved snapshots and may describe earlier phase gates; this v3 update is authoritative for the current phase.
+
 ## Device handoff update — 2026-12-19
 
 The user selected SKIP for all four 1956, all four 1967, and all four 1973 Egyptian background-civilian candidates before research. All twelve are recorded as DEFERRED at `NOT_STARTED` and remain in the selected reference scope. The user also selected SKIP for `CIV_EGY_1973_TRANSPORT_WORKER_A01`, `CIV_EGY_1979_1989_MARKET_WORKER_A01`, and `CIV_EGY_1979_1989_TRANSPORT_WORKER_A01` before research; all are deferred without briefs, prompts, or images. The user selected START for `CIV_EGY_1973_MEDICAL_VOLUNTEER_A01`, approved its prompt, authorized a retry after attempt 001 failed, and approved v001 as-is. The approved PNG is saved in the project image folder and its SHA-256 is verified. REF-1973-005 provides broad medical-service context only; candidate-specific visual details remain unverified. The user approved `POL_EGY_1990_2011_PATROL_OFFICER_A01` v001 as-is; it is approved as a concept only, and the male-presenting output does not establish catalog-unknown gender or verified uniform details. `CIV_EGY_1990_2011_AMBULANCE_WORKER_A01` was skipped before research and deferred; no brief or image was created.

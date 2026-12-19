@@ -1,8 +1,9 @@
 {
   "queue_name": "3D_PRODUCTION_QUEUE",
-  "status": "LOCKED",
+  "status": "SUPERSEDED_BY_V3",
+  "legacy_status": "LOCKED",
   "phase_approval_date": "2026-12-17",
-  "lock_reason": "User paused 3D on 2026-12-17. Resume only after the entire approved reference-image scope is complete and the user explicitly authorizes 3D again.",
+  "lock_reason": "Historical pre-v3 phase gate, superseded on 2026-12-19 by the user's official Project Plan v3.0. Preserve this queue as a historical record; use the v3 queue files for current status.",
   "entries": [
     {
       "character_id": "EGY_1948_INFANTRY_SOLDIER_A01",
@@ -33,5 +34,5 @@
       "glb_received": false
     }
   ],
-  "note": "Previous 3D phase and prompt approvals and queue entries are preserved, but 3D is paused. Do not start Meshy, Blender, QC, or other new 3D work while locked. Resumption requires completion of the full reference scope and new explicit user authorization."
+  "note": "Pre-v3 entries and approvals are preserved as history. Current 3D status and selection are tracked in Character_3D_Active_Queue.json, Character_3D_Deferred_Queue.json, and Character_3D_Completed_Queue.json. The v3 first paid generation still requires explicit user approval."
 }

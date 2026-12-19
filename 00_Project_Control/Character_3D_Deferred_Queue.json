@@ -1,0 +1,8 @@
+{
+  "queue_name": "CHARACTER_3D_DEFERRED_QUEUE",
+  "schema_version": "1.0",
+  "phase": "PHASE_5_3D_CHARACTER_PRODUCTION",
+  "last_updated": "2026-12-19",
+  "entries": [],
+  "note": "No characters are currently deferred from 3D production. Reference-production deferrals do not automatically apply to this queue. Only approved-reference characters may be added when the user defers them from 3D."
+}
