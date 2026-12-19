@@ -55,7 +55,7 @@ The user requested two separate standalone images under this same character ID a
 
 ### Variant A — Hijab
 
-**Status: NEW VARIANT PROMPT — PENDING EXPLICIT USER APPROVAL.**
+**Status: The user submitted this exact prompt as a generation request on 2026-12-19. V001 received a revision request; v002 was explicitly approved as final for the hijab variant.**
 
 > Create a separate, original full-body, historically informed concept-art reference for `CIV_ISR_1967_FEMALE_ADULT_A01`, a generic, unnamed Israeli civilian female adult and background-crowd candidate associated with the 1967 catalog period. This is the hijab styling variant only. The catalog does not establish a specific event, mission, city, location, community, religion, family, occupation, social class or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
 >
@@ -67,7 +67,7 @@ The user requested two separate standalone images under this same character ID a
 
 ### Variant B — No head covering
 
-**Status: NEW VARIANT PROMPT — PENDING EXPLICIT USER APPROVAL.**
+**Status: Prompt review deferred at the user's request; not approved for generation.**
 
 > Create a separate, original full-body, historically informed concept-art reference for `CIV_ISR_1967_FEMALE_ADULT_A01`, a generic, unnamed Israeli civilian female adult and background-crowd candidate associated with the 1967 catalog period. This is the no-head-covering styling variant only. The catalog does not establish a specific event, mission, city, location, community, religion, family, occupation, social class or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
 >
@@ -79,14 +79,15 @@ The user requested two separate standalone images under this same character ID a
 
 ## Generation settings and output path
 
-- **Tool:** Copilot image-generation tool used by the existing workflow.
-- **Dimensions / aspect ratio:** No fixed project setting is verified. A previous approved reference measured 1024 × 1536 (2:3); that is an observed output, not a guaranteed setting.
-- **Quality, model and seed:** Not verified. If approved, use available tool defaults by omitting size and quality settings; model and seed may be unavailable.
+- **Tool:** Copilot image-generation tool.
+- **Dimensions / aspect ratio:** Output measured 1024 × 1536 (2:3); this is an observed output, not a guaranteed setting.
+- **Quality, model and seed:** Defaults used by omitting size and quality; model and seed were not reported.
 - **Negative prompt:** No separate negative-prompt field is established for this task; exclusions are included in the prompt text.
-- **Intended Variant A path after prompt approval and generation:** `characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB_REFERENCE_v001.png`.
-- **Intended Variant B path after prompt approval and generation:** `characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_NO_HEAD_COVERING_REFERENCE_v001.png`. No variant image has been generated or saved.
+- **Variant A v001:** `characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB_REFERENCE_v001.png`; SHA-256 `553ed8581b41ae58b52b3fa35fab37836c3884fdafdc5cf697f33361ba2eef33`; preserved after the user requested a longer skirt covering all legs and more space between the arms and body.
+- **Variant A v002:** `characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB_REFERENCE_v002.png`; SHA-256 `e2f61393a804be8ba940bd7fae71f7e5d0e487a812cdfa3b5106d011e199a5bd`; generated as a separate revision and explicitly approved as final for the hijab variant.
+- **Intended Variant B path after prompt approval and generation:** `characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_NO_HEAD_COVERING_REFERENCE_v001.png`. Variant B has not been generated.
 - **3D/Meshy:** LOCKED. No 3D work is authorized.
 
 ## Gate
 
-The user selected START on 2026-12-19 and requested two separate visual variants under this same character ID: a hijab version and a no-head-covering version. The user confirmed that each variant must be reviewed and approved separately. Both exact prompts above await explicit approval before any image generation. Generate and review each as a separate image; record both paths and approvals. Do not silently approve, alter an approved prompt, or generate before prompt approval. 3D/Meshy remains locked.
+The user requested two separate visual variants under this same character ID and confirmed that each variant must be reviewed and approved separately. Variant A v001 was revised at the user's request; v002 is approved as final for that variant. The user deferred Variant B and continued to `CIV_ISR_1967_OLDER_ADULT_A01`; this candidate is in the Deferred Queue. Resume Variant B only after the user selects RETURN. Do not silently approve or alter an approved prompt. 3D/Meshy remains locked.

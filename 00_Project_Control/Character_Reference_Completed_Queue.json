@@ -352,6 +352,33 @@
       "version": "v001",
       "sha256": "797f24f74c4c8c72dad8e3720db3859a6c5048853b65cd185b6073bfa50dfcda",
       "approved_date": "2026-12-19"
+    },
+    {
+      "character_id": "CIV_ISR_1967_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1967",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/civilians/CIV_ISR_1967_OLDER_ADULT_A01/Reference/CIV_ISR_1967_OLDER_ADULT_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "1f47ba2e78bd26e522c2ea4fb9864d89be4f5b0d184351181aea5a83d1139fac",
+      "approved_date": "2026-12-19"
+    },
+    {
+      "character_id": "POL_EGY_1973_PATROL_OFFICER_A01",
+      "character_name": "Egyptian police patrol officer — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/POL_EGY_1973_PATROL_OFFICER_A01/Reference/POL_EGY_1973_PATROL_OFFICER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "d1736cc537f0ba0084d00be536b5ce6534fe35f596b42c1daae11b8c34af364a",
+      "approved_date": "2026-12-19"
+    },
+    {
+      "character_id": "POL_EGY_1990_2011_PATROL_OFFICER_A01",
+      "character_name": "Egyptian police patrol officer — 1990–2011",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/egyptian/POL_EGY_1990_2011_PATROL_OFFICER_A01/Reference/POL_EGY_1990_2011_PATROL_OFFICER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "5ac3f7de1387b4a9ec38347ebd9bed515cdf51f00291b4bd857fe5f0bf1fcdf1",
+      "approved_date": "2026-12-19"
     }
   ],
   "note": "Contains only characters with an explicitly user-approved reference image. This queue does not approve or authorize 3D production."

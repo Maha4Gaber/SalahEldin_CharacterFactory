@@ -1,15 +1,15 @@
 {
   "project_phase": "2D reference-image production",
-  "generation_status": "PROMPT_PENDING_APPROVAL",
-  "current_task": "CIV_EGY_1990_2011_YOUTH_A01 reference v001 approved and recorded; CIV_ISR_1967_MALE_ADULT_A01 skipped before research; CIV_ISR_1967_FEMALE_ADULT_A01 START confirmed; hijab and no-head-covering variant prompts await explicit approval",
-  "last_completed_character": "CIV_EGY_1990_2011_YOUTH_A01",
-  "next_incomplete_character": "CIV_ISR_1967_FEMALE_ADULT_A01",
+  "generation_status": "AWAITING_USER_START",
+  "current_task": "POL_EGY_1990_2011_PATROL_OFFICER_A01 v001 was explicitly approved as-is on 2026-12-19 and moved to Reference Completed Queue. It is an approved concept only; its male-presenting output does not establish catalog-unknown gender or a verified uniform. User selected SKIP before research for CIV_EGY_1990_2011_AMBULANCE_WORKER_A01; it is deferred at NOT_STARTED. Next active candidate CIV_EGY_1990_2011_FIREFIGHTER_A01 awaits an individual user START decision.",
+  "last_completed_character": "POL_EGY_1990_2011_PATROL_OFFICER_A01",
+  "next_incomplete_character": "CIV_EGY_1990_2011_FIREFIGHTER_A01",
   "catalog_total": 139,
-  "generated_image_files": 45,
-  "approved_character_count": 39,
+  "generated_image_files": 50,
+  "approved_character_count": 42,
   "pending_review_count": 2,
-  "deferred_character_count": 23,
-  "not_started_active_count": 77,
+  "deferred_character_count": 33,
+  "not_started_active_count": 64,
   "failed_or_interrupted_tasks": 1,
   "approved_character_ids": [
     "EGY_1948_INFANTRY_SOLDIER_A01",
@@ -50,11 +50,30 @@
     "CIV_EGY_1973_MEDICAL_VOLUNTEER_A01",
     "CIV_EGY_1990_2011_MARKET_WORKER_A01",
     "CIV_EGY_1990_2011_TRANSPORT_WORKER_A01",
-    "CIV_EGY_1990_2011_YOUTH_A01"
+    "CIV_EGY_1990_2011_YOUTH_A01",
+    "CIV_ISR_1967_OLDER_ADULT_A01",
+    "POL_EGY_1973_PATROL_OFFICER_A01",
+    "POL_EGY_1990_2011_PATROL_OFFICER_A01"
   ],
   "awaiting_review": {
     "EGY_1967_INFANTRY_OFFICER_A01": "characters/egyptian/EGY_1967_INFANTRY_OFFICER_A01/Reference/EGY_1967_INFANTRY_OFFICER_A01_REFERENCE_v001.png",
     "ISR_1990_2011_INFANTRY_SOLDIER_A01": "characters/israeli/ISR_1990_2011_INFANTRY_SOLDIER_A01/Reference/ISR_1990_2011_INFANTRY_SOLDIER_A01_REFERENCE_v001.png"
+  },
+  "last_generated_image": {
+    "character_id": "POL_EGY_1990_2011_PATROL_OFFICER_A01",
+    "variant": "DEFAULT",
+    "path": "characters/egyptian/POL_EGY_1990_2011_PATROL_OFFICER_A01/Reference/POL_EGY_1990_2011_PATROL_OFFICER_A01_REFERENCE_v001.png",
+    "sha256": "5ac3f7de1387b4a9ec38347ebd9bed515cdf51f00291b4bd857fe5f0bf1fcdf1",
+    "dimensions": "1024x1536",
+    "review_status": "APPROVED"
+  },
+  "last_approved_image": {
+    "character_id": "POL_EGY_1990_2011_PATROL_OFFICER_A01",
+    "variant": "DEFAULT",
+    "path": "characters/egyptian/POL_EGY_1990_2011_PATROL_OFFICER_A01/Reference/POL_EGY_1990_2011_PATROL_OFFICER_A01_REFERENCE_v001.png",
+    "sha256": "5ac3f7de1387b4a9ec38347ebd9bed515cdf51f00291b4bd857fe5f0bf1fcdf1",
+    "dimensions": "1024x1536",
+    "approval_status": "APPROVED_AS_IS"
   },
   "deferred_character_ids": [
     "EGY_1967_INFANTRY_OFFICER_A01",
@@ -79,11 +98,8 @@
     "CIV_EGY_1973_TRANSPORT_WORKER_A01",
     "CIV_EGY_1979_1989_MARKET_WORKER_A01",
     "CIV_EGY_1979_1989_TRANSPORT_WORKER_A01",
-    "CIV_ISR_1967_MALE_ADULT_A01"
-  ],
-  "active_queue_character_ids": [
+    "CIV_ISR_1967_MALE_ADULT_A01",
     "CIV_ISR_1967_FEMALE_ADULT_A01",
-    "CIV_ISR_1967_OLDER_ADULT_A01",
     "CIV_ISR_1967_CHILD_A01",
     "CIV_ISR_1973_MALE_ADULT_A01",
     "CIV_ISR_1973_FEMALE_ADULT_A01",
@@ -92,9 +108,9 @@
     "CIV_GBR_1956_MALE_ADULT_A01",
     "CIV_GBR_1956_FEMALE_ADULT_A01",
     "POL_EGY_1956_PATROL_OFFICER_A01",
-    "POL_EGY_1973_PATROL_OFFICER_A01",
-    "POL_EGY_1990_2011_PATROL_OFFICER_A01",
-    "CIV_EGY_1990_2011_AMBULANCE_WORKER_A01",
+    "CIV_EGY_1990_2011_AMBULANCE_WORKER_A01"
+  ],
+  "active_queue_character_ids": [
     "CIV_EGY_1990_2011_FIREFIGHTER_A01",
     "HIST_EGY_FAROUK_A01",
     "HIST_EGY_NASSER_A01",
@@ -161,12 +177,12 @@
     "CIV_GBR_1956_JOURNALIST_A01"
   ],
   "current_prompt_references": {
-    "next_character_brief": "00_Project_Control/Character_Briefs/CIV_ISR_1967_FEMALE_ADULT_A01_Character_Brief.md (two variant prompts pending explicit user approval)",
+    "next_character_brief": "CIV_EGY_1990_2011_FIREFIGHTER_A01; awaits individual START; no brief prepared",
     "prompt_library": "PROMPT_LIBRARY.md",
-    "generation_settings": "Copilot image-generation tool; defaults (size/quality omitted); actual output 1024x1536 (2:3); model/seed unspecified; exclusions inline; no separate negative-prompt field"
+    "generation_settings": "Copilot image_generation tool; user-approved size 1024x1536 (2:3); quality default; model/seed unreported; exclusions inline; no separate negative-prompt field"
   },
   "3d_queue_status": "LOCKED",
-  "latest_checkpoint_timestamp": "2026-12-19T15:22:35+02:00",
+  "latest_checkpoint_timestamp": "2026-12-19T17:35:41+02:00",
   "git_branch": "main",
   "git_remote": "https://github.com/Maha4Gaber/SalahEldin_CharacterFactory.git",
   "git_upstream_tracking": "origin/main",

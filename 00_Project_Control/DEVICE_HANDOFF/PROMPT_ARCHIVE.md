@@ -6,7 +6,7 @@ This archive preserves character brief prompt text exactly as found in repositor
 
 Source: `00_Project_Control/Character_Briefs/CIV_ISR_1967_FEMALE_ADULT_A01_Character_Brief.md`
 
-Classification: SUPERSEDED SINGLE-VERSION DRAFT; NEW PROMPT VARIANTS PENDING APPROVAL. The user selected START on 2026-12-19 and then requested two separate variants under this same character ID: a hijab version and a no-head-covering version. The original draft below was not approved and must not be generated. The two requested variant prompts follow it; each awaits explicit user approval. Catalog-only evidence confirms the Israeli civilian classification, adult/female labels, background-crowd role and 1967 period; mission and visual details remain unverified.
+Classification: SUPERSEDED SINGLE-VERSION DRAFT; HIJAB VARIANT V001 REVISION REQUESTED, V002 APPROVED; NO-HEAD-COVERING VARIANT PROMPT DEFERRED. The user requested two separate variants under this same character ID. The original draft below was not approved and must not be generated. The user submitted the exact hijab variant prompt as a direct generation request; v001 was revised at the user's request and v002 was separately approved as final for the hijab variant. The user then deferred Variant B and continued to `CIV_ISR_1967_OLDER_ADULT_A01`; this candidate is in the Deferred Queue and its no-head-covering image was not generated. Resume Variant B only after RETURN. Catalog-only evidence confirms the Israeli civilian classification, adult/female labels, background-crowd role and 1967 period; mission and visual details remain unverified.
 
 > Create an original full-body, historically informed concept-art reference for `CIV_ISR_1967_FEMALE_ADULT_A01`, a generic, unnamed Israeli civilian female adult and background-crowd candidate associated with the 1967 catalog period. The catalog does not establish a specific event, mission, city, location, community, religion, family, occupation, social class or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
 >
@@ -18,7 +18,7 @@ Classification: SUPERSEDED SINGLE-VERSION DRAFT; NEW PROMPT VARIANTS PENDING APP
 
 ## Variant A — Hijab
 
-Status: NEW VARIANT PROMPT — PENDING EXPLICIT USER APPROVAL.
+Status: User submitted this exact prompt as a generation request on 2026-12-19; v001 received a revision request and v002 was explicitly approved as final for the hijab variant.
 
 > Create a separate, original full-body, historically informed concept-art reference for `CIV_ISR_1967_FEMALE_ADULT_A01`, a generic, unnamed Israeli civilian female adult and background-crowd candidate associated with the 1967 catalog period. This is the hijab styling variant only. The catalog does not establish a specific event, mission, city, location, community, religion, family, occupation, social class or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
 >
@@ -30,7 +30,7 @@ Status: NEW VARIANT PROMPT — PENDING EXPLICIT USER APPROVAL.
 
 ## Variant B — No head covering
 
-Status: NEW VARIANT PROMPT — PENDING EXPLICIT USER APPROVAL.
+Status: Prompt deferred at the user's request; not approved for generation. Resume only after the user selects RETURN.
 
 > Create a separate, original full-body, historically informed concept-art reference for `CIV_ISR_1967_FEMALE_ADULT_A01`, a generic, unnamed Israeli civilian female adult and background-crowd candidate associated with the 1967 catalog period. This is the no-head-covering styling variant only. The catalog does not establish a specific event, mission, city, location, community, religion, family, occupation, social class or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
 >
@@ -39,6 +39,20 @@ Status: NEW VARIANT PROMPT — PENDING EXPLICIT USER APPROVAL.
 > As explicitly unverified artistic interpretations only, depict the same simple civilian outfit as Variant A: a plain long-sleeved blouse, a simple below-knee skirt in muted neutral tones, and generic dark low-profile closed shoes. Leave the head uncovered, with simple, non-distinctive hair visible. This is a user-requested styling option only, not a claim about 1967 Israeli women or any community. Do not imply a verified historical outfit, exact fabric, cut, style, hair or color.
 >
 > Do not add headwear, religious or national symbols, jewelry, bags, family items, work tools, signs, text, logos, brand marks, uniform, insignia, weapons, military equipment, a named-person likeness or additional role-specific props. Do not imply a specific location, event, mission, community, religion, occupation, family or individual. Avoid stereotyped features. Do not copy another character's outfit or a historical photograph.
+
+# CIV_ISR_1967_OLDER_ADULT_A01
+
+Source: `00_Project_Control/Character_Briefs/CIV_ISR_1967_OLDER_ADULT_A01_Character_Brief.md`
+
+Classification: NEW_PROMPT_APPROVED; IMAGE_GENERATED; IMAGE_REVIEWED; REFERENCE_APPROVED on 2026-12-19. The user approved this exact prompt unchanged and explicitly approved reference v001 as-is. The image is saved at `characters/civilians/CIV_ISR_1967_OLDER_ADULT_A01/Reference/CIV_ISR_1967_OLDER_ADULT_A01_REFERENCE_v001.png` (1024x1536; SHA-256 `1f47ba2e78bd26e522c2ea4fb9864d89be4f5b0d184351181aea5a83d1139fac`). Copilot image-generation defaults were used with size and quality omitted; model and seed were not reported; no separate negative prompt was used. The image appears male-presenting; this approval does not establish the catalog-unknown gender. Catalog-only evidence confirms the Israeli civilian classification, older-adult label, background-crowd role and 1967 period; mission and visual details remain unverified.
+
+> Create an original full-body, historically informed concept-art reference for `CIV_ISR_1967_OLDER_ADULT_A01`, a generic, unnamed Israeli civilian older-adult background/crowd candidate associated with the 1967 catalog period. The catalog does not establish a specific event, mission, city, location, community, religion, family, occupation, social class, gender or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
+>
+> Show one generic older adult-presenting figure; gender, exact age and individual appearance are unknown. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's approved civilian reference style. Do not copy any photographed individual, face or pose.
+>
+> As explicitly unverified artistic interpretations only, depict simple everyday civilian clothing: a plain long-sleeved top, straight trousers in muted neutral tones, and generic dark low-profile closed shoes. Keep every garment generic, with no claimed historical design, fabric or exact color. Omit headwear as a neutral concept choice, not as a claim about 1967 Israeli older adults. Use only subtle, non-stereotyped age cues; do not make gender or a specific community part of the design.
+>
+> Do not add religious or national symbols, jewelry, bags, family items, work tools, signs, text, logos, brand marks, uniform, insignia, weapons, military equipment, a named-person likeness or additional role-specific props. Do not imply a specific location, event, mission, community, religion, occupation, family or individual. Avoid stereotyped features. Do not copy another character's outfit or a historical photograph.
 
 # CIV_EGY_1990_2011_MARKET_WORKER_A01
 
@@ -155,7 +169,7 @@ A Smithsonian search excerpt labels a 1947 Cairo photograph as women wearing fac
 - **REF-CIV-EGY-1947-002:** [Smithsonian, Women wearing face veils, Cairo, Egypt](https://www.si.edu/object/archives/components/sova-eepa-1973-001-ref26627). Search excerpt identifies a 1947 Cairo photograph; page returned HTTP 403 and image not inspected. It does not establish this candidate's clothing, identity or headwear, or the prevalence of any practice. Do not copy the individuals or image.
 - [NYU Yasser Alwan Collection finding aid](https://findingaids.library.nyu.edu/akkasah/ad_mc_002/all/): search excerpt describes diverse pre-1952 daily-life images from Egypt, including residents and visitors from different backgrounds. No individual image was inspected.
 
-## Proposed image-generation prompt
+## Approved image-generation prompt
 
 **Status: PROMPT APPROVED — HISTORICALLY INFORMED CONCEPT ART.**
 
@@ -710,6 +724,20 @@ START, prompt and reference v001 were explicitly approved by the user.
 - **Visual limitation:** Clothing is an artistic interpretation; the image does not identify a historically verified armored-crew uniform.
 
 The 3D queue remains locked.
+
+# POL_EGY_1973_PATROL_OFFICER_A01
+
+Source: `00_Project_Control/Character_Briefs/POL_EGY_1973_PATROL_OFFICER_A01_Character_Brief.md`
+
+Classification: PHASE_2_RESEARCHED; PROMPT_APPROVED; REFERENCE_APPROVED on 2026-12-19. The catalog confirms only an Egyptian police patrol officer candidate and the 1973 period. No direct period-specific police-uniform reference was verified. The proposed generic service-style clothing is an unverified artistic interpretation. Reference v001 was explicitly approved as-is.
+
+> Create an original full-body concept-art reference for `POL_EGY_1973_PATROL_OFFICER_A01`, a generic, unnamed Egyptian police patrol officer candidate associated with the 1973 catalog period. The catalog establishes only a broad police patrol officer candidate role and period. It does not establish a specific event, mission, city, location, unit, rank, gender, age or individual. Do not invent or imply these details, and do not imply participation in the October War. This is a conservative character concept, not a reconstruction of a documented person or verified 1973 police uniform.
+>
+> Show one generic adult-proportioned figure; gender, exact age and individual appearance are unknown. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's established full-body reference style. Do not copy any photographed individual, face or pose.
+>
+> As explicitly unverified artistic interpretations only, depict simple, plain service-style clothing: an unmarked long-sleeved top, straight trousers in muted neutral tones, and generic dark low-profile closed shoes. No source reviewed verifies this outfit, its cut, fabric, exact colors or historical use by Egyptian police in 1973. Keep the clothing generic and do not make a specific uniform claim. Use a generic, non-identifiable face and avoid stereotyped features.
+>
+> Do not add headwear, police badges, rank insignia, shoulder marks, national symbols, flags, weapons, batons, radios, handcuffs, tactical equipment, belts with pouches, text, logos, brand marks, a named-person likeness or additional role-specific props. Do not imply a specific location, event, mission, unit, rank or individual. Do not copy another character's outfit or a historical photograph.
 
 
 ---
@@ -2787,4 +2815,43 @@ The user approved the description and prompt, then deferred reference v001 witho
 - **Visual limitations:** The 2006-informed helmet cover, vest and clothing are approximations, not verified for the entire 1990–2011 period. The image includes a helmet chinstrap whose exact design and candidate assignment are unverified.
 
 The 3D queue remains locked.
+
+---
+
+# POL_EGY_1990_2011_PATROL_OFFICER_A01
+
+Source: `00_Project_Control/Character_Briefs/POL_EGY_1990_2011_PATROL_OFFICER_A01_Character_Brief.md`
+
+## Proposed image-generation prompt
+
+**Status: PROMPT_APPROVED; reference v001 explicitly approved as-is on 2026-12-19.**
+
+> Create an original full-body, historically informed concept-art reference for `POL_EGY_1990_2011_PATROL_OFFICER_A01`, a generic, unnamed Egyptian public-security police patrol-officer candidate associated with 1990-2011. The catalog establishes only the broad candidate role and period. It does not establish a specific event, mission, city, location, unit, rank, gender, age, individual, or verified uniform. This is a conservative concept, not a reconstruction of a documented person or verified period outfit.
+>
+> Show one generic adult-proportioned figure; exact age and gender are unknown, so avoid strongly gender-coded features. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's approved reference style. Create one standalone image, not a comparison sheet or diptych. Do not copy any photographed individual, face, or pose.
+>
+> As an explicitly unverified artistic interpretation only, depict a simple, unmarked uniform-like outfit: a plain long-sleeved shirt, straight trousers in muted neutral tones, and generic dark low-profile closed shoes. No exact color, cut, material, or uniform style is historically verified. Do not add a head covering.
+>
+> Do not add rank insignia, badges, shoulder tabs, armbands, medals, flags, weapons, ammunition, police gear, tools, jewelry, bags, signs, text, logos, brand marks, or role-specific props. Do not imply a specific location, event, mission, unit, rank, community, or individual. Avoid stereotyped features. Do not copy another character's outfit or a historical photograph.
+
+## Generation settings
+
+- Tool: Copilot `image_generation`
+- Size: 1024 x 1536 (portrait, 2:3)
+- Quality: default
+- Model and seed: unreported
+- Exclusions: inline in the approved prompt; no separate negative-prompt field
+- Saved output: `characters/egyptian/POL_EGY_1990_2011_PATROL_OFFICER_A01/Reference/POL_EGY_1990_2011_PATROL_OFFICER_A01_REFERENCE_v001.png`
+
+## Generation record
+
+- User explicitly approved the exact prompt on 2026-12-19.
+- Copilot `image_generation` generated v001 at 1024 x 1536; quality default; model and seed unreported.
+- SHA-256: `5ac3f7de1387b4a9ec38347ebd9bed515cdf51f00291b4bd857fe5f0bf1fcdf1`
+- Review status: REFERENCE_APPROVED; the user explicitly approved v001 as-is on 2026-12-19.
+- Review note: Approval is for the concept only; male-presenting output does not establish catalog-unknown gender or a verified historical uniform.
+
+## Gate
+
+The user approved the exact prompt and v001 as-is. This does not verify the outfit or establish the candidate's catalog-unknown gender. The 3D queue remains locked.
 

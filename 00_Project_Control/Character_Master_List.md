@@ -2206,14 +2206,14 @@
 - **Equipment Requirements:** N/A unless the confirmed narrative requires it.
 - **Weapon Requirements:** N/A unless confirmed by narrative.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** PHASE_2_RESEARCHED; CATALOG_ONLY; MISSION_LINK_PENDING; VISUAL_DETAILS_UNVERIFIED; TWO_CONCEPT_VARIANTS_REQUESTED; PROMPT_PENDING_APPROVAL
+- **Reference Research Status:** PHASE_2_RESEARCHED; CATALOG_ONLY; MISSION_LINK_PENDING; VISUAL_DETAILS_UNVERIFIED; VARIANT_A_APPROVED; VARIANT_B_PROMPT_DEFERRED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** PROMPT_PENDING_APPROVAL; TWO_VARIANTS_REQUESTED; USER_START_CONFIRMED
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; VARIANT_A_APPROVED; VARIANT_B_PROMPT_DEFERRED; AWAITING_USER_RETURN
 - **Variant Group:** CIV_ADULT_F
-- **Notes:** User selected START and requested two separate variants under this same character ID on 2026-12-19: hijab and no head covering. Both exact prompts are prepared from catalog-only evidence and await explicit approval; each generated image must be reviewed separately. No image has been generated. Mission and candidate-specific visual details remain unverified.
+- **Notes:** User requested two separate variants under this same character ID: hijab and no head covering. Hijab v001 received a user revision request to lengthen the skirt to cover all legs and increase the arm/body gap; v002 was separately approved for Variant A. The user then chose to defer Variant B and proceed to CIV_ISR_1967_OLDER_ADULT_A01. The candidate is in the deferred queue with Variant A approval preserved; resume Variant B only after RETURN. Mission and candidate-specific visual details remain unverified.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Background/crowd NPC candidate; scene placement pending.
@@ -2241,14 +2241,14 @@
 - **Equipment Requirements:** N/A unless the confirmed narrative requires it.
 - **Weapon Requirements:** N/A unless confirmed by narrative.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; CATALOG_ONLY; MISSION_LINK_PENDING; VISUAL_DETAILS_UNVERIFIED; PROMPT_APPROVED; IMAGE_GENERATED; IMAGE_APPROVED; IMAGE_SAVED; SHA256_VERIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; USER_APPROVED; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** CIV_OLDER
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User explicitly approved the catalog-grounded prompt and reference v001 as-is on 2026-12-19. Saved at characters/civilians/CIV_ISR_1967_OLDER_ADULT_A01/Reference/CIV_ISR_1967_OLDER_ADULT_A01_REFERENCE_v001.png; 1024x1536; SHA-256 1f47ba2e78bd26e522c2ea4fb9864d89be4f5b0d184351181aea5a83d1139fac, verified against source. The image's male-presenting appearance does not establish the catalog-unknown gender. Mission and candidate-specific visual details remain unverified; 3D remains locked.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Background/crowd NPC candidate; scene placement pending.
@@ -2280,10 +2280,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; NOT_STARTED; AWAITING_USER_START_AFTER_RETURN
 - **Variant Group:** CIV_CHILD
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research on 2026-12-19. Remains in selected reference scope and requires START after RETURN; no research, brief, prompt, or image has been created.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Background/crowd NPC candidate; scene placement pending.
@@ -2315,10 +2315,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; NOT_STARTED; AWAITING_USER_START_AFTER_RETURN
 - **Variant Group:** CIV_ADULT_M
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research on 2026-12-19. Remains in selected reference scope and requires START after RETURN; no research, brief, prompt, or image has been created.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Background/crowd NPC candidate; scene placement pending.
@@ -2350,10 +2350,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; NOT_STARTED; AWAITING_USER_START_AFTER_RETURN
 - **Variant Group:** CIV_ADULT_F
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research on 2026-12-19. Remains in selected reference scope and requires START after RETURN; no research, brief, prompt, or image has been created.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Background/crowd NPC candidate; scene placement pending.
@@ -2385,10 +2385,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; NOT_STARTED; AWAITING_USER_START_AFTER_RETURN
 - **Variant Group:** CIV_OLDER
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research on 2026-12-19. Remains in selected reference scope and requires START after RETURN; no research, brief, prompt, or image has been created.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Background/crowd NPC candidate; scene placement pending.
@@ -2420,10 +2420,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; NOT_STARTED; AWAITING_USER_START_AFTER_RETURN
 - **Variant Group:** CIV_CHILD
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research on 2026-12-19. Remains in selected reference scope and requires START after RETURN; no research, brief, prompt, or image has been created.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Background/crowd NPC candidate; scene placement pending.
@@ -2455,10 +2455,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; NOT_STARTED; AWAITING_USER_START_AFTER_RETURN
 - **Variant Group:** CIV_GBR_MALE_ADULT
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research on 2026-12-19. Remains in selected reference scope and requires START after RETURN; no research, brief, prompt, or image has been created.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Background/crowd NPC candidate; scene placement pending.
@@ -2490,10 +2490,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Reusable age/gender base with period-specific outfit; not a named character.
 - **Production Priority:** P3
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; NOT_STARTED; AWAITING_USER_START_AFTER_RETURN
 - **Variant Group:** CIV_GBR_FEMALE_ADULT
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research on 2026-12-19. Remains in selected reference scope and requires START after RETURN; no research, brief, prompt, or image has been created.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Background/crowd NPC candidate; scene placement pending.
@@ -2525,10 +2525,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Service-role clothing/equipment variant on reusable body; all details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; NOT_STARTED; AWAITING_USER_START_AFTER_RETURN
 - **Variant Group:** POL_EGY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research on 2026-12-19. Remains in selected reference scope and requires START after RETURN; no research, brief, prompt, or image has been created.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Security/service NPC candidate; scene and allegiance pending.
@@ -2550,21 +2550,21 @@
 - **Approximate Age Range:** UNKNOWN
 - **Body Type:** Reusable candidate; exact body proportions and appearance TBD.
 - **Historical Context:** Candidate archetype for 1973; exact event, unit, location, and appearance are not established in the workspace.
-- **Outfit Requirements:** Period/faction references required; details unspecified pending research.
+- **Outfit Requirements:** No direct 1973 police-uniform reference identified; clothing details remain unverified.
 - **Headwear Requirements:** UNKNOWN; verify from period-specific references.
 - **Footwear Requirements:** UNKNOWN; verify from period-specific references.
 - **Equipment Requirements:** N/A unless the confirmed narrative requires it.
 - **Weapon Requirements:** N/A unless confirmed by narrative.
 - **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Reference Research Status:** PHASE_2_RESEARCHED; CATALOG_AND_CONTEXT_SOURCES_ONLY; NO_PERIOD_UNIFORM_REFERENCE; VISUAL_DETAILS_UNVERIFIED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Service-role clothing/equipment variant on reusable body; all details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; USER_APPROVED; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** POL_EGY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
-- **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
+- **Notes:** User explicitly approved the exact prompt and reference v001 as-is on 2026-12-19. No direct 1973 police uniform reference was identified; the generic outfit is not a historical uniform claim. Output is male-presenting although catalog gender is UNKNOWN.
+- **Evidence / Reference Requirements:** Direct 1973 police uniform, unit, and mission evidence needed before any historically specific depiction.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Security/service NPC candidate; scene and allegiance pending.
 
@@ -2585,21 +2585,21 @@
 - **Approximate Age Range:** UNKNOWN
 - **Body Type:** Reusable candidate; exact body proportions and appearance TBD.
 - **Historical Context:** Candidate archetype for 1990_2011; exact event, unit, location, and appearance are not established in the workspace.
-- **Outfit Requirements:** Period/faction references required; details unspecified pending research.
+- **Outfit Requirements:** No role-specific uniform verified; plain unmarked shirt and trousers are an explicitly unverified artistic interpretation, not a period claim.
 - **Headwear Requirements:** UNKNOWN; verify from period-specific references.
 - **Footwear Requirements:** UNKNOWN; verify from period-specific references.
 - **Equipment Requirements:** N/A unless the confirmed narrative requires it.
 - **Weapon Requirements:** N/A unless confirmed by narrative.
-- **Historical Confidence:** NEEDS_RESEARCH
-- **Reference Research Status:** NOT_STARTED
+- **Historical Confidence:** ROLE_CONFIRMED_BY_CATALOG; VISUAL_DETAILS_UNVERIFIED
+- **Reference Research Status:** PHASE_2_RESEARCHED; PERIOD_CONTEXT_ONLY; NO_ROLE_SPECIFIC_UNIFORM_SOURCE; VISUAL_DETAILS_CONFIDENCE_CLASSIFIED; PROMPT_APPROVED; REFERENCE_APPROVED
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Service-role clothing/equipment variant on reusable body; all details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** REFERENCE_COMPLETED_QUEUE; USER_APPROVED; MISSION_LINK_PENDING
+- **Character Production Status:** REFERENCE_APPROVED
 - **Variant Group:** POL_EGY
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
-- **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
+- **Notes:** User approved the exact prompt and v001 as-is on 2026-12-19. SHA-256 5ac3f7de1387b4a9ec38347ebd9bed515cdf51f00291b4bd857fe5f0bf1fcdf1. No candidate-relevant general patrol-uniform evidence was identified; clothing remains an unverified artistic interpretation. Output is male-presenting, but catalog gender remains UNKNOWN and approval does not establish it.
+- **Evidence / Reference Requirements:** Reviewed source limitations and visual-detail confidence are recorded in the character brief; no role-specific uniform source was identified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Security/service NPC candidate; scene and allegiance pending.
 
@@ -2630,10 +2630,10 @@
 - **Story / Mission Link Status:** HISTORICALLY_RELEVANT; NARRATIVE_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED
 - **Character Reusability:** Service-role clothing/equipment variant on reusable body; all details pending.
 - **Production Priority:** PENDING
-- **Current Scope Status:** ACTIVE_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
-- **Character Production Status:** NOT_STARTED; AWAITING_USER_START
+- **Current Scope Status:** DEFERRED_QUEUE; SELECTED_FOR_REFERENCE_SCOPE; MISSION_LINK_PENDING
+- **Character Production Status:** DEFERRED; NOT_STARTED; AWAITING_USER_START_AFTER_RETURN
 - **Variant Group:** CIV_MED
-- **Notes:** Candidate only; exact event and appearance are not established. Verify before production.
+- **Notes:** User selected SKIP before research on 2026-12-19. Remains in selected scope and requires START after RETURN; no research, brief, prompt, or image was created.
 - **Evidence / Reference Requirements:** Period-, faction-, location-, and role-specific primary/credible secondary sources required; research status is not verified.
 - **Catalog Inclusion Rationale:** Candidate role drawn from the starter catalog and broad project timeline; mission/event inclusion is not confirmed.
 - **Potential Game Function:** Medical/emergency support NPC candidate; scene and role details pending.

@@ -205,6 +205,103 @@
       "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
       "reference_approved": false,
       "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_ISR_1967_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1967",
+      "status": "DEFERRED",
+      "deferred_stage": "VARIANT_B_PROMPT_DEFERRED; VARIANT_A_APPROVED",
+      "next_gate_after_return": "USER_RESUME_VARIANT_B_PROMPT",
+      "reference_images": [
+        "characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB_REFERENCE_v001.png",
+        "characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB_REFERENCE_v002.png"
+      ],
+      "approved_variant_paths": {
+        "HIJAB": "characters/civilians/CIV_ISR_1967_FEMALE_ADULT_A01/Reference/CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB_REFERENCE_v002.png"
+      },
+      "reference_approved": false,
+      "note": "User chose to defer Variant B and proceed to CIV_ISR_1967_OLDER_ADULT_A01. Hijab v002 remains approved. Resume Variant B only after the user selects RETURN."
+    },
+    {
+      "character_id": "CIV_ISR_1967_CHILD_A01",
+      "character_name": "Child civilian — 1967",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_ISR_1973_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_ISR_1973_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_ISR_1973_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_ISR_1973_CHILD_A01",
+      "character_name": "Child civilian — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_GBR_1956_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_GBR_1956_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "POL_EGY_1956_PATROL_OFFICER_A01",
+      "character_name": "Egyptian police patrol officer — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_AMBULANCE_WORKER_A01",
+      "character_name": "Egyptian civilian ambulance worker — 1990–2011",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
     }
   ],
   "note": "Deferred characters retain their work and remain in the selected reference scope until the user changes that scope."
