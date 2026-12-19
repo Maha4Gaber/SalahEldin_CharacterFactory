@@ -1,0 +1,61 @@
+{
+  "task": {
+    "id": "01a28fb0-d698-710c-91bc-21e41f961632",
+    "type": "image-to-3d",
+    "name": null,
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "created_at": 1797707069109,
+    "started_at": 1797707069279,
+    "finished_at": 1797707116500,
+    "expires_at": null,
+    "preceding_tasks": 0,
+    "consumed_credits": 15,
+    "task_error": null,
+    "input": {
+      "ai_model": "meshy-t2.5",
+      "image_url": "https://assets.meshy.ai/55afe25f-9c55-4db0-a60e-9843b9dc6ca6/uploads/0_01a28fb0-d698-710c-91bc-21e41f961632.png?Expires=1797811200\u0026Signature=L6VsSvS~4gxoxDHJhFvq2eWm62TS3hBNDQSExAEHW1005dGDIG~Gf2I~8NzaS0AIhjHHFHWVPvXVs9pSo8zJytoJTFsgLYOJnE-O3vKDdYs96HSld8CE0EsMmUK~NHBJCRJ6q4WNJCAI-8IyqzRGKRjiAQZJ979nOP00fBtALGILCnv~XT~3vCGioQx5vM4xboMA4TYMiOlPp6rsSzeKLdaGtKR-RP-~qQJFM6fLn7g-sxhlPbwFfP6t5pjKzFxASgzDSJi6DPIn-h0xGHUNCWMJkvxL9eL9ifMxLDJ3IRcXBllSzdIdn~J~2oyhcQ1GPgaGKA3Qhd3iAa6gXKEG3A__\u0026Key-Pair-Id=K1VGYTHIYLM9UM",
+      "pose_mode": "a-pose",
+      "should_texture": true,
+      "target_formats": [
+        "glb"
+      ],
+      "target_polycount": 15000,
+      "texture_model": "meshy-n1",
+      "texture_resolution": "2k"
+    },
+    "output": {
+      "model_urls": {
+        "glb": "https://assets.meshy.ai/55afe25f-9c55-4db0-a60e-9843b9dc6ca6/tasks/01a28fb0-d698-710c-91bc-21e41f961632/output/model.glb?Expires=4951307116\u0026Signature=EZ66RNq7RNbJrJdIB0y7jD1czfBn-R2-d7WGwxPnjlBQ2Rk9fnn21bW9Fsem-rRgY2fAPtl4V-Rt3K2T2nT~4S6eX69ey~vuDO1mBu6qK4QzVZFdbwnELAeASgAX9Kd4IedeO9dfaPCiZickH7ddcpCxml9wz3YULrwkZahjmrLz1x2NVzL6o~1DNVu4U~DL3GEQfcFolglsAquavN80WkXYXfRMbtZ~YF6XEPLZ1bVgngLNfyHqSDBGKhMXnmWImhISt7w4EwtZkFq9~rhh5Km5HyM0TDxQWd11-yN~2A0L6Fa8vMjlD1ktPgOZlUH6BalwAyQNblngNs-Y-bSxqw__\u0026Key-Pair-Id=K1VGYTHIYLM9UM"
+      },
+      "thumbnail_url": "https://assets.meshy.ai/55afe25f-9c55-4db0-a60e-9843b9dc6ca6/tasks/01a28fb0-d698-710c-91bc-21e41f961632/output/preview.png?Expires=4951307116\u0026Signature=Ax-veoUQgwusH1Fj0KlbzI59jDwJqkmylNvJYKpxs~praZykRKa3nXw-R8fgB5PmcyokxG15f8-VudYSy~R-xXQ3244zm2~a23YXqNYLAvasuEfurwan1OC2CoPZs75uuOAWLD5pjEZPgmFmjw2XvO8Zo9iU66F6G6Yizgvosrl3i9i5mEK3tW4YD2t75q-TZ2emD5qSEcB3X7iDnIzZEAy9yqT6VSIRiSuVSU~qSWl-hq~BLZLEtiDkKR5NgMwkO1V~HI3-~avH1n9Yi4iCSrqb6Uyc86di4vnzdliy3vtkG3d6ELNOYGwCymKrWIVPpjkrUikZM36OENWB~L2R6w__\u0026Key-Pair-Id=K1VGYTHIYLM9UM",
+      "thumbnail_urls": null,
+      "texture_urls": [
+        {
+          "base_color": "https://assets.meshy.ai/55afe25f-9c55-4db0-a60e-9843b9dc6ca6/tasks/01a28fb0-d698-710c-91bc-21e41f961632/output/texture_0.png?Expires=4951307116\u0026Signature=Qkr9hste2P~5zW4KaqfnsnnkZikrh2TtOfxgdccE6wMJNjzu~TFb5-~tmI4HU-zLuDbPUqLNsjJKSk0HyAZ-IfBfRo3ZvtIU1iODO35ewA01TOs0qtdXwmw4lFZmV~vJGQ1KX9-qILYvnq6ptDknhiWuOYua3gPVN4oXn2HhlyuHrupczOvEzQnkZs0TLAL0J6V0BIjH0i9X5UdewlURV62MoFxoGcjEwz2yOEVpiUjlJ82QXi-32ITWFL0y2YTPd1wvTBY8Pk4Bjr6JdDeTU75UZXmG5Bbq98n9jE0~jFU2GFks1E0XTZI2X8HF2TX0wkzwrpeO-CUsG-Ax59WtrA__\u0026Key-Pair-Id=K1VGYTHIYLM9UM",
+          "metallic": null,
+          "roughness": null,
+          "normal": null,
+          "metallic_roughness": null,
+          "emission": null
+        }
+      ],
+      "target_polycount": 15000,
+      "face_count": 15782
+    }
+  },
+  "saved_files": [
+    "EGY_1990_2011_INFANTRY_SOLDIER_A01_GENERATION_v001.glb"
+  ],
+  "skipped": [
+    {
+      "key": "texture_urls.0.base_color",
+      "reason": "embedded_textures"
+    },
+    {
+      "key": "thumbnail_url",
+      "reason": "not_selected"
+    }
+  ],
+  "downloaded_at": "2026-12-19T19:05:22Z"
+}

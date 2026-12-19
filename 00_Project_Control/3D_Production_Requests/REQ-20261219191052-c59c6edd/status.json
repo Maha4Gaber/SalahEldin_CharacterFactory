@@ -1,0 +1,59 @@
+{
+  "requestId": "REQ-20261219191052-c59c6edd",
+  "status": "AWAITING_FINAL_USER_QC",
+  "createdAt": "2026-12-19T19:10:52.959Z",
+  "approvedAt": "2026-12-19T19:10:52.959Z",
+  "tasks": [
+    {
+      "stage": "image-to-3d",
+      "taskId": "01a28fb0-d698-710c-91bc-21e41f961632",
+      "cost": 15,
+      "outputPath": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Generation/EGY_1990_2011_INFANTRY_SOLDIER_A01_GENERATION_v001.glb"
+    },
+    {
+      "stage": "rigging-check",
+      "taskId": "01a28fb1-c719-720d-bacb-da9406f9604a",
+      "cost": 1,
+      "riggable": true,
+      "animationType": "biped"
+    },
+    {
+      "stage": "rigging",
+      "taskId": "01a28fb7-dfda-71b6-9e7c-5babffc320e2",
+      "cost": 5,
+      "outputPath": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Rigging/EGY_1990_2011_INFANTRY_SOLDIER_A01_RIGGED_v001.glb"
+    },
+    {
+      "stage": "animation",
+      "taskId": "01a28fb8-2f0b-7140-bb1c-df97c48b7a03",
+      "cost": 30,
+      "actionIds": [
+        0,
+        30,
+        559,
+        14,
+        509,
+        404,
+        524,
+        585,
+        170,
+        178
+      ],
+      "outputPath": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Animation/EGY_1990_2011_INFANTRY_SOLDIER_A01_ANIMATED_v001.glb"
+    }
+  ],
+  "completedCharacterIds": [],
+  "errors": [],
+  "spentCredits": 51,
+  "remainingApprovedCredits": 0,
+  "blenderQaStatus": "ANIMATION_QC_NEEDS_VISUAL_REVIEW",
+  "blenderQaReport": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reports/A01_ANIMATION_QC/A01_ANIMATION_QC_REPORT.md",
+  "animationQcStatus": "ANIMATION_QC_NEEDS_VISUAL_REVIEW",
+  "animationQcResults": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reports/A01_ANIMATION_QC/A01_ANIMATION_QC_RESULTS.json",
+  "animationQcInventory": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reports/A01_ANIMATION_QC/A01_ANIMATION_INVENTORY.csv",
+  "animationQcDefects": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reports/A01_ANIMATION_QC/A01_ANIMATION_DEFECTS.md",
+  "animationQcScript": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reports/A01_ANIMATION_QC/A01_ANIMATION_QC.py",
+  "animationQcContactSheets": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reports/A01_ANIMATION_QC/A01_ANIMATION_CONTACT_SHEETS",
+  "animationQcScreenshots": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reports/A01_ANIMATION_QC/A01_ANIMATION_QC_SCREENSHOTS",
+  "finalGlb": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Approved/EGY_1990_2011_INFANTRY_SOLDIER_A01_FINAL_v002.glb"
+}

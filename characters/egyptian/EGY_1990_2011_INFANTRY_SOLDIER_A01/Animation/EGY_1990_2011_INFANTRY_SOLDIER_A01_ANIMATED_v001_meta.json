@@ -1,0 +1,48 @@
+{
+  "task": {
+    "id": "01a28fb8-2f0b-7140-bb1c-df97c48b7a03",
+    "type": "animate",
+    "name": null,
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "created_at": 1797707542417,
+    "started_at": 1797707542430,
+    "finished_at": 1797707657992,
+    "expires_at": 1797966857992,
+    "preceding_tasks": 0,
+    "consumed_credits": 30,
+    "task_error": null,
+    "input": {
+      "action_ids": [
+        0,
+        30,
+        559,
+        14,
+        509,
+        404,
+        524,
+        585,
+        170,
+        178
+      ],
+      "rig_task_id": "01a28fb7-dfda-71b6-9e7c-5babffc320e2"
+    },
+    "output": {
+      "animation_glb_url": "https://assets.meshy.ai/55afe25f-9c55-4db0-a60e-9843b9dc6ca6/tasks/01a28fb8-2f0b-7140-bb1c-df97c48b7a03/output/merged_animations.glb?Expires=1797966857\u0026Signature=bhgO-bzPdI5gexLl7s0ykiSXQiIHH9SzupVKiBVKgwLq4ZJh-1TX7ZxcRbJFS7BBCp-pWZc2H9CO1ImWx4q3fbZRD2cICAvA~ZEVuo48V~WPwE4H2qTwuQM8c9KJkpOKHFVTwD63pWaHzeTEQaM9eZ22DK8iArKkOLOdKAks3tbEnh2GOzR-UKkfv0~hgoUFTOj-yq99hHV5spokkVFzETaoH34t3hEtsMg5~Nkax7MWRn2AODNtmB6XB5hHtSYPbCXbwYBzyi8YKPIshg8AZ5wgXu2obZN0rxd~2sR1k~zkneNAQu1-yqWBgDmyvqNHYS1B7BYxoQY8MrceDyBNdA__\u0026Key-Pair-Id=K1VGYTHIYLM9UM",
+      "animation_fbx_url": "https://assets.meshy.ai/55afe25f-9c55-4db0-a60e-9843b9dc6ca6/tasks/01a28fb8-2f0b-7140-bb1c-df97c48b7a03/output/merged_animations.fbx?Expires=1797966857\u0026Signature=dR5bzH9VviyCse8xMiyqSGcDD29kmA8FssvfRjYcj0y8u1a4CGyQMiCl07RIH8QUoRYqZoFoNLNx4bGEcZzWR1awLtzWIWK6ALHSOjdqfd7YDUy2lJXGY9GeKEO6yKYxwsCXsMxYUESgHQB418bXFNEUfMJCP89~lWZGV2p~7S-0HCeXuZVVuz1vJBAR0mJBuBfLsrRPRPUtjb3ZA6NUz8VzA4DnY2ZMgwGgC0W9ARQU8FmRnrEFkHza7O0MAMRleh79GFMalivahlaufVTTJ0-M3iVg5qERvK~Jw~O~p23-xOqpCBqs8htFIFKH-TS2imUZ4UNKtF~Ndrt0MJkDdA__\u0026Key-Pair-Id=K1VGYTHIYLM9UM",
+      "processed_usdz_url": null,
+      "processed_armature_fbx_url": null,
+      "processed_animation_fps_fbx_url": null
+    }
+  },
+  "saved_files": [
+    "EGY_1990_2011_INFANTRY_SOLDIER_A01_ANIMATED_v001.glb"
+  ],
+  "skipped": [
+    {
+      "key": "animation_fbx_url",
+      "reason": "alternate_format"
+    }
+  ],
+  "downloaded_at": "2026-12-19T19:14:23Z"
+}

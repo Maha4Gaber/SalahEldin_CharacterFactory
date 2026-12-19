@@ -1,0 +1,630 @@
+{
+  "characterId": "EGY_1990_2011_INFANTRY_SOLDIER_A01",
+  "blenderVersion": "5.3.1",
+  "sourceGlb": "characters\\egyptian\\EGY_1990_2011_INFANTRY_SOLDIER_A01\\Animation\\EGY_1990_2011_INFANTRY_SOLDIER_A01_ANIMATED_v001.glb",
+  "sourceMeshStats": {
+    "meshObjectCount": 2,
+    "vertices": 11600,
+    "polygons": 15862,
+    "degeneratePolygons": 0,
+    "nonFiniteVertices": 0
+  },
+  "sourceBounds": {
+    "min": [
+      -0.9510578513145447,
+      -0.9999999403953552,
+      -1.0
+    ],
+    "max": [
+      0.9510578513145447,
+      0.9999999403953552,
+      1.6746915578842163
+    ]
+  },
+  "armatureCount": 1,
+  "jointCount": 65,
+  "importedActionCount": 10,
+  "importedActions": [
+    "Casual_Walk",
+    "Cautious_Crouch_Walk_Forward",
+    "Crouch_and_Step_Back",
+    "Hit_Reaction",
+    "Idle",
+    "Lean_Forward_Sprint",
+    "Rifle_Aim_Turn_Right",
+    "Run_02",
+    "Sneaky_Walk",
+    "Standing_Reload"
+  ],
+  "actionNamesImported": [
+    "Casual_Walk",
+    "Cautious_Crouch_Walk_Forward",
+    "Crouch_and_Step_Back",
+    "Hit_Reaction",
+    "Idle",
+    "Lean_Forward_Sprint",
+    "Rifle_Aim_Turn_Right",
+    "Run_02",
+    "Sneaky_Walk",
+    "Standing_Reload"
+  ],
+  "actionReport": [
+    {
+      "name": "Casual_Walk",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.7380194664001465
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 50,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.7450474500656128
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 100,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.747710108757019
+            ]
+          },
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "Cautious_Crouch_Walk_Forward",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.406840443611145
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 13,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -1.7476603984832764,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.40488600730896
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 27,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -2.6748886108398438,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.4081579446792603
+            ]
+          },
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "Crouch_and_Step_Back",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.684570074081421
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 32,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              1.7418076992034912,
+              1.6240391731262207
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 64,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              2.2010490894317627,
+              1.6845704317092896
+            ]
+          },
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "Hit_Reaction",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.687089443206787
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 19,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              1.3383492231369019,
+              0.9999999403953552,
+              1.6243544816970825
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 39,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              1.2108542919158936,
+              0.9999999403953552,
+              1.6862318515777588
+            ]
+          },
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "Idle",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6746432781219482
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 48,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6621335744857788
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 96,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6746671199798584
+            ]
+          },
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "Lean_Forward_Sprint",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6154019832611084
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 7,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -1.7371269464492798,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6034530401229858
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 14,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -2.924185037612915,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6235920190811157
+            ]
+          },
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "Rifle_Aim_Turn_Right",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6561601161956787
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 21,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6336896419525146
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 43,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6560015678405762
+            ]
+          },
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "Run_02",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6994297504425049
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 8,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.7038546800613403
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 17,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.7112265825271606
+            ]
+          },
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "Sneaky_Walk",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.4969470500946045
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 34,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -1.1786384582519531,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.4662781953811646
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 68,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -1.663121223449707,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.4950593709945679
+            ]
+          },
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "Standing_Reload",
+      "status": "NEEDS_REVIEW",
+      "reason": "Finite bounds passed automated sample checks; visual deformation review is still required.",
+      "samples": [
+        {
+          "frame": 0,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6629911661148071
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 39,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6689133644104004
+            ]
+          },
+          "valid": true
+        },
+        {
+          "frame": 79,
+          "bounds": {
+            "min": [
+              -0.9510578513145447,
+              -0.9999999403953552,
+              -1.0
+            ],
+            "max": [
+              0.9510578513145447,
+              0.9999999403953552,
+              1.6630706787109375
+            ]
+          },
+          "valid": true
+        }
+      ]
+    }
+  ],
+  "screenshot": null,
+  "blendFile": "characters\\egyptian\\EGY_1990_2011_INFANTRY_SOLDIER_A01\\Reports\\EGY_1990_2011_INFANTRY_SOLDIER_A01_BLENDER_QA_v002.blend",
+  "finalGlb": "characters\\egyptian\\EGY_1990_2011_INFANTRY_SOLDIER_A01\\Approved\\EGY_1990_2011_INFANTRY_SOLDIER_A01_FINAL_v002.glb",
+  "reimport": {
+    "valid": true,
+    "meshCount": 2,
+    "armatureCount": 1,
+    "meshStatistics": {
+      "meshObjectCount": 2,
+      "vertices": 11600,
+      "polygons": 15862,
+      "degeneratePolygons": 0,
+      "nonFiniteVertices": 0
+    },
+    "bounds": {
+      "min": [
+        -0.9510578513145447,
+        -0.9999999403953552,
+        -1.0
+      ],
+      "max": [
+        0.9510578513145447,
+        0.9999999403953552,
+        1.7530930042266846
+      ]
+    }
+  }
+}

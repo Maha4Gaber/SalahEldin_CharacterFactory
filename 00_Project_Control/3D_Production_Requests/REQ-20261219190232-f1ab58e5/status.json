@@ -1,0 +1,25 @@
+{
+  "requestId": "REQ-20261219190232-f1ab58e5",
+  "status": "RUNNING",
+  "createdAt": "2026-12-19T19:02:32.620Z",
+  "approvedAt": "2026-12-19T19:02:32.620Z",
+  "tasks": [
+    {
+      "stage": "image-to-3d",
+      "taskId": "01a28fb0-d698-710c-91bc-21e41f961632",
+      "cost": 15,
+      "outputPath": "characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Generation/EGY_1990_2011_INFANTRY_SOLDIER_A01_GENERATION_v001.glb"
+    },
+    {
+      "stage": "rigging-check",
+      "taskId": "01a28fb1-c719-720d-bacb-da9406f9604a",
+      "cost": 1,
+      "riggable": true,
+      "animationType": "biped"
+    }
+  ],
+  "completedCharacterIds": [],
+  "errors": [],
+  "spentCredits": 16,
+  "remainingApprovedCredits": 35
+}

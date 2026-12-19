@@ -1,0 +1,25 @@
+{
+  "requestId": "REQ-20261219191052-c59c6edd",
+  "planHash": "c59c6edd772916d8556aaba2ded76ef07666ce745ed44b74d646a6daaa494094",
+  "schemaVersion": "1.0",
+  "createdAt": "2026-12-19T19:10:52.959Z",
+  "characterIds": [
+    "EGY_1990_2011_INFANTRY_SOLDIER_A01"
+  ],
+  "operations": [
+    "image-to-3d",
+    "rigging-check",
+    "rigging",
+    "animation"
+  ],
+  "totalCredits": 51,
+  "publishedStandaloneEstimate": 51,
+  "exactLiveEstimateAvailable": false,
+  "approvalSource": "USER_EXPLICIT_COST_APPROVAL",
+  "approvalReady": true,
+  "perCharacter": [
+    {
+      "characterId": "EGY_1990_2011_INFANTRY_SOLDIER_A01"
+    }
+  ]
+}

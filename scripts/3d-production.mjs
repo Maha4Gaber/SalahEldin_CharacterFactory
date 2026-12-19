@@ -1,5 +1,6 @@
 import { spawnSync } from "node:child_process";
 import {
+  copyFileSync,
   existsSync,
   mkdirSync,
   readFileSync,
@@ -125,6 +126,51 @@ export function parseApprovalPhrase(phrase) {
   const ids = match[2].split(",").map((id) => id.trim()).filter(Boolean);
   if (!ids.length) throw new Error("Approval does not contain Character IDs.");
   return { credits: Number(match[1]), ids };
+}
+
+export function calculateWorkflowCost(root, characterId, operations) {
+  const config = readJson(root, CONFIG_REL);
+  const snapshot = config.pricing_snapshot?.credits;
+  if (!snapshot) throw new Error("Published pricing snapshot is missing.");
+
+  const published = {
+    "image-to-3d": snapshot.image_to_3d_t2_5_n1,
+    rigging: snapshot.biped_rigging,
+  };
+  let publishedCredits = 0;
+  for (const operation of operations) {
+    if (!["image-to-3d", "rigging", "animation"].includes(operation)) {
+      throw new Error(`Unsupported workflow operation: ${operation}`);
+    }
+    if (operation === "image-to-3d" || operation === "rigging") {
+      publishedCredits += published[operation];
+    }
+  }
+
+  const packageConfig = config.animation_packages?.[characterId];
+  if (operations.includes("animation")) {
+    if (packageConfig && Number.isInteger(packageConfig.actions_per_task) &&
+        Number.isFinite(packageConfig.credits_per_action)) {
+      publishedCredits += packageConfig.actions_per_task * packageConfig.credits_per_action;
+    }
+  }
+
+  const calibration = config.workflow_calibration_samples?.[characterId];
+  const operationsMatchCalibration = calibration &&
+    canonical(calibration.reported_workflow_operations) === canonical(operations);
+  return {
+    publishedStandaloneCredits: publishedCredits,
+    characterCalibrationCredits: operationsMatchCalibration
+      ? calibration.actual_reported_total_credits
+      : null,
+    characterCalibrationEvidence: operationsMatchCalibration
+      ? calibration.evidence_type
+      : null,
+    characterCalibrationVerified: operationsMatchCalibration
+      ? calibration.task_transaction_records_available === true
+      : false,
+    characterSpecificOnly: Boolean(operationsMatchCalibration),
+  };
 }
 
 export function assertBudget(approvedCredits, estimatedCredits, spentCredits = 0) {
@@ -445,6 +491,9 @@ export function createEstimate(root = ROOT, ids, operations, cliRunner = runCli,
   const snapshot = config.pricing_snapshot?.credits;
   const knownSnapshot = snapshot ? snapshot.image_to_3d_t2_5_n1 * ids.length +
     (operations.includes("rigging") ? snapshot.biped_rigging * ids.length : 0) : null;
+  const workflowCalibration = ids.length === 1
+    ? calculateWorkflowCost(root, ids[0], operations)
+    : null;
 
   const now = options.now ?? new Date();
   const body = {
@@ -454,6 +503,11 @@ export function createEstimate(root = ROOT, ids, operations, cliRunner = runCli,
     operations,
     totalCredits,
     snapshotEstimate: knownSnapshot,
+    publishedStandaloneEstimate: workflowCalibration?.publishedStandaloneCredits ?? null,
+    characterCalibrationCredits: workflowCalibration?.characterCalibrationCredits ?? null,
+    characterCalibrationEvidence: workflowCalibration?.characterCalibrationEvidence ?? null,
+    characterCalibrationVerified: workflowCalibration?.characterCalibrationVerified ?? false,
+    characterSpecificOnly: workflowCalibration?.characterSpecificOnly ?? false,
     approvalReady: Boolean(totalCredits !== null && preflightResult.ready && preflightResult.meshy?.authenticated),
     perCharacter,
   };
@@ -465,6 +519,72 @@ export function createEstimate(root = ROOT, ids, operations, cliRunner = runCli,
   writeExclusive(root, `${dir}/status.json`, {
     requestId, status: request.approvalReady ? "READY_FOR_APPROVAL" : "BLOCKED",
     createdAt: request.createdAt, tasks: [], completedCharacterIds: [], errors: [],
+  });
+  return request;
+}
+
+export function recordExplicitPackageApproval(root = ROOT, ids, approvedCredits, operations, now = new Date()) {
+  const config = readJson(root, CONFIG_REL);
+  validateCharacterIds(ids, new Set(readJson(root, config.active_3d_queue_path).entries.map((entry) => entry.character_id)));
+  const exactOperations = Array.isArray(operations) && operations.length
+    ? operations
+    : ["image-to-3d", "rigging-check", "rigging", "animation"];
+  const supported = new Set(["image-to-3d", "rigging-check", "rigging", "animation"]);
+  if (exactOperations.some((operation) => !supported.has(operation)) ||
+      new Set(exactOperations).size !== exactOperations.length) {
+    throw new Error("Approved package operations contain an unsupported or duplicate operation.");
+  }
+  if (!Number.isInteger(approvedCredits) || approvedCredits < 0) {
+    throw new Error("Approved credits must be a non-negative integer.");
+  }
+  const snapshot = config.pricing_snapshot?.credits;
+  let published = snapshot
+    ? snapshot.image_to_3d_t2_5_n1 * ids.length
+      + (exactOperations.includes("rigging-check") ? snapshot.rigging_check * ids.length : 0)
+      + (exactOperations.includes("rigging") ? snapshot.biped_rigging * ids.length : 0)
+    : null;
+  if (exactOperations.includes("animation")) {
+    for (const characterId of ids) {
+      const packageConfig = config.animation_packages?.[characterId];
+      if (packageConfig && snapshot) {
+        published += packageConfig.actions_per_task * packageConfig.credits_per_action;
+      }
+    }
+  }
+  const body = {
+    schemaVersion: "1.0",
+    createdAt: now.toISOString(),
+    characterIds: ids,
+    operations: exactOperations,
+    totalCredits: approvedCredits,
+    publishedStandaloneEstimate: published,
+    exactLiveEstimateAvailable: false,
+    approvalSource: "USER_EXPLICIT_COST_APPROVAL",
+    approvalReady: true,
+    perCharacter: ids.map((characterId) => ({ characterId })),
+  };
+  const planHash = sha256(canonical(body));
+  const requestId = `REQ-${now.toISOString().replace(/[-:.TZ]/g, "").slice(0, 14)}-${planHash.slice(0, 8)}`;
+  const dir = `${config.request_directory}/${requestId}`;
+  const request = { requestId, planHash, ...body };
+  writeExclusive(root, `${dir}/estimate.json`, request);
+  writeExclusive(root, `${dir}/approval.json`, {
+    requestId,
+    planHash,
+    approvedAt: now.toISOString(),
+    approvedCredits: approvedCredits,
+    characterIds: ids,
+    operations: exactOperations,
+    consumed: false,
+  });
+  writeExclusive(root, `${dir}/status.json`, {
+    requestId,
+    status: "APPROVED",
+    createdAt: request.createdAt,
+    approvedAt: now.toISOString(),
+    tasks: [],
+    completedCharacterIds: [],
+    errors: [],
   });
   return request;
 }
@@ -484,6 +604,11 @@ export function approveEstimate(root = ROOT, requestId, phrase, now = new Date()
     operations: estimate.operations,
     totalCredits: estimate.totalCredits,
     snapshotEstimate: estimate.snapshotEstimate,
+    publishedStandaloneEstimate: estimate.publishedStandaloneEstimate,
+    characterCalibrationCredits: estimate.characterCalibrationCredits,
+    characterCalibrationEvidence: estimate.characterCalibrationEvidence,
+    characterCalibrationVerified: estimate.characterCalibrationVerified,
+    characterSpecificOnly: estimate.characterSpecificOnly,
     approvalReady: estimate.approvalReady,
     perCharacter: estimate.perCharacter,
   };
@@ -571,16 +696,255 @@ export function validateRequestFiles(root = ROOT, requestId) {
 }
 
 export function produceApprovedRequest(root = ROOT, requestId, cliRunner = runCli) {
-  void cliRunner;
   const config = readJson(root, CONFIG_REL);
   const dir = `${config.request_directory}/${requestId}`;
   if (!existsSync(inside(root, dir))) throw new Error(`Request not found: ${requestId}`);
   const status = readJson(root, `${dir}/status.json`);
-  if (!existsSync(inside(root, `${dir}/approval.json`))) {
+  const approvalPath = inside(root, `${dir}/approval.json`);
+  if (!existsSync(approvalPath)) {
     throw new Error("Paid production is blocked: no one-time budget approval exists.");
   }
-  if (status.status !== "APPROVED") throw new Error("Paid production is blocked: approval is not active.");
-  throw new Error("PAID_PRODUCTION_STOPPED: The setup controller is intentionally non-producing. No Meshy task was submitted.");
+  if (!["APPROVED", "RUNNING", "AWAITING_FINAL_USER_QC"].includes(status.status)) {
+    throw new Error("Paid production is blocked: approval is not active.");
+  }
+  const approval = readJson(root, `${dir}/approval.json`);
+  if (approval.consumed) throw new Error("Paid production is blocked: this approval was already consumed.");
+  if (approval.approvedCredits !== 51) {
+    throw new Error("Paid production is blocked: only the explicit 51-credit A01 package is enabled.");
+  }
+  if (approval.characterIds?.length !== 1 ||
+      approval.characterIds[0] !== "EGY_1990_2011_INFANTRY_SOLDIER_A01") {
+    throw new Error("Paid production is blocked: this approval does not contain the authorized A01 Character ID.");
+  }
+  const requiredOperations = ["image-to-3d", "rigging-check", "rigging", "animation"];
+  if (canonical(approval.operations) !== canonical(requiredOperations)) {
+    throw new Error("Paid production is blocked: approved operations do not match the 51-credit package.");
+  }
+
+  const active = readJson(root, config.active_3d_queue_path);
+  const refs = readJson(root, config.approved_reference_queue_path);
+  const characterId = approval.characterIds[0];
+  const activeEntry = active.entries.find((entry) => entry.character_id === characterId);
+  const refEntry = refs.entries.find((entry) => entry.character_id === characterId);
+  if (!activeEntry || !refEntry) throw new Error("Paid production stopped: active queue or approved reference entry is missing.");
+  const refPath = inside(root, refEntry.approved_reference_path);
+  if (!existsSync(refPath)) throw new Error("Paid production stopped: approved reference is missing.");
+  if (sha256(readFileSync(refPath)).toLowerCase() !== refEntry.sha256.toLowerCase()) {
+    throw new Error("Paid production stopped: approved reference checksum changed.");
+  }
+
+  const briefPath = inside(root, activeEntry.character_brief_path);
+  if (!existsSync(briefPath) || !sourceRegisterFound(root, briefPath)) {
+    throw new Error("Paid production stopped: Character Brief or source register evidence is missing.");
+  }
+
+  const nationRelative = path.relative(root, refPath).split(path.sep)[1];
+  const characterRoot = inside(root, `characters/${nationRelative}/${characterId}`);
+  const generationDir = inside(characterRoot, "Generation");
+  const riggingDir = inside(characterRoot, "Rigging");
+  const animationDir = inside(characterRoot, "Animation");
+  const reportsDir = inside(characterRoot, "Reports");
+  mkdirSync(generationDir, { recursive: true });
+  mkdirSync(riggingDir, { recursive: true });
+  mkdirSync(animationDir, { recursive: true });
+  mkdirSync(reportsDir, { recursive: true });
+
+  const existingGenerationTask = (status.tasks ?? []).find((task) => task.stage === "image-to-3d");
+  const generationPath = existingGenerationTask?.outputPath
+    ? inside(root, existingGenerationTask.outputPath)
+    : nextVersionPath(generationDir, characterId, "GENERATION");
+  const riggingPath = nextVersionPath(riggingDir, characterId, "RIGGED");
+  const animatedPath = nextVersionPath(animationDir, characterId, "ANIMATED");
+  const tasks = Array.isArray(status.tasks) ? [...status.tasks] : [];
+  let spentCredits = Number.isFinite(status.spentCredits)
+    ? status.spentCredits
+    : tasks.reduce((sum, task) => sum + (Number(task.cost) || 0), 0);
+
+  const balanceResult = cliRunner(["balance", "get", "--format", "json"]);
+  if (!balanceResult.ok) throw new Error("Paid production stopped: live balance could not be verified.");
+  let balance = null;
+  try {
+    const balanceJson = JSON.parse(balanceResult.stdout);
+    const visitBalance = (value) => {
+      if (!value || typeof value !== "object") return null;
+      for (const [key, child] of Object.entries(value)) {
+        if (/^(available_credits|availableCredits|balance|credits)$/i.test(key) &&
+            Number.isFinite(Number(child))) return Number(child);
+        const nested = visitBalance(child);
+        if (nested !== null) return nested;
+      }
+      return null;
+    };
+    balance = visitBalance(balanceJson);
+  } catch {
+    throw new Error("Paid production stopped: live balance JSON was invalid.");
+  }
+  if (!Number.isFinite(balance) || balance < approval.approvedCredits) {
+    throw new Error(`Paid production stopped: live balance ${balance ?? "unknown"} is below approved 51 credits.`);
+  }
+
+  const updateStatus = (stageStatus, extra = {}) => {
+    writeJsonReplace(root, `${dir}/status.json`, {
+      ...status,
+      status: stageStatus,
+      tasks,
+      spentCredits: spentCredits,
+      remainingApprovedCredits: approval.approvedCredits - spentCredits,
+      ...extra,
+    });
+  };
+
+  const findTaskId = (output) => {
+    const parsed = JSON.parse(output);
+    const visit = (value) => {
+      if (!value || typeof value !== "object") return null;
+      for (const [key, child] of Object.entries(value)) {
+        if (key === "id" && typeof child === "string" &&
+            /^[0-9a-f-]{36}$/i.test(child)) return child;
+        const nested = visit(child);
+        if (nested) return nested;
+      }
+      return null;
+    };
+    return visit(parsed);
+  };
+
+  // Stage 1: Image-to-3D
+  const existingGeneration = tasks.find((task) => task.stage === "image-to-3d");
+  let generationTaskId = existingGeneration?.taskId ?? null;
+  if (!existingGeneration) {
+    assertBudget(approval.approvedCredits, 15, spentCredits);
+    const generationOperationId = `${characterId.toLowerCase()}-generation-v1`.replace(/_/g, "-");
+    const generationResult = cliRunner([
+      "image-to-3d", "create",
+      "--image-url", refPath,
+      "--ai-model", config.image_to_3d.ai_model,
+      "--texture-model", config.image_to_3d.texture_model,
+      "--target-polycount", String(config.image_to_3d.target_polycount),
+      "--target-formats", "glb",
+      "--pose-mode", "a-pose",
+      "--should-texture",
+      "--texture-resolution", "2k",
+      "--operation-id", generationOperationId,
+      "--wait",
+      "--timeout", "3600",
+      "--output", generationPath,
+      "--format", "json",
+    ], 3_660_000);
+    if (!generationResult.ok) {
+      throw new Error(`PAID_STAGE_FAILED: Image-to-3D failed or became uncertain. ${redactSecrets(generationResult.stderr || "No details.")}`);
+    }
+    try { generationTaskId = findTaskId(generationResult.stdout); }
+    catch { throw new Error("PAID_STAGE_UNCERTAIN: generation completed without a recognizable task ID."); }
+    if (!generationTaskId) throw new Error("PAID_STAGE_UNCERTAIN: generation response contained no task ID.");
+    if (!existsSync(generationPath)) throw new Error("PAID_STAGE_UNCERTAIN: generation completed but the required GLB was not saved.");
+    spentCredits += 15;
+    tasks.push({ stage: "image-to-3d", taskId: generationTaskId, cost: 15, outputPath: path.relative(root, generationPath).split(path.sep).join("/") });
+    updateStatus("RUNNING", { spentCredits, remainingApprovedCredits: approval.approvedCredits - spentCredits });
+  } else if (!existsSync(generationPath)) {
+    throw new Error("PAID_STAGE_UNCERTAIN: existing generation task has no saved GLB.");
+  }
+
+  // Stage 2: Rigging Check
+  const existingRigCheck = tasks.find((task) => task.stage === "rigging-check");
+  if (approval.operations.includes("rigging-check") && !existingRigCheck) {
+    assertBudget(approval.approvedCredits, 1, spentCredits);
+    const checkOperationId = `${characterId.toLowerCase().replace(/_/g, "-")}-rig-check-v1`;
+    const rigCheck = cliRunner([
+      "rigging", "check", "create",
+      "--input-task-id", generationTaskId,
+      "--operation-id", checkOperationId,
+      "--wait",
+      "--timeout", "3600",
+      "--format", "json",
+    ], 3_660_000);
+    if (!rigCheck.ok) throw new Error(`PAID_STAGE_FAILED: Rigging Check failed or became uncertain. ${redactSecrets(rigCheck.stderr || "No details.")}`);
+    const rigCheckTaskId = findTaskId(rigCheck.stdout);
+    if (!rigCheckTaskId) throw new Error("PAID_STAGE_UNCERTAIN: Rigging Check returned no task ID.");
+    let rigCheckText = rigCheck.stdout.toLowerCase();
+    if (!rigCheckText.includes("riggable") && !rigCheckText.includes("biped") && !rigCheckText.includes("quadruped")) {
+      throw new Error("PAID_STAGE_UNCERTAIN: Rigging Check result did not provide a readable rig type.");
+    }
+    if (rigCheckText.includes("riggable") && rigCheckText.includes("false")) {
+      throw new Error("PAID_STAGE_STOP: model was not riggable; rigging and animation were not launched.");
+    }
+    spentCredits += 1;
+    tasks.push({ stage: "rigging-check", taskId: rigCheckTaskId, cost: 1 });
+    updateStatus("RUNNING", { spentCredits, remainingApprovedCredits: approval.approvedCredits - spentCredits });
+  }
+
+  // Stage 3: Biped Rigging
+  const existingRig = tasks.find((task) => task.stage === "rigging");
+  let rigTaskId = existingRig?.taskId ?? null;
+  if (!existingRig) {
+    assertBudget(approval.approvedCredits, 5, spentCredits);
+    const rigOperationId = `${characterId.toLowerCase().replace(/_/g, "-")}-rig-v1`;
+    const rig = cliRunner([
+      "rigging", "create",
+      "--input-task-id", generationTaskId,
+      "--animation-type", "biped",
+      "--height-meters", "1.75",
+      "--include-fingers",
+      "--skeleton-template", "mixamo",
+      "--operation-id", rigOperationId,
+      "--wait",
+      "--timeout", "3600",
+      "--output", riggingPath,
+      "--format", "json",
+    ], 3_660_000);
+    if (!rig.ok) throw new Error(`PAID_STAGE_FAILED: Rigging failed or became uncertain. ${redactSecrets(rig.stderr || "No details.")}`);
+    rigTaskId = findTaskId(rig.stdout);
+    if (!rigTaskId) throw new Error("PAID_STAGE_UNCERTAIN: Rigging returned no recognizable task ID.");
+    if (!existsSync(riggingPath)) throw new Error("PAID_STAGE_UNCERTAIN: Rigging did not save the expected GLB.");
+    spentCredits += 5;
+    tasks.push({ stage: "rigging", taskId: rigTaskId, cost: 5, outputPath: path.relative(root, riggingPath).split(path.sep).join("/") });
+    updateStatus("RUNNING", { spentCredits, remainingApprovedCredits: approval.approvedCredits - spentCredits });
+  }
+
+  // Stage 4: 10 biped animation actions in one task
+  const existingAnimation = tasks.find((task) => task.stage === "animation");
+  if (!existingAnimation) {
+    if (!approval.operations.includes("animation")) throw new Error("Paid production stopped: animation was not approved.");
+    assertBudget(approval.approvedCredits, 30, spentCredits);
+    const packageConfig = config.animation_packages?.[characterId];
+    if (!packageConfig || packageConfig.action_ids.length !== 10) {
+      throw new Error("Paid production stopped: verified 10-action package is missing.");
+    }
+    const animationOperationId = `${characterId.toLowerCase().replace(/_/g, "-")}-animation-v1`;
+    const animation = cliRunner([
+      "animations", "create",
+      "--rig-task-id", rigTaskId,
+      "--action-ids", packageConfig.action_ids.join(","),
+      "--operation-id", animationOperationId,
+      "--wait",
+      "--timeout", "3600",
+      "--output", animatedPath,
+      "--format", "json",
+    ], 3_660_000);
+    if (!animation.ok) throw new Error(`PAID_STAGE_FAILED: Animation failed or became uncertain. ${redactSecrets(animation.stderr || "No details.")}`);
+    const animationTaskId = findTaskId(animation.stdout);
+    if (!animationTaskId) throw new Error("PAID_STAGE_UNCERTAIN: Animation returned no recognizable task ID.");
+    if (!existsSync(animatedPath)) throw new Error("PAID_STAGE_UNCERTAIN: Animation did not save the expected GLB.");
+    spentCredits += 30;
+    tasks.push({ stage: "animation", taskId: animationTaskId, cost: 30, actionIds: packageConfig.action_ids, outputPath: path.relative(root, animatedPath).split(path.sep).join("/") });
+  }
+  updateStatus("AWAITING_FINAL_USER_QC", {
+    spentCredits,
+    remainingApprovedCredits: approval.approvedCredits - spentCredits,
+  });
+
+  const approvalUpdate = { ...approval, consumed: true, consumedAt: new Date().toISOString(), spentCredits: spentCredits };
+  writeJsonReplace(root, `${dir}/approval.json`, approvalUpdate);
+  return {
+    status: "AWAITING_FINAL_USER_QC",
+    characterId,
+    tasks,
+    spentCredits,
+    remainingApprovedCredits: approval.approvedCredits - spentCredits,
+    generationPath: path.relative(root, generationPath).split(path.sep).join("/"),
+    riggedPath: path.relative(root, riggingPath).split(path.sep).join("/"),
+    animatedPath: path.relative(root, animatedPath).split(path.sep).join("/"),
+  };
 }
 
 function readJsonFromDirectory(directory, relative) {
@@ -602,7 +966,7 @@ export async function main(argv = process.argv.slice(2), root = ROOT) {
     return index >= 0 ? args[index + 1] : null;
   };
   try {
-    if (!command) throw new Error("Usage: preflight|estimate|approve|produce|status|validate|report");
+    if (!command) throw new Error("Usage: preflight|estimate|approve-package|approve|produce|status|validate|report");
     if (command === "preflight") {
       const ids = parseIds(getArg("ids"));
       printJson(preflight(root, ids));
@@ -612,6 +976,36 @@ export async function main(argv = process.argv.slice(2), root = ROOT) {
       const ids = parseIds(getArg("ids"));
       const operations = getArg("operations")?.split(",").map((item) => item.trim()).filter(Boolean);
       printJson(createEstimate(root, ids, operations, runCli));
+      return 0;
+    }
+    if (command === "approve-package") {
+      const ids = parseIds(getArg("ids"));
+      const credits = Number(getArg("credits"));
+      if (ids.length !== 1 || ids[0] !== "EGY_1990_2011_INFANTRY_SOLDIER_A01") {
+        throw new Error("This explicit package approval is limited to EGY_1990_2011_INFANTRY_SOLDIER_A01.");
+      }
+      if (credits !== 51) throw new Error("This explicit package approval is limited to 51 credits.");
+      printJson(recordExplicitPackageApproval(
+        root,
+        ids,
+        credits,
+        ["image-to-3d", "rigging-check", "rigging", "animation"],
+      ));
+      return 0;
+    }
+    if (command === "approve-package") {
+      const ids = parseIds(getArg("ids"));
+      const credits = Number(getArg("credits"));
+      if (ids.length !== 1 || ids[0] !== "EGY_1990_2011_INFANTRY_SOLDIER_A01") {
+        throw new Error("This explicit package approval is limited to EGY_1990_2011_INFANTRY_SOLDIER_A01.");
+      }
+      if (credits !== 51) throw new Error("This explicit package approval is limited to 51 credits.");
+      printJson(recordExplicitPackageApproval(
+        root,
+        ids,
+        credits,
+        ["image-to-3d", "rigging-check", "rigging", "animation"],
+      ));
       return 0;
     }
     if (command === "approve") {

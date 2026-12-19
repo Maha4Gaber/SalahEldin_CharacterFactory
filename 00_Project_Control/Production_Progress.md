@@ -1,6 +1,35 @@
 # Production Progress
 
+## A01 animation QC — needs visual review (2026-12-19)
+
+- Primary QC target: `characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Approved/EGY_1990_2011_INFANTRY_SOLDIER_A01_FINAL_v002.glb`; inspected with Blender 3.6.23.
+- All 10 expected animation actions were mapped to the Meshy animation task's action IDs and found in the imported GLB. Seven percentage-based frames were evaluated per clip.
+- Automated result: 1 clip passed without metric flags, 9 clips need visual review, 0 clips failed hard structural checks. One armature with 65 bones and a single root; the imported character mesh is bound to the rig. No non-finite evaluated vertices or render errors.
+- Edge-length ratio checks flag potential deformation for review; these are heuristic indicators, not confirmed clothing defects. Visual clothing fit, clipping, equipment attachment, and rifle/action alignment remain unverified. No production asset was changed, and A01 remains outside the Completed Queue.
+- Generated 80 front/side frame screenshots, 10 per-animation contact sheets, and a combined overview with Blender Workbench.
+- Detailed report: `characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reports/A01_ANIMATION_QC/A01_ANIMATION_QC_REPORT.md`; structured results, inventory, defect log, and reusable Blender script are in the same QC directory.
+
+## 51-credit production package completed through Meshy stages — 2026-12-19
+
+- User approved exact package `51 CREDITS FOR EGY_1990_2011_INFANTRY_SOLDIER_A01`.
+- Meshy task history confirms: Image-to-3D 15 credits; Rigging Check 1 credit; Biped rigging 5 credits; 10-action animation 30 credits.
+- Live balance after completion: 1,404 credits.
+- Generated source GLB: `characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Generation/EGY_1990_2011_INFANTRY_SOLDIER_A01_GENERATION_v001.glb`
+- Rigged GLB: `characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Rigging/EGY_1990_2011_INFANTRY_SOLDIER_A01_RIGGED_v001.glb`
+- Animated GLB: `characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Animation/EGY_1990_2011_INFANTRY_SOLDIER_A01_ANIMATED_v001.glb`
+- Blender 5.3.1 reimport and re-export completed structurally. Blender QA report: `reports/EGY_1990_2011_INFANTRY_SOLDIER_A01_BLENDER_QA_REPORT_v001.md`.
+- Blender's automated checks found finite bounds, no degenerate polygons, no non-finite vertices, 1 armature, 65 joints, 10 imported clips, and a clean reimport.
+- Visual deformation review is still required. The character remains `AWAITING_FINAL_USER_QC`, not completed.
+
 ## Official phase update — 2026-12-19
+
+- **Meshy integration:** CLI `1.2.0` installed, `meshy doctor` passes, OAuth authentication is valid, live balance is 1,455 credits.
+- **First test candidate changed by the user:** `EGY_1990_2011_INFANTRY_SOLDIER_A01` is now `first_test_candidate: true`; `EGY_1948_INFANTRY_SOLDIER_A01` is retained in the queue but no longer marked as first test.
+- **A01 verification:** catalog record, approved reference, SHA-256, brief, source register, and available output path pass.
+- **Cost verification:** T2.5/N1 Image-to-3D 15; rigging check 1; biped rigging 5; verified biped package of action IDs 0/30/14 costs 9. Core package 29; including rigging check 30. Remaining balance 1,426 core / 1,425 with check.
+- **10-action review:** live biped action IDs 0, 30, 559, 14, 509, 404, 524, 585, 170, and 178 are verified. Published standalone line-item total is 51 credits with rigging check or 50 without; the user-reported manual complete-workflow result is 30 credits but task/transaction evidence is unavailable.
+- **Animation package:** `Idle (0)`, `Casual Walk (30)`, `Run 2 (14)`, all live-catalog biped actions; no weapon-specific animation was assigned because the reference and brief omit a weapon.
+- **Paid status:** no generation, rigging, animation, approval, or credit purchase was launched.
 
 - **Active phase:** PHASE 5 — 3D CHARACTER PRODUCTION.
 - **Reference-image production:** PAUSED — RESUMABLE AT ANY TIME. No more reference images without explicit user resumption.

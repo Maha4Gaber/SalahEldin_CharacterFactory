@@ -1,5 +1,17 @@
 # Character 3D Production Log
 
+## 2026-12-19 — First target changed and 10-action cost calibrated
+
+- **New first target:** `EGY_1990_2011_INFANTRY_SOLDIER_A01`.
+- **Verification:** Master Catalog, approved-reference queue, reference checksum, Character Brief, source register, and v001 output path pass.
+- **Existing target GLBs:** 0 in the character folder.
+- **Meshy:** CLI `1.2.0` installed; doctor passes; OAuth authentication valid; live balance 1,455 credits.
+- **Verified 10-action biped package:** action IDs `0,30,559,14,509,404,524,585,170,178`.
+- **Published standalone estimate:** 51 credits including Rigging Check, or 50 credits for generation+rigging+10 animations.
+- **User-reported manual complete workflow:** 30 credits. This is a character-specific calibration sample only; task/transaction records are unavailable and the operation breakdown is not independently verified.
+- **Controller status:** Character-specific calibration and published standalone pricing remain separate. No universal 30-credit rule was created.
+- **Paid status:** No Meshy task, approval, rig, animation, or credit debit was created.
+
 ## 2026-12-19 — Phase transition and workspace audit
 
 - **Decision:** Phase 5 active; reference-image production paused and resumable.

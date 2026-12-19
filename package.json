@@ -7,6 +7,7 @@
     "3d:preflight": "node scripts/3d-production.mjs preflight",
     "3d:estimate": "node scripts/3d-production.mjs estimate",
     "3d:approve": "node scripts/3d-production.mjs approve",
+    "3d:approve-package": "node scripts/3d-production.mjs approve-package",
     "3d:produce": "node scripts/3d-production.mjs produce",
     "3d:status": "node scripts/3d-production.mjs status",
     "3d:validate": "node scripts/3d-production.mjs validate",

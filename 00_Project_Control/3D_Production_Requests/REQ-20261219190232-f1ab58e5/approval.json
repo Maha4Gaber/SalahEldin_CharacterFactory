@@ -1,0 +1,16 @@
+{
+  "requestId": "REQ-20261219190232-f1ab58e5",
+  "planHash": "f1ab58e5ecdb420da461486943e9c2e609febb6ac640993b73fefb11795b4c76",
+  "approvedAt": "2026-12-19T19:02:32.620Z",
+  "approvedCredits": 51,
+  "characterIds": [
+    "EGY_1990_2011_INFANTRY_SOLDIER_A01"
+  ],
+  "operations": [
+    "image-to-3d",
+    "rigging-check",
+    "rigging",
+    "animation"
+  ],
+  "consumed": false
+}

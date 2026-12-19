@@ -46,11 +46,13 @@ The older `Character_3D_Production_Queue.json` is retained as a pre-v3 historica
 
 ## 4. First-character test
 
-**Candidate:** `EGY_1948_INFANTRY_SOLDIER_A01`  
-**Approved reference:** `characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Reference/EGY_1948_INFANTRY_SOLDIER_A01_REFERENCE_v001.png`  
-**Target:** `characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Generation/EGY_1948_INFANTRY_SOLDIER_A01_GENERATION_v001.glb`
+**Candidate:** `EGY_1990_2011_INFANTRY_SOLDIER_A01`
+**Approved reference:** `characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Reference/EGY_1990_2011_INFANTRY_SOLDIER_A01_REFERENCE_v001.png`
+**Target:** `characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Generation/EGY_1990_2011_INFANTRY_SOLDIER_A01_GENERATION_v001.glb`
 
 The current Meshy documentation recommends `meshy-t2.5` geometry plus `meshy-n1` texturing for a game character to rig and animate. The estimated Image-to-3D cost is 15 credits; rigging is 5 credits and includes walking/running clips; each additional selected library animation is 3 credits. These are current published estimates, not an account balance or authorization to spend.
+
+For `EGY_1990_2011_INFANTRY_SOLDIER_A01`, the live biped library provides a 10-action package using IDs `0,30,559,14,509,404,524,585,170,178`. Published standalone line-item totals are 50 credits for generation+rigging+10 animations, or 51 credits with Rigging Check. The user separately reported a manual complete-workflow total of 30 credits. The 30-credit result is character-specific calibration evidence only; task/transaction records are unavailable, so it does not replace published standalone prices or create approval.
 
 The candidate preparation is in its existing Generation checklist. No generation, rigging, animation, or other paid task may be submitted until the user explicitly approves the first paid generation. Do not begin batch production until this test completes technical checks and is approved by the user.
 
@@ -77,8 +79,9 @@ Never automatically retry or submit another paid task after failure, timeout, or
 
 - Use the official Meshy CLI and API v2. Installing the web app does not connect the CLI or Copilot.
 - Check CLI installation separately from authentication. The supported browser device-code login does not require the user's password; never request it.
-- The project has no installed Meshy CLI and no verified account session at this audit. Do not claim authentication.
-- The five named animation catalog/preset files were not present at audit. Do not invent action IDs. Retrieve and verify current IDs from the official v2 animation library when needed.
+- The Meshy CLI `1.2.0` is installed and `meshy doctor` passes locally. OAuth authentication is valid and the live balance is 1,455 credits.
+- The four named animation catalog/preset files were not present at audit. Live biped action IDs were queried and the 1990–2011 package uses actions 0, 30, 559, 14, 509, 404, 524, 585, 170, and 178.
+- The standalone published line-item estimate is 51 credits with a Rigging Check: 15 generation + 5 rigging + 30 animations + 1 check. A user-reported manual 30-credit complete workflow for this character is retained only as a character-specific calibration sample, pending task/transaction reconciliation; it is not a universal price or automatic approval.
 - Match animation `rig_type` to the character rig. Each `action_ids` request is limited to 10 distinct IDs; split larger sets into separate, approved tasks and estimate their combined cost.
 - Use humanoid/biped or quadruped rigs as appropriate; verify eligibility rather than assuming it.
 
@@ -86,7 +89,7 @@ Never automatically retry or submit another paid task after failure, timeout, or
 
 Preserve the established folder structure and use stable character IDs. For A01, the first GLB target is exactly:
 
-`characters/egyptian/EGY_1948_INFANTRY_SOLDIER_A01/Generation/EGY_1948_INFANTRY_SOLDIER_A01_GENERATION_v001.glb`
+`characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Generation/EGY_1990_2011_INFANTRY_SOLDIER_A01_GENERATION_v001.glb`
 
 Use the corresponding `<CHARACTER_ID>_GENERATION_vNNN.glb` convention for other originals. Keep original, rigged, animated, clips/combined animation, task metadata, QC reports, and final-approved deliverables as separate versioned files. Check the target path before saving; increment the version instead of replacing any existing file.
 

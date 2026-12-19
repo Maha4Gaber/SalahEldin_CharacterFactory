@@ -16,6 +16,7 @@ import {
   approveEstimate,
   assertBudget,
   buildDryRunArgs,
+  calculateWorkflowCost,
   createEstimate,
   inspectGlb,
   nextVersionPath,
@@ -223,6 +224,20 @@ test("version selection protects existing GLBs and validates GLB structure", (t)
   const corrupted = Buffer.from(createGlb());
   corrupted.writeUInt32LE(999, 8);
   assert.throws(() => inspectGlb(corrupted), /length mismatch/);
+});
+
+test("workflow calibration remains character-specific and separated from published standalone prices", (t) => {
+  const root = makeFixture(t);
+  const cost = calculateWorkflowCost(
+    root,
+    "EGY_1990_2011_INFANTRY_SOLDIER_A01",
+    ["image-to-3d", "rigging", "animation"],
+  );
+  assert.equal(cost.publishedStandaloneCredits, 50);
+  assert.equal(cost.characterCalibrationCredits, 30);
+  assert.equal(cost.characterCalibrationEvidence, "USER_REPORTED_MANUAL_PRODUCTION");
+  assert.equal(cost.characterCalibrationVerified, false);
+  assert.equal(cost.characterSpecificOnly, true);
 });
 
 test("logs redact credentials and operation dependencies are enforced by the CLI parser", () => {

@@ -21,22 +21,67 @@
     ]
   },
   "rig_types": {
-    "EGY_1948_INFANTRY_SOLDIER_A01": "biped"
+    "EGY_1948_INFANTRY_SOLDIER_A01": "biped",
+    "EGY_1990_2011_INFANTRY_SOLDIER_A01": "biped"
   },
   "default_operations": [
     "image-to-3d",
     "rigging",
     "animation"
   ],
+  "animation_packages": {
+    "EGY_1990_2011_INFANTRY_SOLDIER_A01": {
+      "rig_type": "biped",
+      "action_ids": [0, 30, 559, 14, 509, 404, 524, 585, 170, 178],
+      "actions": [
+        {"action_id": 0, "name": "Idle", "key": "Idle"},
+        {"action_id": 30, "name": "Casual Walk", "key": "Casual_Walk"},
+        {"action_id": 559, "name": "Sneaky Walk", "key": "Sneaky_Walk"},
+        {"action_id": 14, "name": "Run 2", "key": "Run_02"},
+        {"action_id": 509, "name": "Lean Forward Sprint", "key": "Lean_Forward_Sprint"},
+        {"action_id": 404, "name": "Crouch and Step Back", "key": "Crouch_and_Step_Back"},
+        {"action_id": 524, "name": "Cautious Crouch Walk Forward", "key": "Cautious_Crouch_Walk_Forward"},
+        {"action_id": 585, "name": "Rifle Aim Turn Right", "key": "Rifle_Aim_Turn_Right"},
+        {"action_id": 170, "name": "Standing Reload", "key": "Standing_Reload"},
+        {"action_id": 178, "name": "Hit Reaction", "key": "Hit_Reaction"}
+      ],
+      "verified_from_library_on": "2026-12-19",
+      "catalog_snapshot_source": "https://docs.meshy.ai/api/v2/animations/library",
+      "paid_task_count": 1,
+      "actions_per_task": 10,
+      "credits_per_action": 3
+    }
+  },
   "pricing_snapshot": {
     "reviewed_on": "2026-12-19",
     "source": "https://docs.meshy.ai/en/api/pricing",
     "credits": {
       "image_to_3d_t2_5_n1": 15,
+      "rigging_check": 1,
       "biped_rigging": 5,
       "animation_per_action": 3
     },
     "use_for_display_only": true
+  },
+  "workflow_calibration_samples": {
+    "EGY_1990_2011_INFANTRY_SOLDIER_A01": {
+      "evidence_type": "USER_REPORTED_MANUAL_PRODUCTION",
+      "actual_reported_total_credits": 30,
+      "reported_workflow_operations": ["image-to-3d", "rigging", "animation"],
+      "reported_workflow": [
+        "complete-model",
+        "rigging",
+        "10-animations"
+      ],
+      "reported_operations_verified": false,
+      "task_transaction_records_available": false,
+      "operation_breakdown_available": false,
+      "live_cli_task_history_available": false,
+      "character_specific_only": true,
+      "do_not_apply_as_generic_price": true,
+      "calibration_status": "ACTUAL_USER_RESULT_PENDING_TRANSACTION_RECONCILIATION",
+      "calibrated_on": "2026-12-19"
+    }
   },
   "animation_catalog_files": [
     "00_Project_Control/MASTER_ANIMATION_CATALOG.json",

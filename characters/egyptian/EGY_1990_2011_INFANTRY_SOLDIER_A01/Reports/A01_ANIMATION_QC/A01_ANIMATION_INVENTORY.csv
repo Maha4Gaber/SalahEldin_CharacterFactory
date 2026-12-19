@@ -1,0 +1,11 @@
+mesh_action_id,expected_name,imported_action_name,status,frame_start,frame_end,fcurve_count,keyframe_count,non_finite_keyframe_count,tested_frames,automated_status,visual_status,mapping_basis
+0,Idle,Idle_SmartRigArmature,PASS,0.0,96.0,650,18305,0,7,NEEDS_VISUAL_REVIEW,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata
+30,Casual_Walk,Casual_Walk_SmartRigArmature,PASS,0.0,100.0,650,22585,0,7,PASS,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata
+559,Sneaky_Walk,Sneaky_Walk_SmartRigArmature,PASS,0.0,68.0,650,12757,0,7,NEEDS_VISUAL_REVIEW,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata
+14,Run_02,Run_02_SmartRigArmature,PASS,0.0,16.0,650,4525,0,7,NEEDS_VISUAL_REVIEW,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata
+509,Lean_Forward_Sprint,Lean_Forward_Sprint_SmartRigArmature,PASS,0.0,13.0,650,2440,0,7,NEEDS_VISUAL_REVIEW,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata
+404,Crouch_and_Step_Back,Crouch_and_Step_Back_SmartRigArmature,PASS,0.0,64.0,650,14845,0,7,NEEDS_VISUAL_REVIEW,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata
+524,Cautious_Crouch_Walk_Forward,Cautious_Crouch_Walk_Forward_SmartRigArmature,PASS,0.0,27.0,650,6890,0,7,NEEDS_VISUAL_REVIEW,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata
+585,Rifle_Aim_Turn_Right,Rifle_Aim_Turn_Right_SmartRigArmature,PASS,0.0,43.0,650,5290,0,7,NEEDS_VISUAL_REVIEW,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata
+170,Standing_Reload,Standing_Reload_SmartRigArmature,PASS,0.0,79.0,650,18070,0,7,NEEDS_VISUAL_REVIEW,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata
+178,Hit_Reaction,Hit_Reaction_SmartRigArmature,PASS,0.0,39.0,650,9470,0,7,NEEDS_VISUAL_REVIEW,NEEDS VISUAL REVIEW,Imported action name matched expected clip; action ID verified against animation task metadata

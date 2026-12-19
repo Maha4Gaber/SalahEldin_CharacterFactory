@@ -49,6 +49,49 @@ No Meshy task IDs, paid jobs, or credit debits were created during this integrat
 - Published project snapshot remains 15 credits for T2.5/N1 and is display-only until a live exact estimate succeeds.
 - No credits were spent and no Meshy generation, rigging, animation, subscription, or credit-purchase operation was launched.
 
+## First-target cost verification — EGY_1990_2011_INFANTRY_SOLDIER_A01
+
+- Approved reference and SHA-256 pass preflight.
+- Character Brief and `research/source_register.csv` source `REF-1990S-001` pass.
+- No GLB exists in the character folder; v001 source target is available.
+- Exact Image-to-3D config: `meshy-t2.5`, `meshy-n1`, 15,000 target triangles, GLB.
+- Confirmed official Image-to-3D price: 15 credits.
+- Confirmed official Rigging Check price: 1 credit.
+- Confirmed official biped rigging price: 5 credits.
+- Live biped action IDs for a basic infantry package: 0 Idle, 30 Casual Walk, 14 Run 2.
+- Confirmed official animation price: 3 credits per action, 9 credits for this 3-action package.
+- Core package: 29 credits; package plus rigging check: 30 credits.
+- Live balance: 1,455; remaining: 1,426 core / 1,425 with rigging check.
+- Exact live T2.5/N1 dry-run did not report an estimate field, so no request-bound approval was created.
+
+## First-target cost verification — EGY_1990_2011_INFANTRY_SOLDIER_A01
+
+- CLI: `1.2.0`; doctor passed; OAuth authenticated; live balance `1,455` credits.
+- Character preflight: pass; reference checksum, brief, source register, and v001 output path pass.
+- Image-to-3D exact dry-run configuration: `meshy-t2.5`, `meshy-n1`, GLB, 15,000 triangles.
+- Official current price: 15 credits.
+- Rigging check: 1 credit.
+- Biped rigging: 5 credits.
+- Verified animation package: action IDs `0`, `30`, `14` for Idle, Casual Walk, and Run 2; three actions × 3 credits = 9 credits.
+- Core package total: 29 credits.
+- Core package plus rigging check: 30 credits.
+- Remaining balance with core package: 1,426 credits.
+- Remaining balance with rigging check: 1,425 credits.
+- No paid Meshy request was submitted and no production approval was created.
+
+## Expanded 10-action package — review only
+
+The live biped library confirms action IDs `0,30,559,14,509,404,524,585,170,178` for the 10-package review. Official standalone pricing gives 30 animation credits for the package, 15 generation, 5 rigging, and 1 optional Rigging Check.
+
+Published standalone totals:
+
+- Core generation + rigging + 10 animations: 50 credits.
+- Plus Rigging Check: 51 credits.
+
+The user's manual workflow result was 30 credits for a complete model, rigging, and 10 animations. This is recorded as character-specific calibration evidence only. It is not independently verified by task or transaction records, is not a guarantee of future cost, and is not used as a universal price.
+
+Live Meshy task history contains no API task records for the target, and no target GLB exists. Therefore the 30-credit result cannot be reconciled to operation-specific transactions at this stage.
+
 ## Official references
 
 - [Meshy CLI](https://docs.meshy.ai/en/api/cli)
