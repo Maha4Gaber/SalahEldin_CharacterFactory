@@ -1,5 +1,18 @@
 # Production Progress
 
+## Device handoff update — 2026-12-19
+
+The user selected SKIP for all four 1956, all four 1967, and all four 1973 Egyptian background-civilian candidates before research. All twelve are recorded as DEFERRED at `NOT_STARTED` and remain in the selected reference scope. The user also selected SKIP for `CIV_EGY_1973_TRANSPORT_WORKER_A01`, `CIV_EGY_1979_1989_MARKET_WORKER_A01`, and `CIV_EGY_1979_1989_TRANSPORT_WORKER_A01` before research; all are deferred without briefs, prompts, or images. The user selected START for `CIV_EGY_1973_MEDICAL_VOLUNTEER_A01`, approved its prompt, authorized a retry after attempt 001 failed, and approved v001 as-is. The approved PNG is saved in the project image folder and its SHA-256 is verified. REF-1973-005 provides broad medical-service context only; candidate-specific visual details remain unverified.
+
+- Last completed and approved: `CIV_EGY_1990_2011_YOUTH_A01`; its reference v001 and prompt were explicitly approved as-is.
+- Last approved prompt: `CIV_EGY_1990_2011_YOUTH_A01`, archived in `DEVICE_HANDOFF/PROMPT_ARCHIVE.md`; the user explicitly approved it before generation.
+- Counts: 39 approved references, 77 active candidates, 23 deferred candidates, 2 images pending review, 45 reference PNGs in the repository, and 1 failed generation attempt.
+- Current prompt/image gate: `CIV_EGY_1990_2011_YOUTH_A01` is recorded as REFERENCE_APPROVED. The user skipped `CIV_EGY_1973_TRANSPORT_WORKER_A01`, `CIV_EGY_1979_1989_MARKET_WORKER_A01`, `CIV_EGY_1979_1989_TRANSPORT_WORKER_A01`, and `CIV_ISR_1967_MALE_ADULT_A01` before research; all are deferred. The user STARTED `CIV_ISR_1967_FEMALE_ADULT_A01` and requested two separate concept variants under the same ID: hijab and no head covering. Both prompts await explicit approval; each image will be reviewed separately. No image has been generated. The 3D/Meshy queue remains LOCKED.
+- Latest generated image: `characters/civilians/CIV_EGY_1990_2011_YOUTH_A01/Reference/CIV_EGY_1990_2011_YOUTH_A01_REFERENCE_v001.png`, 1024x1536, SHA-256 `797f24f74c4c8c72dad8e3720db3859a6c5048853b65cd185b6073bfa50dfcda`; explicitly approved as-is.
+- Git was fetched and confirmed up to date with `origin/main` before this update. These record changes are currently local and unsynchronized.
+- `CIV_ISR_1967_FEMALE_ADULT_A01` is the current active candidate at PROMPT_PENDING_APPROVAL for two separate variants; 3D/Meshy remains LOCKED.
+- The Excel catalog was opened for inspection but is read-only because the organization requires a sensitivity label before editing. It was not changed; no label was applied and no copy was created. The JSON and Markdown catalog entries were updated.
+
 ## Device 2 update — 2026-12-18
 
 `CIV_EGY_1948_CHILD_A01` was started, its newly prepared prompt was approved, and reference v001 was generated and explicitly approved. The brief and generation log record the image path, hash, output dimensions and available tool settings. The next candidate is `CIV_EGY_1956_MALE_ADULT_A01`, subject to individual START. 3D remains locked. The earlier progress below is preserved as a historical snapshot.

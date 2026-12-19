@@ -2,6 +2,100 @@
 
 This archive preserves character brief prompt text exactly as found in repository Character_Briefs files. It does not rewrite or replace missing prompts. Dimensions, aspect ratios, negative prompts and tool-specific settings are UNVERIFIED_SETTINGS unless confirmed in the repository.
 
+# CIV_ISR_1967_FEMALE_ADULT_A01
+
+Source: `00_Project_Control/Character_Briefs/CIV_ISR_1967_FEMALE_ADULT_A01_Character_Brief.md`
+
+Classification: SUPERSEDED SINGLE-VERSION DRAFT; NEW PROMPT VARIANTS PENDING APPROVAL. The user selected START on 2026-12-19 and then requested two separate variants under this same character ID: a hijab version and a no-head-covering version. The original draft below was not approved and must not be generated. The two requested variant prompts follow it; each awaits explicit user approval. Catalog-only evidence confirms the Israeli civilian classification, adult/female labels, background-crowd role and 1967 period; mission and visual details remain unverified.
+
+> Create an original full-body, historically informed concept-art reference for `CIV_ISR_1967_FEMALE_ADULT_A01`, a generic, unnamed Israeli civilian female adult and background-crowd candidate associated with the 1967 catalog period. The catalog does not establish a specific event, mission, city, location, community, religion, family, occupation, social class or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
+>
+> Show one generic adult female-presenting figure; exact age and individual appearance are unknown. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's approved civilian reference style; do not copy any photographed individual, face or pose.
+>
+> As explicitly unverified artistic interpretations only, depict simple civilian clothing: a plain long-sleeved blouse, a simple below-knee skirt in muted neutral tones, and generic dark low-profile closed shoes. Do not imply a verified historical outfit, exact fabric, cut, color, community, religion or social status. Omit headwear as a concept choice, not as a claim about 1967 Israeli women.
+>
+> Do not add religious or national symbols, jewelry, a head covering, bag, family item, work tool, sign, text, logo, brand mark, uniform, insignia, weapon, military equipment, a named-person likeness or additional role-specific props. Do not imply a specific location, event, mission, community, occupation, family or individual. Avoid stereotyped features. Do not copy another character's outfit or a historical photograph.
+
+## Variant A — Hijab
+
+Status: NEW VARIANT PROMPT — PENDING EXPLICIT USER APPROVAL.
+
+> Create a separate, original full-body, historically informed concept-art reference for `CIV_ISR_1967_FEMALE_ADULT_A01`, a generic, unnamed Israeli civilian female adult and background-crowd candidate associated with the 1967 catalog period. This is the hijab styling variant only. The catalog does not establish a specific event, mission, city, location, community, religion, family, occupation, social class or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
+>
+> Show one generic adult female-presenting figure; exact age and individual appearance are unknown. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's approved civilian reference style. Create one standalone image, not a comparison sheet or diptych. Keep the generic character, clothing, pose, framing and background consistent with Variant B; the only intended difference is the head covering. Do not copy any photographed individual, face or pose.
+>
+> As explicitly unverified artistic interpretations only, depict the same simple civilian outfit as Variant B: a plain long-sleeved blouse, a simple below-knee skirt in muted neutral tones, and generic dark low-profile closed shoes. Add a plain, unmarked hijab-style headscarf that covers the hair and neck, in a muted neutral tone. The headscarf is a user-requested styling option only; it does not establish the character's religion or community and is not evidence of 1967 prevalence. Do not imply a verified historical outfit, exact fabric, cut, style or color.
+>
+> Do not add religious or national symbols, jewelry, bags, family items, work tools, signs, text, logos, brand marks, uniform, insignia, weapons, military equipment, a named-person likeness or additional role-specific props. Do not imply a specific location, event, mission, community, religion, occupation, family or individual. Avoid stereotyped features. Do not copy another character's outfit or a historical photograph.
+
+## Variant B — No head covering
+
+Status: NEW VARIANT PROMPT — PENDING EXPLICIT USER APPROVAL.
+
+> Create a separate, original full-body, historically informed concept-art reference for `CIV_ISR_1967_FEMALE_ADULT_A01`, a generic, unnamed Israeli civilian female adult and background-crowd candidate associated with the 1967 catalog period. This is the no-head-covering styling variant only. The catalog does not establish a specific event, mission, city, location, community, religion, family, occupation, social class or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
+>
+> Show one generic adult female-presenting figure; exact age and individual appearance are unknown. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's approved civilian reference style. Create one standalone image, not a comparison sheet or diptych. Keep the generic character, clothing, pose, framing and background consistent with Variant A; the only intended difference is the head covering. Do not copy any photographed individual, face or pose.
+>
+> As explicitly unverified artistic interpretations only, depict the same simple civilian outfit as Variant A: a plain long-sleeved blouse, a simple below-knee skirt in muted neutral tones, and generic dark low-profile closed shoes. Leave the head uncovered, with simple, non-distinctive hair visible. This is a user-requested styling option only, not a claim about 1967 Israeli women or any community. Do not imply a verified historical outfit, exact fabric, cut, style, hair or color.
+>
+> Do not add headwear, religious or national symbols, jewelry, bags, family items, work tools, signs, text, logos, brand marks, uniform, insignia, weapons, military equipment, a named-person likeness or additional role-specific props. Do not imply a specific location, event, mission, community, religion, occupation, family or individual. Avoid stereotyped features. Do not copy another character's outfit or a historical photograph.
+
+# CIV_EGY_1990_2011_MARKET_WORKER_A01
+
+Source: `00_Project_Control/Character_Briefs/CIV_EGY_1990_2011_MARKET_WORKER_A01_Character_Brief.md`
+
+Classification: NEW_PROMPT_APPROVED on 2026-12-19. The user explicitly approved this original concept prompt and image v001 as-is. The image is recorded in the Reference Completed Queue at `characters/civilians/CIV_EGY_1990_2011_MARKET_WORKER_A01/Reference/CIV_EGY_1990_2011_MARKET_WORKER_A01_REFERENCE_v001.png`; SHA-256 `2e618bec18ae1b5c62facf2070df4381b95074787641da28d85ceeff2cdb98a7`. Catalog-only evidence confirms the broad role and period; mission and visual details remain unverified.
+
+> Create an original full-body, historically informed concept-art reference for `CIV_EGY_1990_2011_MARKET_WORKER_A01`, a generic, unnamed Egyptian civilian market/shop-worker candidate from the broad 1990–2011 catalog period. The catalog does not establish a specific year, city, neighborhood, market type, goods, event, mission or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
+>
+> Show one generic adult person without making gender a defining feature; exact age, gender and appearance are unknown. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's approved civilian reference style; do not copy any photographed individual, face or pose.
+>
+> As explicitly unverified artistic interpretations only, depict simple everyday civilian clothing: a plain long-sleeved shirt, straight trousers in muted neutral tones, and generic dark closed shoes. Add a plain, unmarked waist apron only as a tentative visual role cue; its use, design, color and material are not historically verified for this candidate. Keep every garment generic, with no claimed historical design, fabric or exact color.
+>
+> Do not add headwear, market goods, produce, crates, tools, scales, cash registers, signs, text, logos, brand marks, political or national symbols, uniform, insignia, weapon, military equipment, a named-person likeness or additional role-specific props. Do not imply a specific market type, location, event, mission, year, age or gender. Do not copy another character's outfit or a historical photograph.
+
+# CIV_EGY_1990_2011_YOUTH_A01
+
+Source: `00_Project_Control/Character_Briefs/CIV_EGY_1990_2011_YOUTH_A01_Character_Brief.md`
+
+Classification: NEW_PROMPT_APPROVED; IMAGE_GENERATED; IMAGE_REVIEWED; REFERENCE_APPROVED. The user explicitly approved this original concept prompt and reference v001 as-is on 2026-12-19. The image is saved at `characters/civilians/CIV_EGY_1990_2011_YOUTH_A01/Reference/CIV_EGY_1990_2011_YOUTH_A01_REFERENCE_v001.png`; dimensions 1024x1536; SHA-256 `797f24f74c4c8c72dad8e3720db3859a6c5048853b65cd185b6073bfa50dfcda`, verified against source. Catalog-only evidence confirms the broad youth category and period; mission and visual details remain unverified.
+
+> Create an original full-body, historically informed concept-art reference for `CIV_EGY_1990_2011_YOUTH_A01`, a generic, unnamed Egyptian civilian youth candidate from the broad 1990–2011 catalog period. The catalog does not establish a specific year, city, neighborhood, exact age, gender, event, mission, family, school, occupation or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
+>
+> Show one non-identifiable youth; exact age, gender and appearance are unknown. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's approved civilian reference style; do not copy any photographed individual, face or pose.
+>
+> As explicitly unverified artistic interpretations only, depict simple, modest everyday civilian clothing: a plain long-sleeved top, straight trousers in muted neutral tones, and generic dark closed shoes. Do not imply a verified historical outfit, exact fabric, cut, color, age or gender.
+>
+> Do not add headwear, books, school supplies, a backpack, work tools, family items, signs, text, logos, brand marks, political or national symbols, uniform, insignia, weapon, military equipment, a named-person likeness or additional role-specific props. Do not imply a specific location, event, mission, year, exact age, gender, school, occupation or family. Do not copy another character's outfit or a historical photograph.
+
+# CIV_EGY_1990_2011_TRANSPORT_WORKER_A01
+
+Source: `00_Project_Control/Character_Briefs/CIV_EGY_1990_2011_TRANSPORT_WORKER_A01_Character_Brief.md`
+
+Classification: NEW_PROMPT_APPROVED on 2026-12-19. The user explicitly approved this original concept prompt and image v001 as-is. The image is recorded in the Reference Completed Queue at `characters/civilians/CIV_EGY_1990_2011_TRANSPORT_WORKER_A01/Reference/CIV_EGY_1990_2011_TRANSPORT_WORKER_A01_REFERENCE_v001.png`; SHA-256 `79b14d86c9877d96f8ba9e2130f81445e35dbe592a317b00717116ffae11eb4e`. Catalog-only evidence confirms the broad role and period; mission, transport mode and visual details remain unverified.
+
+> Create an original full-body, historically informed concept-art reference for `CIV_EGY_1990_2011_TRANSPORT_WORKER_A01`, a generic, unnamed Egyptian civilian transport-worker candidate from the broad 1990–2011 catalog period. The catalog does not establish a specific year, city, neighborhood, transport mode, employer, vehicle, event, mission or individual. Do not invent or imply any of these details. This is a conservative character concept, not a reconstruction of a documented person or verified period outfit.
+>
+> Show one generic adult person without making gender a defining feature; exact age, gender and appearance are unknown. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's approved civilian reference style; do not copy any photographed individual, face or pose.
+>
+> As explicitly unverified artistic interpretations only, depict simple civilian work clothing: a plain long-sleeved shirt, straight trousers in muted neutral tones, and generic dark closed shoes. These choices do not establish a verified occupation-specific uniform or historical outfit. Do not add a uniform, badge, logo or other identifying mark. Since the candidate's transport mode and assignment are unknown, do not use a vehicle or transport-specific prop to imply one.
+>
+> Do not add headwear, a car, taxi, bus, truck, train, bicycle, boat, ticket, cargo, tools, route map, traffic sign, text, logo, brand mark, political or national symbol, uniform, insignia, weapon, military equipment, a named-person likeness or additional role-specific props. Do not imply a specific transport mode, employer, location, event, mission, year, age or gender. Do not copy another character's outfit or a historical photograph.
+
+# CIV_EGY_1973_MEDICAL_VOLUNTEER_A01
+
+Source: `00_Project_Control/Character_Briefs/CIV_EGY_1973_MEDICAL_VOLUNTEER_A01_Character_Brief.md`
+
+Classification: NEW_PROMPT_APPROVED on 2026-12-19; attempt 001 failed and attempt 002 generated image v001, explicitly APPROVED AS-IS by the user. The output is saved in the project reference folder and its SHA-256 is verified. REF-1973-005 supports broad medical-service context only; all candidate-specific visual details remain unverified interpretations.
+
+> Create an original full-body, historically informed concept-art reference for `CIV_EGY_1973_MEDICAL_VOLUNTEER_A01`, a generic, unnamed Egyptian civilian medical-volunteer candidate associated with the year 1973. This is a conservative artistic concept, not a reconstruction of a documented person, volunteer organization, uniform or verified historical outfit. Do not assign a specific mission, event, location, organization, medical specialty or identity.
+>
+> Show one generic adult person without making gender a defining feature; exact age, gender and appearance are unknown. Use a neutral, relaxed standing pose facing straight toward the camera, with both arms slightly away from the torso and a visible gap. Use a level frontal view and plain neutral studio background. Keep the complete figure visible head to toe, with hands and both feet clearly visible. Use a restrained, realistic concept-art presentation consistent with the project's approved civilian reference style; do not copy any photographed individual, face or pose.
+>
+> As explicitly unverified artistic interpretations, depict plain everyday civilian clothing: a simple long-sleeved shirt, straight trousers in muted neutral tones, and generic closed shoes. Add one small plain, unmarked hand-carried case as a visual role cue only; it is not a documented item or verified medical kit. Keep all clothing and the case generic, with no claimed historical design, material or exact color.
+>
+> Do not add a uniform, headwear, Red Crescent symbol, medical armband, badge, insignia, logo, text, weapon, military equipment, named-person likeness or additional role-specific props. Do not imply a specific battle, location, medical organization, age or gender. Do not copy another character's outfit or a historical photograph.
+
 # CIV_EGY_1948_CHILD_A01
 
 Source: `00_Project_Control/Character_Briefs/CIV_EGY_1948_CHILD_A01_Character_Brief.md`

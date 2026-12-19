@@ -61,6 +61,150 @@
       "deferred_stage": "NOT_STARTED",
       "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
       "reference_approved": false
+    },
+    {
+      "character_id": "CIV_EGY_1956_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1956_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1956_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1956_CHILD_A01",
+      "character_name": "Child civilian — 1956",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1967_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1967",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1967_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1967",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1967_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1967",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1967_CHILD_A01",
+      "character_name": "Child civilian — 1967",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1973_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1973_FEMALE_ADULT_A01",
+      "character_name": "Adult female civilian — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1973_OLDER_ADULT_A01",
+      "character_name": "Older adult civilian — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1973_CHILD_A01",
+      "character_name": "Child civilian — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1973_TRANSPORT_WORKER_A01",
+      "character_name": "Civilian transport worker — 1973",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1979_1989_MARKET_WORKER_A01",
+      "character_name": "Market/shop worker — 1979_1989",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_EGY_1979_1989_TRANSPORT_WORKER_A01",
+      "character_name": "Civilian transport worker — 1979_1989",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
+    },
+    {
+      "character_id": "CIV_ISR_1967_MALE_ADULT_A01",
+      "character_name": "Adult male civilian — 1967",
+      "status": "DEFERRED",
+      "deferred_stage": "NOT_STARTED",
+      "next_gate_after_return": "USER_START_BEFORE_RESEARCH",
+      "reference_approved": false,
+      "note": "User selected SKIP before research on 2026-12-19; remains in selected reference scope."
     }
   ],
   "note": "Deferred characters retain their work and remain in the selected reference scope until the user changes that scope."

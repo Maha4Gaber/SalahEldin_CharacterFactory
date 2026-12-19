@@ -316,6 +316,42 @@
       "version": "v001",
       "sha256": "16981d5bf041708442ee897d18a5ac9fda340e408838452d61ae2124abc7ae96",
       "approved_date": "2026-12-18"
+    },
+    {
+      "character_id": "CIV_EGY_1973_MEDICAL_VOLUNTEER_A01",
+      "character_name": "Civilian medical volunteer — 1973",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/civilians/CIV_EGY_1973_MEDICAL_VOLUNTEER_A01/Reference/CIV_EGY_1973_MEDICAL_VOLUNTEER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "aeac0871ed22436123f130486ab461a56f0cdc641f7d8a3bdff2ac856003f5a3",
+      "approved_date": "2026-12-19"
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_MARKET_WORKER_A01",
+      "character_name": "Market/shop worker — 1990_2011",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/civilians/CIV_EGY_1990_2011_MARKET_WORKER_A01/Reference/CIV_EGY_1990_2011_MARKET_WORKER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "2e618bec18ae1b5c62facf2070df4381b95074787641da28d85ceeff2cdb98a7",
+      "approved_date": "2026-12-19"
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_TRANSPORT_WORKER_A01",
+      "character_name": "Civilian transport worker — 1990_2011",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/civilians/CIV_EGY_1990_2011_TRANSPORT_WORKER_A01/Reference/CIV_EGY_1990_2011_TRANSPORT_WORKER_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "79b14d86c9877d96f8ba9e2130f81445e35dbe592a317b00717116ffae11eb4e",
+      "approved_date": "2026-12-19"
+    },
+    {
+      "character_id": "CIV_EGY_1990_2011_YOUTH_A01",
+      "character_name": "Youth civilian — 1990_2011",
+      "status": "REFERENCE_APPROVED",
+      "approved_reference_path": "characters/civilians/CIV_EGY_1990_2011_YOUTH_A01/Reference/CIV_EGY_1990_2011_YOUTH_A01_REFERENCE_v001.png",
+      "version": "v001",
+      "sha256": "797f24f74c4c8c72dad8e3720db3859a6c5048853b65cd185b6073bfa50dfcda",
+      "approved_date": "2026-12-19"
     }
   ],
   "note": "Contains only characters with an explicitly user-approved reference image. This queue does not approve or authorize 3D production."
