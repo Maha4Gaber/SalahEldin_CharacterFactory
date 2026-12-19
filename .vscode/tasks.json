@@ -2,9 +2,9 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Blender: Launch",
+      "label": "Blender 3.6: Launch",
       "type": "process",
-      "command": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+      "command": "C:\\Program Files\\Blender Foundation\\Blender 3.6\\blender.exe",
       "args": [],
       "problemMatcher": [],
       "isBackground": true,
@@ -41,7 +41,7 @@
       "problemMatcher": []
     },
     {
-      "label": "3D: Produce Approved Request",
+      "label": "3D: Produce Approved Request (A01 ONLY; PAID)",
       "type": "process",
       "command": "npm.cmd",
       "args": ["run", "3d:produce", "--", "--request-id", "${input:requestId}"],
@@ -73,7 +73,7 @@
     {
       "id": "characterId",
       "type": "promptString",
-      "description": "Comma-separated stable Character IDs"
+      "description": "Exact stable Character IDs; batch paid execution is not implemented"
     },
     {
       "id": "operations",

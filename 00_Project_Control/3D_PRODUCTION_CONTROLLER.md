@@ -1,16 +1,32 @@
 # 3D Production Controller
 
-The controller is implemented in `scripts/3d-production.mjs`. It is a local, approval-gated system that validates character eligibility, estimates Meshy work, records one-time budget approval, and blocks paid execution until a complete request and explicit approval exist.
+The controller is implemented in `scripts/3d-production.mjs`. It provides
+local preflight, estimates, approval records, status, validation, and reports.
+The paid executor is A01-specific; the controller is not ready for an
+autonomous multi-character batch.
 
-## Safety boundaries
+## Implemented and verified boundaries
 
-- Setup, tests, preflight, estimates, status, validation, and reports are non-billable.
-- The controller does not install Meshy, authenticate Meshy, create API keys, or read credential stores.
-- Paid generation, rigging, and animation are not implemented by this setup controller.
-- Approval applies only to one request, one exact Character ID list, one exact operation list, and one approved credit amount.
-- No old approval can authorize a new request.
-- Failed or uncertain Meshy tasks are never automatically retried.
-- Existing GLBs and approved references are never overwritten.
+- Existing controller tests and local preflight/estimate operations are
+  non-billable.
+- The controller does not install Meshy, create API keys, or intentionally
+  display credentials.
+- The existing paid executor is hardcoded to
+  `EGY_1990_2011_INFANTRY_SOLDIER_A01`, its 51-credit package, biped rig, and
+  its ten-action package.
+- Multi-ID estimation is partial and is not sufficient for a future batch
+  budget approval.
+- There is no tested batch-level authorization binding, resumable batch
+  executor, independent failure handling, or general batch resume.
+- Failed or uncertain Meshy tasks must never be automatically retried.
+- Existing GLBs and approved references must never be overwritten.
+
+## Readiness gate
+
+Do not run `3d:produce` for arbitrary IDs. Before batch production, implement
+and test per-character profiles, complete operation pricing, manifest-bound
+batch approval, a sequential checkpointing executor, and uncertainty/budget
+stop conditions. See `BATCH_PRODUCTION_CONTROLLER.md`.
 
 ## Core data
 
@@ -19,6 +35,8 @@ The controller is implemented in `scripts/3d-production.mjs`. It is a local, app
 - Active 3D queue: `00_Project_Control/Character_3D_Active_Queue.json`
 - Deferred 3D queue: `00_Project_Control/Character_3D_Deferred_Queue.json`
 - Completed 3D queue: `00_Project_Control/Character_3D_Completed_Queue.json`
+- Batch manifest: `00_Project_Control/Character_3D_Batch_Manifest.json`
 - Controller configuration: `project_config/3d-production.json`
 
-Requests are stored under `00_Project_Control/3D_Production_Requests/<REQUEST_ID>/`.
+Requests are stored under
+`00_Project_Control/3D_Production_Requests/<REQUEST_ID>/`.

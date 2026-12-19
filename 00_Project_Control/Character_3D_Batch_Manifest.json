@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "project_plan_version": "4.0",
+  "phase": "PHASE_5_3D_CHARACTER_PRODUCTION",
+  "reference_production_status": "PAUSED_RESUMABLE",
+  "batch_status": "WAITING_FOR_CHARACTER_ID_LIST",
+  "active_batch": null,
+  "batches": [],
+  "controller_readiness": "BLOCKED_A01_ONLY_PAID_EXECUTOR",
+  "paid_authorization_active": false,
+  "github_push_authorized": false
+}

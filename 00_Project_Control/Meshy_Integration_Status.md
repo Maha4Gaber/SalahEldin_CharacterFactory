@@ -1,10 +1,18 @@
 # Meshy Integration Status
 
+> **v4 audit addendum (2026-12-19):** The account authentication and balance
+> values recorded in the historical sections below were not rechecked for this
+> plan update and must not be treated as current. `meshy.cmd doctor` passed
+> local checks, but returned `login_ready: null` and `api_ready: null`; live
+> checks were skipped. No balance was queried and no Meshy task was launched.
+> Use `meshy.cmd` in PowerShell; the `meshy.ps1` shim is blocked by the current
+> execution policy.
+
 **Audit date:** 2026-12-19  
 **Integration:** Official Meshy CLI / API v2  
 **Generation launched during audit:** No
 
-## Local workspace audit
+## Historical local workspace audit — earlier setup
 
 - Official Meshy CLI `1.2.0` is installed globally and detected by the controller.
 - Node.js `26.15.0` ran CLI version, doctor, authentication, balance, catalog, and dry-run commands successfully. The CLI documentation tests Node 22 and 24; generation/download compatibility under Node 26 remains unverified until a paid task is approved.

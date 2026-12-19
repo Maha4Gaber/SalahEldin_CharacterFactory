@@ -1,5 +1,33 @@
 # Production Progress
 
+## Project Plan v4.0 — batch production preparation (2026-12-19)
+
+- Phase: `PHASE 5 — 3D CHARACTER PRODUCTION`; reference production remains
+  `PAUSED — RESUMABLE AT ANY TIME`.
+- Audit totals: Master Catalog 139; approved-reference queue 42; active 3D
+  queue 42; 97 catalog records without approved references; 3D deferred 0;
+  3D completed 0.
+- Five GLBs exist in the workspace, all under A01: one each in Generation,
+  Rigging, and Animation, plus two Approved versions. No production files were
+  modified.
+- None of the five requested project-wide animation catalog/preset files is
+  present in `00_Project_Control`; A01's imported clips and per-character
+  records remain separate.
+- Meshy CLI `1.2.0`; `meshy.cmd doctor` passed local checks. The doctor skipped
+  live OAuth/API checks, and no balance was queried. Node `v26.15.0`, npm
+  `10.8.2`, Blender `3.6.23`, Git LFS `3.0.1`.
+- The existing paid executor in `scripts/3d-production.mjs` is A01-only.
+  Multi-ID estimation is partial; a general batch approval/executor and
+  resumable fake-runner tests are not implemented. Batch paid work is blocked.
+- Batch manifest state: `WAITING_FOR_CHARACTER_ID_LIST`; no active batch,
+  payment approval, or GitHub push.
+- Repository audit: clean worktree on `main`; no fetch was performed, so the
+  remote's current state is unverified. `.gitattributes` now declares LFS for
+  future binary assets; existing files/history were not migrated.
+- A01 remains `ANIMATION_QC_NEEDS_VISUAL_REVIEW` and is not in Completed.
+- No Meshy task, credit expenditure, balance query, purchase, subscription
+  change, commit, or push was performed during this plan update.
+
 ## A01 animation QC — needs visual review (2026-12-19)
 
 - Primary QC target: `characters/egyptian/EGY_1990_2011_INFANTRY_SOLDIER_A01/Approved/EGY_1990_2011_INFANTRY_SOLDIER_A01_FINAL_v002.glb`; inspected with Blender 3.6.23.
@@ -39,7 +67,8 @@
 - **Current queue files:** `Character_3D_Active_Queue.json`, `Character_3D_Deferred_Queue.json`, and `Character_3D_Completed_Queue.json`. The pre-v3 3D queue is preserved as a historical snapshot.
 - **Archives:** Previous v2 plan and pre-v3 3D queue copied into `archive/` without removing the originals.
 
-The historical progress entries below are preserved snapshots and may describe earlier phase gates; this v3 update is authoritative for the current phase.
+The historical progress entries below are preserved snapshots and may describe
+earlier phase gates; this v4 update is authoritative for the current workflow.
 
 ## Device handoff update — 2026-12-19
 

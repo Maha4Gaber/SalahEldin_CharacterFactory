@@ -1,5 +1,8 @@
 # 3D Production QC Checklist
 
+This checklist is the legacy compact checklist. Use
+`BATCH_PRODUCTION_QC_CHECKLIST.md` for the expanded v4 batch acceptance gates.
+
 ## Controller
 
 - [ ] Character ID stable and approved-reference eligible.
@@ -35,3 +38,9 @@
 - [ ] Animation clips are present and named.
 - [ ] Clip durations and intended poses are inspected.
 - [ ] User reviews the final result before acceptance.
+
+## A01 current gate
+
+A01's latest animation result is `ANIMATION_QC_NEEDS_VISUAL_REVIEW`. Do not
+mark complete or move it to the Completed Queue until the outstanding visual
+review and final user acceptance are recorded.
