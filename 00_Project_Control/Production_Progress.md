@@ -31,8 +31,22 @@
   report directory; the corrected report is the checkpoint's `_attempt_01`
   path.
 - No paid task was retried. The blocked IDs remain excluded. No reference,
-  catalog, or pre-existing A01 GLB was changed. No Git commit/push or delivery
-  verification occurred.
+  catalog, or pre-existing A01 GLB was changed.
+
+## Delivery update (2026-12-20)
+
+- The user authorized delivery of the completed batch. Local commit
+  `390fbb558cdb2e48cc66a7c53035d5168cfd7312` contains the production outputs,
+  reports, manifest, and documentation; the worktree is clean.
+- The normal push uploaded 546 Git LFS objects (824 MB), then stalled during
+  the Git ref update and ended with `send-pack: unexpected disconnect while
+  reading sideband packet`. Repeated remote checks show `origin/main` remains
+  at `4fd3dba4c0426ec390a160c1daa7383512adc9cb`.
+- Local `git lfs fsck --objects HEAD` passes, and all 546 delivered GLB/PNG
+  files match their committed LFS pointer hashes. Remote LFS read-back and
+  commit accessibility are not verified; delivery remains incomplete.
+- The two excluded IDs remain blocked. All 14 eligible characters remain
+  `NEEDS_VISUAL_REVIEW`; no production asset was changed or removed.
 
 The earlier sections below are historical snapshots; the task checkpoint at
 `00_Project_Control/3D_Batch_Requests/BATCH-20261219-001/` is authoritative

@@ -1,5 +1,26 @@
 # Batch Production Log
 
+## 2026-12-20 — Delivery attempt blocked after LFS upload
+
+- The user authorized delivery-only publication of batch
+  `BATCH-20261219-001`; no Meshy task, credit use, generated asset change, or
+  character status change occurred.
+- Local delivery commit:
+  `390fbb558cdb2e48cc66a7c53035d5168cfd7312` (728 changed files, including
+  42 GLBs and all 14 character QC report/evidence sets). It is one fast-forward
+  commit ahead of `origin/main`; no unrelated work was staged.
+- The push reported Git LFS upload complete for 546 objects (824 MB). Local
+  `git lfs fsck --objects HEAD` passed, and all 546 delivered GLB/PNG files
+  match their committed LFS pointer hashes.
+- The Git smart-HTTP ref update stalled for about 53 minutes and ended with
+  `send-pack: unexpected disconnect while reading sideband packet`.
+  `origin/main` remains at
+  `4fd3dba4c0426ec390a160c1daa7383512adc9cb`; the target commit and remote LFS
+  read-back are not verified. The local commit and all production files remain
+  intact for a later normal fast-forward retry.
+- All 14 eligible characters remain `NEEDS_VISUAL_REVIEW`; the two excluded
+  IDs remain blocked. No force-push was used.
+
 ## 2026-12-19 — Authorized production and Blender QC complete
 
 - All 14 eligible characters completed their authorized Meshy workflows.

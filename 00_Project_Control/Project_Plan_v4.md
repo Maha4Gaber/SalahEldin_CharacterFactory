@@ -148,12 +148,15 @@ calibration example, not a universal price.
   credits. No PowerShell execution-policy or authentication controls were
   bypassed.
 - Blender `3.6.23` is installed and is the supported automated QC runtime.
-- No Git fetch, commit, push, or remote synchronization was performed for this
-  implementation. The worktree contains the controller changes and generated
-  local preflight artifacts.
 - Git LFS `3.0.1` is installed. LFS tracking is configured for new binary
   assets by `.gitattributes`; existing objects are not retroactively migrated.
-- No commit, push, or remote synchronization was performed.
+- Delivery was subsequently authorized by the user. Commit
+  `390fbb558cdb2e48cc66a7c53035d5168cfd7312` is preserved locally and contains
+  the production outputs, reports, manifest, and updated documentation.
+  Git LFS reported 546 objects uploaded, but the Git ref update ended with an
+  unexpected sideband disconnect; remote `main` remains at
+  `4fd3dba4c0426ec390a160c1daa7383512adc9cb`. Remote LFS read-back is
+  unverified, so delivery is incomplete.
 
 ## 8. Next action
 
@@ -161,4 +164,6 @@ Review the 14 per-character QC reports/contact sheets and record human visual
 review and any corrections. Do not alter the Master Catalog or substitute
 assets. No further paid production is authorized without a new estimate and
 explicit approval. Do not mark characters completed without visual review
-and user acceptance. Git/LFS delivery remains separately unauthorized.
+and user acceptance. Retry Git/LFS delivery only with a normal fast-forward
+push after diagnosing the stalled Git smart-HTTP transfer; verify the remote
+branch and LFS objects before reporting delivery complete.
