@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "preset_catalog": "00_Project_Control/ANIMATION_PRESETS.json",
+  "verified_on": "2026-12-19",
+  "characters": {
+    "EGY_1973_AIR_DEFENSE_CREW_A01": "military_support_biped_v1",
+    "EGY_1948_INFANTRY_NCO_A01": "military_infantry_unarmed_biped_v1",
+    "EGY_1979_1989_INFANTRY_SOLDIER_A01": "military_infantry_unarmed_biped_v1",
+    "EGY_1979_1989_FIELD_MEDIC_A01": "military_support_biped_v1",
+    "POL_EGY_1973_PATROL_OFFICER_A01": "police_patrol_biped_v1",
+    "GBR_1956_PARATROOPER_A01": "military_infantry_unarmed_biped_v1",
+    "GBR_1956_INFANTRY_OFFICER_A01": "military_support_biped_v1",
+    "ISR_1948_INFANTRY_SOLDIER_A01": "military_infantry_unarmed_biped_v1",
+    "ISR_1967_ARMORED_TANK_CREW_A01": "military_support_biped_v1",
+    "ISR_1973_SIGNAL_OPERATOR_A01": "military_signals_biped_v1",
+    "CIV_EGY_1948_CHILD_A01": "civilian_child_biped_v1",
+    "CIV_EGY_1948_MALE_ADULT_A01": "civilian_adult_biped_v1",
+    "CIV_EGY_1948_OLDER_ADULT_A01": "civilian_older_adult_biped_v1",
+    "CIV_ISR_1967_OLDER_ADULT_A01": "civilian_older_adult_biped_v1"
+  }
+}

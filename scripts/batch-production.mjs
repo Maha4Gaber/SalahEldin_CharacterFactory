@@ -401,6 +401,9 @@ export function preflightBatch(root = ROOT, batchId) {
     character.reference.status === "REFERENCE_APPROVED" &&
     character.reference.exists &&
     character.reference.checksumMatches).length;
+  const eligibleCharacterIds = characters
+    .filter((character) => character.status === "READY")
+    .map((character) => character.characterId);
   const report = {
     schemaVersion: "1.0",
     batchId: id,
@@ -420,7 +423,14 @@ export function preflightBatch(root = ROOT, batchId) {
     existingGlbCount: characters.reduce((sum, character) => sum + character.existing.glbFiles.length, 0),
     existingTaskCount: characters.reduce((sum, character) => sum + character.existing.tasks.length, 0),
     blockedCount: characters.length - readyCount,
-    authorizationReady: readyCount === ids.length && ids.length > 0,
+    eligibleCharacterIds,
+    excludedCharacterIds: characters
+      .filter((character) => character.status !== "READY")
+      .map((character) => character.characterId),
+    partial: readyCount > 0 && readyCount < ids.length,
+    preflightStatus: readyCount === 0 ? "BLOCKED"
+      : readyCount < ids.length ? "PARTIAL" : "READY",
+    authorizationReady: readyCount > 0,
     characters,
     noExternalMeshyRequests: true,
   };
@@ -651,19 +661,30 @@ export function estimateBatch(root = ROOT, batchId) {
   const { report: preflight } = preflightBatch(root, batchId);
   const config = readJson(root, CONFIG_REL);
   const { batchId: id, ids, manifest } = getBatch(root, batchId);
-  const perCharacter = ids.map((characterId) => characterCostPlan(
-    config,
-    characterId,
-    preflight.characters.find((character) => character.characterId === characterId),
-  ));
-  const allKnown = perCharacter.every((character) =>
+  const eligibleIds = new Set(preflight.eligibleCharacterIds);
+  const perCharacter = ids.map((characterId) => {
+    const preflightCharacter = preflight.characters.find((character) => character.characterId === characterId);
+    if (!eligibleIds.has(characterId)) {
+      return {
+        characterId,
+        status: "EXCLUDED",
+        totalCredits: null,
+        operations: [],
+        excludedFromSpend: true,
+        blockers: preflightCharacter?.blockers ?? ["CHARACTER_NOT_PRODUCTION_READY"],
+      };
+    }
+    return characterCostPlan(config, characterId, preflightCharacter);
+  });
+  const costedCharacters = perCharacter.filter((character) => !character.excludedFromSpend);
+  const allKnown = costedCharacters.length > 0 && costedCharacters.every((character) =>
     character.status === "VERIFIED" && Number.isFinite(character.totalCredits));
   const totalCredits = allKnown
-    ? perCharacter.reduce((sum, character) => sum + character.totalCredits, 0)
+    ? costedCharacters.reduce((sum, character) => sum + character.totalCredits, 0)
     : null;
-  const publishedSnapshotCredits = perCharacter.every((character) =>
+  const publishedSnapshotCredits = costedCharacters.length > 0 && costedCharacters.every((character) =>
     Number.isFinite(character.publishedSnapshotCredits))
-    ? perCharacter.reduce((sum, character) => sum + character.publishedSnapshotCredits, 0)
+    ? costedCharacters.reduce((sum, character) => sum + character.publishedSnapshotCredits, 0)
     : null;
   const profileFingerprint = hash(ids.map((characterId) => [
     characterId, config.character_profiles?.[characterId] ?? null,
@@ -674,6 +695,9 @@ export function estimateBatch(root = ROOT, batchId) {
     schemaVersion: "1.0",
     batchId: id,
     characterIds: ids,
+    eligibleCharacterIds: preflight.eligibleCharacterIds,
+    excludedCharacterIds: preflight.excludedCharacterIds,
+    partial: preflight.partial,
     operationsByCharacter: perCharacter.map((character) => ({
       characterId: character.characterId,
       operations: character.operations,
@@ -714,9 +738,12 @@ export function estimateBatch(root = ROOT, batchId) {
       requestId,
       planHash,
       status: request.costingReady && request.preflightReady ? "READY_FOR_BALANCE_CHECK" : "BLOCKED",
+      eligibleCharacterIds: request.eligibleCharacterIds,
+      excludedCharacterIds: request.excludedCharacterIds,
       characterStates: ids.map((characterId) => ({
         characterId,
-        status: preflight.characters.find((character) => character.characterId === characterId)?.status ?? "BLOCKED",
+        status: eligibleIds.has(characterId) ? "READY" : "BLOCKED",
+        blockers: preflight.characters.find((character) => character.characterId === characterId)?.blockers ?? [],
         tasks: [],
       })),
       spentCredits: 0,
@@ -785,6 +812,8 @@ export async function recordVerifiedBatchBalance(root = ROOT, batchId, balanceRu
     estimate.preflightReady &&
     Number.isFinite(estimate.totalCredits) &&
     availableCredits >= estimate.totalCredits;
+  const insufficientBalance = Number.isFinite(estimate.totalCredits) &&
+    availableCredits < estimate.totalCredits;
   const updatedEstimate = {
     ...estimate,
     balance,
@@ -792,7 +821,7 @@ export async function recordVerifiedBatchBalance(root = ROOT, batchId, balanceRu
     authorizationBlockers: [
       ...(!estimate.costingReady ? ["UNKNOWN_OR_UNVERIFIED_REQUIRED_COST"] : []),
       ...(!estimate.preflightReady ? ["PREFLIGHT_BLOCKED"] : []),
-      ...(availableCredits < (estimate.totalCredits ?? Infinity) ? ["INSUFFICIENT_LIVE_BALANCE"] : []),
+      ...(insufficientBalance ? ["INSUFFICIENT_LIVE_BALANCE"] : []),
     ],
   };
   writeJsonAtomic(root, `${dir}/estimate.json`, updatedEstimate);
@@ -800,13 +829,13 @@ export async function recordVerifiedBatchBalance(root = ROOT, batchId, balanceRu
   writeJsonAtomic(root, `${dir}/status.json`, {
     ...status,
     status: authorizationReady ? "READY_FOR_APPROVAL"
-      : availableCredits < (estimate.totalCredits ?? Infinity) ? "INSUFFICIENT_BALANCE" : "BLOCKED",
+      : insufficientBalance ? "INSUFFICIENT_BALANCE" : "BLOCKED",
     balance,
   });
   writeJsonAtomic(root, MANIFEST_REL, {
     ...manifest,
     batch_status: authorizationReady ? "READY_FOR_APPROVAL"
-      : availableCredits < (estimate.totalCredits ?? Infinity) ? "INSUFFICIENT_BALANCE" : "PREFLIGHT_BLOCKED",
+      : insufficientBalance ? "INSUFFICIENT_BALANCE" : "PREFLIGHT_BLOCKED",
   });
   return updatedEstimate;
 }
@@ -875,6 +904,8 @@ export function authorizeBatch(root = ROOT, batchId, phrase, now = new Date()) {
     planHash: estimate.planHash,
     manifestCharacterIds: ids,
     characterIds: parsed.characterIds,
+    eligibleCharacterIds: estimate.eligibleCharacterIds,
+    excludedCharacterIds: estimate.excludedCharacterIds,
     operationsByCharacter: estimate.operationsByCharacter,
     perCharacterCosts: estimate.perCharacter.map((character) => ({
       characterId: character.characterId,
@@ -915,6 +946,10 @@ export function validateBatchAuthorization(root, batchId, now = new Date()) {
   if (canonical(approval.characterIds) !== canonical(ids) ||
       canonical(approval.manifestCharacterIds) !== canonical(ids)) {
     throw new Error("Authorized Character IDs differ from the current manifest.");
+  }
+  if (canonical(approval.eligibleCharacterIds) !== canonical(estimate.eligibleCharacterIds) ||
+      canonical(approval.excludedCharacterIds) !== canonical(estimate.excludedCharacterIds)) {
+    throw new Error("Authorized eligible-character scope differs from the estimate.");
   }
   if (approval.planHash !== estimate.planHash || status.planHash !== estimate.planHash) {
     throw new Error(`Authorization plan hash does not match the estimate (approval=${approval.planHash}, estimate=${estimate.planHash}, status=${status.planHash}).`);
@@ -1081,6 +1116,13 @@ async function completeStage(root, runner, status, characterState, stage, profil
     operation: stage.operation,
     status: "NOT_SUBMITTED",
   };
+  if (stage.operation === "animation") {
+    if (existing?.actionIds && canonical(existing.actionIds) !== canonical(stage.actionIds)) {
+      characterState.status = "NEEDS_RECONCILIATION";
+      throw new Error(`Recorded animation actions do not match the authorized package for ${character.characterId}.`);
+    }
+    stageRecord.actionIds = [...stage.actionIds];
+  }
   if (!existing) {
     const outputSuffix = stage.operation === "image-to-3d" ? "GENERATION"
       : stage.operation === "rigging" ? "RIGGED"
@@ -1341,7 +1383,9 @@ function assertExecutionPreflight(root, report, status, estimate) {
   if (preflightEvidenceFingerprint(report.characters) !== estimate.preflightFingerprint) {
     throw new Error("Character source, reference, brief, catalog, or configuration evidence changed after authorization.");
   }
+  const eligibleIds = new Set(estimate.eligibleCharacterIds);
   for (const character of report.characters) {
+    if (!eligibleIds.has(character.characterId)) continue;
     if (!character.idFormatValid || character.duplicateId ||
         !character.catalogRecordExists || character.completed ||
         !character.active3d || character.deferred ||
@@ -1385,7 +1429,7 @@ export function batchStatus(root = ROOT, batchId) {
 }
 
 export function acceptBatchFinalQc(root = ROOT, batchId, phrase, now = new Date()) {
-  const { manifest, batchId: id, ids } = getBatch(root, batchId);
+  const { manifest, batchId: id } = getBatch(root, batchId);
   const match = String(phrase ?? "").match(
     /^ACCEPT BATCH:\s*(BATCH-[A-Z0-9-]+)\s+FOR:\s*([A-Z0-9_, -]+)$/,
   );
@@ -1393,12 +1437,20 @@ export function acceptBatchFinalQc(root = ROOT, batchId, phrase, now = new Date(
     throw new Error("Final acceptance must match: ACCEPT BATCH: <BATCH_ID> FOR: <ID1,ID2>");
   }
   const acceptedIds = match[2].split(",").map((value) => value.trim()).filter(Boolean);
-  if (match[1] !== id || canonical(acceptedIds) !== canonical(ids)) {
-    throw new Error("Final acceptance must match the exact manifest Batch ID and ordered Character IDs.");
-  }
   const status = batchStatus(root, id);
-  if (!status.request || status.request.characterStates.some((item) => item.status !== "QC_PASSED")) {
-    throw new Error("Every character must pass Blender QC before final batch acceptance.");
+  if (!status.request) throw new Error("Batch QC status is unavailable.");
+  const estimate = readJson(root, getBatchRequestPath(root, id, status.request.requestId, "estimate.json"));
+  const eligibleIds = estimate.eligibleCharacterIds;
+  const uniqueAcceptedIds = new Set(acceptedIds);
+  if (match[1] !== id || acceptedIds.length === 0 ||
+      uniqueAcceptedIds.size !== acceptedIds.length ||
+      acceptedIds.some((characterId) => !eligibleIds.includes(characterId))) {
+    throw new Error("Final acceptance must list unique eligible Character IDs from this batch.");
+  }
+  const acceptedStates = acceptedIds.map((characterId) =>
+    status.request.characterStates.find((item) => item.characterId === characterId));
+  if (acceptedStates.some((item) => item?.status !== "QC_PASSED")) {
+    throw new Error("Every accepted character must pass Blender QC before final acceptance.");
   }
   const acceptance = {
     batchId: id,
@@ -1419,25 +1471,42 @@ export async function runBatchQc(root = ROOT, batchId, characterId, qcRunner) {
   if (typeof qcRunner !== "function") throw new Error("A Blender 3.6 QC runner is required.");
   const state = batchStatus(root, batchId);
   const characterState = state.request?.characterStates.find((item) => item.characterId === characterId);
-  if (!characterState || characterState.status !== "AWAITING_QC") {
-    throw new Error(`Character ${characterId} is not awaiting QC.`);
+  if (!characterState || !["AWAITING_QC", "NEEDS_VISUAL_REVIEW"].includes(characterState.status)) {
+    throw new Error(`Character ${characterId} is not eligible for QC.`);
   }
-  const inputs = characterState.tasks
-    .filter((task) => task.operation === "animation" && task.outputPath)
-    .map((task) => ({
-      path: inside(root, task.outputPath),
-      actionIds: task.actionIds ?? [],
-    }));
-  if (!inputs.length) throw new Error(`No animated GLB outputs exist for ${characterId}.`);
   const estimate = readJson(root, getBatchRequestPath(root, batchId, state.request.requestId, "estimate.json"));
   const profile = readJson(root, CONFIG_REL).character_profiles?.[characterId];
+  const expectedActions = profile?.animationPackage?.actions;
+  const animationTasks = characterState.tasks
+    .filter((task) => task.operation === "animation" && task.outputPath);
+  if (!Array.isArray(expectedActions) || !expectedActions.length ||
+      profile.animationPackage.verified !== true) {
+    throw new Error(`Verified animation actions are missing for ${characterId}.`);
+  }
+  if (!animationTasks.length) throw new Error(`No animated GLB outputs exist for ${characterId}.`);
+  if (animationTasks.some((task) => !Array.isArray(task.actionIds) || !task.actionIds.length)) {
+    throw new Error(`Recorded animation task action IDs are missing for ${characterId}; reconcile them before QC.`);
+  }
+  const expectedActionIds = expectedActions.map((action) => action.actionId);
+  const recordedActionIds = animationTasks.flatMap((task) => task.actionIds);
+  if (canonical(recordedActionIds) !== canonical(expectedActionIds)) {
+    throw new Error(`Recorded animation task action IDs do not match the verified package for ${characterId}.`);
+  }
+  const inputs = animationTasks.map((task) => ({
+    path: inside(root, task.outputPath),
+    actionIds: task.actionIds,
+  }));
+  const actionPackage = {
+    ...profile.animationPackage,
+    actions: expectedActions,
+  };
   const preflightCharacter = preflightBatch(root, batchId).report.characters
     .find((entry) => entry.characterId === characterId);
   const characterRoot = characterRootFromReference(root, preflightCharacter.reference.path, characterId);
   const result = await qcRunner({
     characterId,
     inputs,
-    actionPackage: profile.animationPackage,
+    actionPackage,
     outputDirectory: inside(root, path.join(characterRoot, "Reports", "BATCH_QC", estimate.requestId)),
     blenderVersion: "3.6",
   });
@@ -1816,12 +1885,36 @@ function findMeshyExecutable() {
   return result.status === 0 ? result.stdout.trim() : null;
 }
 
-function parseCliJson(stdout, context) {
+export function parseCliJson(stdout, context) {
+  let response;
   try {
-    return JSON.parse(stdout);
+    response = JSON.parse(stdout);
   } catch {
     throw new Error(`${context} returned invalid JSON.`);
   }
+  if (response?.schema_version === "meshy.cli/v2") {
+    if (response.ok !== true) {
+      const detail = typeof response.error === "string"
+        ? response.error : response.error?.message ?? response.error?.code;
+      throw new Error(`${context} reported failure${detail ? `: ${redactSecrets(detail)}` : "."}`);
+    }
+    return response.result;
+  }
+  return response;
+}
+
+const TASK_TYPES_BY_OPERATION = Object.freeze({
+  "image-to-3d": "image-to-3d",
+  "rigging-check": "rigging",
+  rigging: "rigging",
+  animation: "animate",
+});
+
+export function isExpectedMeshyTaskType(operation, type) {
+  const expected = TASK_TYPES_BY_OPERATION[operation];
+  return type === expected ||
+    (operation === "rigging-check" && type === "rig-check") ||
+    (operation === "rigging" && type === "rig");
 }
 
 export function createMeshyRunner(root = ROOT, options = {}) {
@@ -1842,19 +1935,11 @@ export function createMeshyRunner(root = ROOT, options = {}) {
     }
     return parseCliJson(result.stdout, "Meshy CLI");
   };
-  const taskTypeCommand = {
-    "image-to-3d": "image-to-3d",
-    "rigging-check": "rigging",
-    rigging: "rigging",
-    animation: "animations",
-  };
   return {
     async createTask({ operation, args }) {
       const result = cli(args, options.createTimeoutMs ?? 120000);
       const task = result?.task ?? result;
-      if (task?.type && task.type !== taskTypeCommand[operation] &&
-          !(operation === "rigging-check" && task.type === "rig-check") &&
-          !(operation === "rigging" && task.type === "rig")) {
+      if (task?.type && !isExpectedMeshyTaskType(operation, task.type)) {
         throw new Error(`Meshy returned unexpected task type for ${operation}.`);
       }
       return task;
@@ -1947,12 +2032,15 @@ function writePreflightArtifacts(root, report) {
     `- Selected active 3D queue entries: ${report.active3dCount}`,
     `- Reference/queue-eligible candidates: ${report.referenceEligibleCount}`,
     `- Production-ready: ${report.readyCount}`,
+    `- Preflight scope: ${report.preflightStatus}`,
+    `- Eligible for this estimate: ${report.eligibleCharacterIds.join(", ") || "none"}`,
+    `- Excluded and still blocked: ${report.excludedCharacterIds.join(", ") || "none"}`,
     `- Missing source-register coverage: ${report.missingSourceRegisterCount}`,
     `- Missing brief: ${report.missingBriefCount}`,
     `- Needs rig/animation configuration: ${report.needsConfigurationCount}`,
     `- Deferred: ${report.deferredCount}`,
     `- Existing GLBs / task records: ${report.existingGlbCount} / ${report.existingTaskCount}`,
-    "- Meshy tasks or balance queries run: no",
+    "- Paid Meshy tasks submitted by preflight: no",
     "",
     "| # | Character ID | Preflight | Reference | Brief | Source register | Configuration | Blockers |",
     "|---:|---|---|---|---|---|---|---|",
@@ -1962,7 +2050,7 @@ function writePreflightArtifacts(root, report) {
     const sources = [
       ...character.sourceRegister.missingIds.map((id) => `missing ${id}`),
       ...character.sourceRegister.missingUrls.map((url) => `unregistered ${url}`),
-      ...(character.sourceRegister.ready ? ["verified"] : []),
+      ...(character.sourceRegister.ready ? ["registered; evidence limitations remain"] : []),
     ].join("<br>");
     lines.push([
       character.index,
@@ -1979,8 +2067,9 @@ function writePreflightArtifacts(root, report) {
     "",
     "## Stop conditions",
     "",
-    "- No character has a paid-production authorization.",
-    "- Do not start production until every requested character is individually eligible, configured, costed, and included in a valid batch authorization.",
+    "- No character has a paid-production authorization from preflight alone.",
+    "- Only IDs in the eligible estimate scope may be costed or executed; excluded IDs remain blocked and are not substituted.",
+    "- Each eligible character still requires a verified cost and a valid batch authorization within the approved cap and live balance.",
     "- The reference list and historical assets were read only; no reference or production asset was changed.",
     "",
   );
@@ -2003,7 +2092,8 @@ export async function main(argv = process.argv.slice(2), root = ROOT) {
         character_preflight_status: Object.fromEntries(
           result.report.characters.map((character) => [character.characterId, character.status]),
         ),
-        batch_status: result.report.authorizationReady ? "PREFLIGHT_READY" : "PREFLIGHT_BLOCKED",
+        batch_status: result.report.preflightStatus === "READY" ? "PREFLIGHT_READY"
+          : result.report.preflightStatus === "PARTIAL" ? "PREFLIGHT_PARTIAL" : "PREFLIGHT_BLOCKED",
       });
       printJson(result.report);
       return 0;

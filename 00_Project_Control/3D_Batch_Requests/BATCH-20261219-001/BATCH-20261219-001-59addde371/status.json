@@ -86,5 +86,12 @@
     }
   ],
   "spentCredits": 0,
-  "errors": []
+  "errors": [],
+  "balance": {
+    "status": "LIVE_VERIFIED",
+    "availableCredits": 1404,
+    "observedAt": "2026-12-19T22:38:27.627Z",
+    "responseSha256": "2e6cfa46f8cdffc5061b7b933b77ea072bda517253db45a956e6ef19682edb08",
+    "source": "OFFICIAL_MESHY_CLI_BALANCE_GET"
+  }
 }

@@ -33,6 +33,7 @@ The catalog requires period- and role-specific references; no child-specific 194
 
 ## References and production settings
 
+- **REF-CIV-EGY-CHILD-COMPARATORS:** The approved related civilian concepts listed below are project-style comparators only, not historical evidence for a child's clothing or appearance. No child-specific 1948 source is established; this limitation is recorded in `research/source_register.csv`.
 - Catalog identity and unknowns: `00_Project_Control/Character_Master_List.json`, `CIV_EGY_1948_CHILD_A01`.
 - Closest approved visual examples: `CIV_EGY_1948_MALE_ADULT_A01` v002, `CIV_EGY_1948_FEMALE_ADULT_A01` v001 and `CIV_EGY_1948_OLDER_ADULT_A01` v001. Their approved briefs document their historical limitations.
 - Those three approved PNGs measure **1024 × 1536 pixels (2:3)**. This is an observed output size, not a verified original generation setting or a guarantee of the next tool's output dimensions.

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "characterId": "CIV_EGY_1948_CHILD_A01",
+  "rigType": "biped",
+  "expectedActions": [
+    {
+      "actionId": 0,
+      "name": "Idle",
+      "key": "Idle",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 30,
+      "name": "Casual Walk",
+      "key": "Casual_Walk",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 14,
+      "name": "Run 2",
+      "key": "Run_02",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 28,
+      "name": "Big Wave Hello",
+      "key": "Big_Wave_Hello",
+      "rigType": "biped",
+      "verified": true
+    }
+  ],
+  "inputs": [
+    {
+      "path": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\civilians\\CIV_EGY_1948_CHILD_A01\\Animation\\CIV_EGY_1948_CHILD_A01_ANIMATED_v001.glb",
+      "actionIds": [
+        0,
+        30,
+        14,
+        28
+      ]
+    }
+  ]
+}

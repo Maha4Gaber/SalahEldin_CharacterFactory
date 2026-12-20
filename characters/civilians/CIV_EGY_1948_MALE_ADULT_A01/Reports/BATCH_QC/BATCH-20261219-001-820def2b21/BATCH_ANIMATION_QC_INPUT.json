@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0",
+  "characterId": "CIV_EGY_1948_MALE_ADULT_A01",
+  "rigType": "biped",
+  "expectedActions": [
+    {
+      "actionId": 0,
+      "name": "Idle",
+      "key": "Idle",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 30,
+      "name": "Casual Walk",
+      "key": "Casual_Walk",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 28,
+      "name": "Big Wave Hello",
+      "key": "Big_Wave_Hello",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 56,
+      "name": "Stand and Chat",
+      "key": "Stand_and_Chat",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 341,
+      "name": "Walk Slowly and Look Around",
+      "key": "Walk_Slowly_and_Look_Around",
+      "rigType": "biped",
+      "verified": true
+    }
+  ],
+  "inputs": [
+    {
+      "path": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\civilians\\CIV_EGY_1948_MALE_ADULT_A01\\Animation\\CIV_EGY_1948_MALE_ADULT_A01_ANIMATED_v001.glb",
+      "actionIds": [
+        0,
+        30,
+        28,
+        56,
+        341
+      ]
+    }
+  ]
+}

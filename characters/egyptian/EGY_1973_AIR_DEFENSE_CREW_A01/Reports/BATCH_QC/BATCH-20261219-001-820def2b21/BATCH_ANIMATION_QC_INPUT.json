@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "characterId": "EGY_1973_AIR_DEFENSE_CREW_A01",
+  "rigType": "biped",
+  "expectedActions": [
+    {
+      "actionId": 0,
+      "name": "Idle",
+      "key": "Idle",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 30,
+      "name": "Casual Walk",
+      "key": "Casual_Walk",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 14,
+      "name": "Run 2",
+      "key": "Run_02",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 341,
+      "name": "Walk Slowly and Look Around",
+      "key": "Walk_Slowly_and_Look_Around",
+      "rigType": "biped",
+      "verified": true
+    }
+  ],
+  "inputs": [
+    {
+      "path": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1973_AIR_DEFENSE_CREW_A01\\Animation\\EGY_1973_AIR_DEFENSE_CREW_A01_ANIMATED_v001.glb",
+      "actionIds": []
+    }
+  ]
+}

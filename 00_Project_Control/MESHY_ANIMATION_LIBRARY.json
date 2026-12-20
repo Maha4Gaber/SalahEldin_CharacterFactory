@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "provider": "Meshy",
+  "api_version": "v2",
+  "endpoint": "GET /v2/animations/library",
+  "verified_on": "2026-12-19",
+  "response_http_status": 200,
+  "library_action_count": 804,
+  "biped_action_count": 677,
+  "quadruped_action_count": 127,
+  "snapshot_scope": "Exact actions assigned to the eligible 14-character batch profiles; this is not a full library export.",
+  "actions": [
+    {
+      "action_id": 0,
+      "name": "Idle",
+      "key": "Idle",
+      "category": "DailyActions",
+      "sub_category": "Idle",
+      "rig_type": "biped"
+    },
+    {
+      "action_id": 14,
+      "name": "Run 2",
+      "key": "Run_02",
+      "category": "WalkAndRun",
+      "sub_category": "Running",
+      "rig_type": "biped"
+    },
+    {
+      "action_id": 28,
+      "name": "Big Wave Hello",
+      "key": "Big_Wave_Hello",
+      "category": "DailyActions",
+      "sub_category": "Interacting",
+      "rig_type": "biped"
+    },
+    {
+      "action_id": 30,
+      "name": "Casual Walk",
+      "key": "Casual_Walk",
+      "category": "WalkAndRun",
+      "sub_category": "Walking",
+      "rig_type": "biped"
+    },
+    {
+      "action_id": 56,
+      "name": "Stand and Chat",
+      "key": "Stand_and_Chat",
+      "category": "DailyActions",
+      "sub_category": "Interacting",
+      "rig_type": "biped"
+    },
+    {
+      "action_id": 178,
+      "name": "Hit Reaction",
+      "key": "Hit_Reaction",
+      "category": "Fighting",
+      "sub_category": "GettingHit",
+      "rig_type": "biped"
+    },
+    {
+      "action_id": 341,
+      "name": "Walk Slowly and Look Around",
+      "key": "Walk_Slowly_and_Look_Around",
+      "category": "DailyActions",
+      "sub_category": "LookingAround",
+      "rig_type": "biped"
+    },
+    {
+      "action_id": 524,
+      "name": "Cautious Crouch Walk Forward",
+      "key": "Cautious_Crouch_Walk_Forward",
+      "category": "WalkAndRun",
+      "sub_category": "CrouchWalking",
+      "rig_type": "biped"
+    },
+    {
+      "action_id": 553,
+      "name": "Elderly Shaky Walk",
+      "key": "Elderly_Shaky_Walk",
+      "category": "WalkAndRun",
+      "sub_category": "Walking",
+      "rig_type": "biped"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0",
+  "characterId": "EGY_1973_AIR_DEFENSE_CREW_A01",
+  "blenderVersion": "3.6.23",
+  "status": "NEEDS_VISUAL_REVIEW",
+  "automatedStatus": "PASS",
+  "expectedActionCount": 0,
+  "foundActionCount": 0,
+  "perInput": [
+    {
+      "inputPath": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1973_AIR_DEFENSE_CREW_A01\\Animation\\EGY_1973_AIR_DEFENSE_CREW_A01_ANIMATED_v001.glb",
+      "inputSha256": "7d651595b6573b01a242c6e4bd6b786f7b7ab8cbc234d1bcc3d64cf30e187cd7",
+      "armatureInventory": {
+        "armatureCount": 1,
+        "armatures": [
+          {
+            "name": "Armature",
+            "boneCount": 28,
+            "rootBones": [
+              "mixamorig:Hips"
+            ],
+            "poseBoneCount": 28
+          }
+        ],
+        "meshCount": 1,
+        "meshBindings": [
+          {
+            "mesh": "geometry_0",
+            "armatureModifiers": [
+              "Armature"
+            ],
+            "parentedToArmature": true,
+            "vertexGroupCount": 28,
+            "boundToArmature": true
+          }
+        ],
+        "hierarchyStructuralCheck": "PASS"
+      },
+      "importedActions": [
+        "Casual_Walk_Armature",
+        "Idle_Armature",
+        "Run_02_Armature",
+        "Walk_Slowly_and_Look_Around_Armature"
+      ],
+      "expectedActionCount": 0,
+      "animationResults": [],
+      "hardFailures": [],
+      "contactSheets": []
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "visualLimitations": [
+    "Automated bounds and deformation heuristics do not prove clothing appearance or absence of clipping.",
+    "Semantic equipment attachment and weapon alignment require human visual review.",
+    "Contact sheets are evidence for review; no automatic visual acceptance is recorded."
+  ],
+  "overview": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1973_AIR_DEFENSE_CREW_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\BATCH_ANIMATION_OVERVIEW.svg",
+  "inventoryCsv": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1973_AIR_DEFENSE_CREW_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\BATCH_ANIMATION_INVENTORY.csv",
+  "completedAt": "2026-12-19T23:33:16.375502Z"
+}

@@ -1,8 +1,10 @@
 # Batch Production Authorization Policy
 
-No production or delivery approval is active in the v4 manifest. The batch
-controller now implements the approval binding described here, but the current
-16-character estimate is unknown and therefore cannot be authorized.
+Production approval for the exact eligible subset of `BATCH-20261219-001` has
+been consumed. The authorization covered 14 eligible IDs up to 816 credits;
+actual spend was 483 credits. The post-production live balance is 921 credits.
+The 483-credit estimate and original 1,404-credit balance remain pre-production
+evidence. Git/LFS delivery and any further paid production are not authorized.
 
 ## Required approval record
 
@@ -25,8 +27,8 @@ command is separate and must not be used for batch authorization.
 
 ## Safety rules
 
-- This document, the earlier A01 approval, and any inferred intent do not
-  authorize paid work.
+- Only the exact recorded batch authorization authorizes paid work; this
+  document, the earlier A01 approval, and inferred intent do not.
 - Approval is invalid if the manifest, IDs, costs, operations, action IDs, or
   configuration changes.
 - The approved maximum is a hard stop, not an estimate target.
@@ -36,5 +38,6 @@ command is separate and must not be used for batch authorization.
   scope automatically.
 - No Git push is authorized by a production-only approval unless delivery is
   explicitly included.
-- Batch tests use a fake runner only. They do not prove that a real Meshy CLI
-  task request is supported or authorize a live task.
+- Batch tests use a fake runner. Real task records are reconciled individually
+  against the CLI journal and remote task API; neither tests nor this policy
+  authorize work outside the recorded scope.

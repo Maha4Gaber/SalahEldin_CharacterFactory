@@ -7,7 +7,7 @@
 **الإصدار:** 1.2\
 **الأدوات:** Meshy AI + Blender + GitHub Copilot + Three.js
 
-> **Official workflow update — Project Plan v4.0 (2026-12-19):** Phase 5 — 3D Character Production is active. Reference-image production is paused and may resume at any time, but no new reference image may be generated until the user explicitly resumes that phase. Only the user's exact batch Character IDs may be considered; queue membership never authorizes production. A generalized controller is implemented and fake-tested, but the recorded 16-character batch is blocked: 0/16 production-ready and its total estimate is unknown. The v4 gates below override older instructions in this guide.
+> **Official workflow update — Project Plan v4.0 (2026-12-19):** Phase 5 — 3D Character Production is active; reference-image production remains paused and resumable. Of the exact 16-ID batch, 14 eligible characters completed their Meshy workflows for 483 credits (the 816-credit authorization is consumed); two blocked IDs remain excluded. The post-production live balance is 921 credits. Blender 3.6 QC checked all 63 configured actions across the 14 characters: 63/63 mapped, seven frames per action, 504 screenshots, 63 contact sheets, and 14 overviews. Automated checks had no failures or geometry flags, but all 14 characters remain `NEEDS_VISUAL_REVIEW`; visual appearance, clothing, and equipment fit are not automatically accepted. No character is in Completed. Consult the task checkpoint for report paths. The v4 gates below override older instructions in this guide.
 
 هذا الدليل هو مرجع التشغيل العملي لإنتاج شخصية جديدة، من تجهيز المراجع
 والصور إلى توليد المجسم وتنظيفه وفحصه وتصديره للعبة.
@@ -38,7 +38,7 @@
 8.  افحصي GLB والهيكل والحركة بصريًا وتقنيًا باستخدام Blender 3.6، ثم قدمي الأدلة للمستخدم.
 9.  لا تضعي الشخصية في Completed إلا بعد اجتياز QC وموافقة المستخدم. لا تنتقلي تلقائيًا إلى دفعة أخرى.
 
-**حالة التنفيذ الحالية:** controller الدفعات موجود في `scripts/batch-production.mjs`، لكن الدفعة الحالية غير مؤهلة للإنتاج: 14 مرجعًا معتمدًا وبصماتها صحيحة، و0 من 16 شخصية جاهزة، مع نقص في سجل المصادر وإعدادات rig/actions. شغّلي أوامر الفحص المحلي فقط؛ لا تفحصي الرصيد ولا تبدئي الإنتاج المدفوع حتى اكتمال الأهلية والتكلفة وموافقة المستخدم.
+**حالة التنفيذ الحالية:** اكتمل الإنتاج المدفوع للشخصيات الـ14 المؤهلة في `BATCH-20261219-001` بتكلفة إجمالية 483 رصيدًا، وانتهى التفويض المحدد بسقف 816. الرصيد المباشر بعد الإنتاج 921. اكتمل QC آليًا لـ63 حركة؛ لم تُسجل إخفاقات آلية، لكن الشخصيات الـ14 كلها `NEEDS_VISUAL_REVIEW` وتحتاج مراجعة بشرية للمظهر والملابس والمعدات. لا تعتمدي أي شخصية ولا تنقليها إلى Completed قبل المراجعة والموافقة. لا تعيدي إرسال المهام ولا تبدئي إنتاجًا مدفوعًا جديدًا دون تفويض جديد.
 
 ------------------------------------------------------------------------
 
@@ -823,21 +823,24 @@ Keep the approved reference in `Reference/`, the untouched generated GLB in `Gen
 - مرجع العمل هو `00_Project_Control/Project_Plan_v4.md` و
   `00_Project_Control/AUTONOMOUS_BATCH_PRODUCTION_WORKFLOW.md`.
 - الدفعة `BATCH-20261219-001` موثقة في
-  `00_Project_Control/Character_3D_Batch_Manifest.json`. نتيجة الفحص الحالية:
-  14 مرجعًا معتمدًا ببصمات صحيحة، 7 فجوات في سجل المصادر، كل الملفات
-  الشخصية الستة عشر تحتاج تحقق rig/actions، وشخصيتان محجوبتان بسبب ID أو
-  queue/reference. التكلفة الإجمالية `UNKNOWN` ولا يوجد رصيد مباشر مسجل.
-- استخدمي `npm.cmd run batch:preflight` و`npm.cmd run batch:estimate`
-  للفحوصات المحلية غير المدفوعة. لا تشغلي `batch:balance` إلا بعد اكتمال
-  التكلفة وطلب المستخدم لفحص مباشر. لا تشغلي `batch:authorize` أو
-  `batch:produce` قبل موافقة صريحة مرتبطة بالـ manifest والميزانية.
+  `00_Project_Control/Character_3D_Batch_Manifest.json`. اكتمل إنتاج 14
+  شخصية مؤهلة بتكلفة فعلية 483 رصيدًا من سقف 816؛ الشخصيتان المحجوبتان
+  بقيتا مستبعدتين. الرصيد المباشر بعد الإنتاج 921. التفويض مستهلك؛ أي عمل
+  مدفوع لاحق يحتاج تفويضًا جديدًا.
+- استخدمي `npm.cmd run batch:status -- --batch-id BATCH-20261219-001`
+  لمراجعة الحالة، ومسارات QC الدقيقة. اكتمل فحص 63 حركة في Blender 3.6.23
+  مع 63 مطابقة و441 عينة زمنية و504 صور؛ جميع الشخصيات تحتاج مراجعة بصرية.
+  لا تعيدي تشغيل مدفوعات أو `batch:resume` لهذا الطلب بعد استهلاك التفويض.
+- الـ manifest ثابت؛ لا تعدليه ولا تستبدلي الشخصيات المحجوبة. لا تبدئي
+  دفعة أخرى، ولا تشتري رصيدًا، ولا تغيري الاشتراك، ولا ترفعي إلى GitHub
+  دون تفويض منفصل.
 - منفذ A01 القديم `scripts/3d-production.mjs` ليس بديلًا عن controller
-  الدفعات. اختبارات controller الدفعات تعمل على fake runner فقط ولا تثبت
-  توافق Meshy CLI الفعلي.
+  الدفعات. اختبارات controller تستخدم fake runner؛ سجل المهام الحي وتقارير
+  Blender لا يمنحان قبولًا بصريًا أو نهائيًا.
 - التسليم إلى Git/LFS له موافقة منفصلة. سجل التحقق بعد الدفع محلي فقط ولا
   يغير ملفات manifest أو تفويض الإنتاج بعد إنشاء commit.
-- لا رفع إلى GitHub أثناء إعداد الخطة. راجعي سياسة LFS والتسليم المنفصلة قبل
-  أي دفع لاحق.
+- لا تصنفي الشخصية مكتملة قبل Blender 3.6 QC ومراجعة المستخدم؛ لا تنتقلي
+  تلقائيًا إلى الدفعة التالية بعد اعتماد الشخصية.
 
 ------------------------------------------------------------------------
 

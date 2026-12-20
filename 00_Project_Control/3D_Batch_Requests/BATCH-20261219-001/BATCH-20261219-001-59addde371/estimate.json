@@ -97,13 +97,14 @@
   "authorizationReady": false,
   "authorizationBlockers": [
     "UNKNOWN_OR_UNVERIFIED_REQUIRED_COST",
-    "PREFLIGHT_BLOCKED",
-    "LIVE_MESHY_BALANCE_NOT_CHECKED"
+    "PREFLIGHT_BLOCKED"
   ],
   "balance": {
-    "status": "NOT_CHECKED",
-    "availableCredits": null,
-    "observedAt": null
+    "status": "LIVE_VERIFIED",
+    "availableCredits": 1404,
+    "observedAt": "2026-12-19T22:38:27.627Z",
+    "responseSha256": "2e6cfa46f8cdffc5061b7b933b77ea072bda517253db45a956e6ef19682edb08",
+    "source": "OFFICIAL_MESHY_CLI_BALANCE_GET"
   },
   "perCharacter": [
     {

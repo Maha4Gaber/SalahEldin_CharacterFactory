@@ -1,0 +1,2082 @@
+{
+  "schemaVersion": "1.0",
+  "batchId": "BATCH-20261219-001",
+  "characterIds": [
+    "EGY_1973_AIR_DEFENSE_CREW_A01",
+    "EGY_1948_INFANTRY_NCO_A01",
+    "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+    "EGY_1979_1989_FIELD_MEDIC_A01",
+    "POL_EGY_1973_PATROL_OFFICER_A01",
+    "GBR_1956_PARATROOPER_A01",
+    "GBR_1956_INFANTRY_OFFICER_A01",
+    "ISR_1948_INFANTRY_SOLDIER_A01",
+    "ISR_1967_ARMORED_TANK_CREW_A01",
+    "ISR_1973_SIGNAL_OPERATOR_A01",
+    "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+    "CIV_EGY_1948_CHILD_A01",
+    "CIV_EGY_1948_MALE_ADULT_A01",
+    "CIV_EGY_1948_OLDER_ADULT_A01",
+    "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB",
+    "CIV_ISR_1967_OLDER_ADULT_A01"
+  ],
+  "eligibleCharacterIds": [
+    "EGY_1973_AIR_DEFENSE_CREW_A01",
+    "EGY_1948_INFANTRY_NCO_A01",
+    "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+    "EGY_1979_1989_FIELD_MEDIC_A01",
+    "POL_EGY_1973_PATROL_OFFICER_A01",
+    "GBR_1956_PARATROOPER_A01",
+    "GBR_1956_INFANTRY_OFFICER_A01",
+    "ISR_1948_INFANTRY_SOLDIER_A01",
+    "ISR_1967_ARMORED_TANK_CREW_A01",
+    "ISR_1973_SIGNAL_OPERATOR_A01",
+    "CIV_EGY_1948_CHILD_A01",
+    "CIV_EGY_1948_MALE_ADULT_A01",
+    "CIV_EGY_1948_OLDER_ADULT_A01",
+    "CIV_ISR_1967_OLDER_ADULT_A01"
+  ],
+  "excludedCharacterIds": [
+    "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+    "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB"
+  ],
+  "partial": true,
+  "operationsByCharacter": [
+    {
+      "characterId": "EGY_1973_AIR_DEFENSE_CREW_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "EGY_1948_INFANTRY_NCO_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            524,
+            178
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              524,
+              178
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            524,
+            178
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              524,
+              178
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "EGY_1979_1989_FIELD_MEDIC_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "POL_EGY_1973_PATROL_OFFICER_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            341,
+            56
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              341,
+              56
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "GBR_1956_PARATROOPER_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            524,
+            178
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              524,
+              178
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "GBR_1956_INFANTRY_OFFICER_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "ISR_1948_INFANTRY_SOLDIER_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            524,
+            178
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              524,
+              178
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "ISR_1967_ARMORED_TANK_CREW_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "ISR_1973_SIGNAL_OPERATOR_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            341,
+            56
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              341,
+              56
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+      "operations": []
+    },
+    {
+      "characterId": "CIV_EGY_1948_CHILD_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            28
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              28
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "CIV_EGY_1948_MALE_ADULT_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            28,
+            56,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              28,
+              56,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "CIV_EGY_1948_OLDER_ADULT_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            553,
+            341,
+            56
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              553,
+              341,
+              56
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    },
+    {
+      "characterId": "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB",
+      "operations": []
+    },
+    {
+      "characterId": "CIV_ISR_1967_OLDER_ADULT_A01",
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            553,
+            341,
+            56
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              553,
+              341,
+              56
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ]
+    }
+  ],
+  "totalCredits": 483,
+  "publishedSnapshotCredits": 483,
+  "profileFingerprint": "e49a56c57ce313f1a23ed2e2d641bd1188014bb4c4ed71110e2f0826d728a09e",
+  "preflightFingerprint": "f4579e1955138081151ffbda6ab160a017d12c456bab93d0e51a1b48365ed9ce",
+  "createdAt": "2026-12-19T22:45:49.467Z",
+  "requestId": "BATCH-20261219-001-820def2b21",
+  "planHash": "820def2b21b55f945e631957c778c240b33e8b8e0bfdcd7301eb557784d02864",
+  "costingReady": true,
+  "preflightReady": true,
+  "authorizationReady": true,
+  "authorizationBlockers": [],
+  "balance": {
+    "status": "LIVE_VERIFIED",
+    "availableCredits": 1404,
+    "observedAt": "2026-12-19T22:46:18.177Z",
+    "responseSha256": "2e6cfa46f8cdffc5061b7b933b77ea072bda517253db45a956e6ef19682edb08",
+    "source": "OFFICIAL_MESHY_CLI_BALANCE_GET"
+  },
+  "perCharacter": [
+    {
+      "characterId": "EGY_1973_AIR_DEFENSE_CREW_A01",
+      "status": "VERIFIED",
+      "totalCredits": 33,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 33,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 33,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          14,
+          341
+        ],
+        "actionCount": 4,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "EGY_1948_INFANTRY_NCO_A01",
+      "status": "VERIFIED",
+      "totalCredits": 36,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 36,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 36,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            524,
+            178
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              524,
+              178
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          14,
+          524,
+          178
+        ],
+        "actionCount": 5,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+      "status": "VERIFIED",
+      "totalCredits": 36,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 36,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 36,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            524,
+            178
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              524,
+              178
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          14,
+          524,
+          178
+        ],
+        "actionCount": 5,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "EGY_1979_1989_FIELD_MEDIC_A01",
+      "status": "VERIFIED",
+      "totalCredits": 33,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 33,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 33,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          14,
+          341
+        ],
+        "actionCount": 4,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "POL_EGY_1973_PATROL_OFFICER_A01",
+      "status": "VERIFIED",
+      "totalCredits": 33,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 33,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 33,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            341,
+            56
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              341,
+              56
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          341,
+          56
+        ],
+        "actionCount": 4,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "GBR_1956_PARATROOPER_A01",
+      "status": "VERIFIED",
+      "totalCredits": 36,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 36,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 36,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            524,
+            178
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              524,
+              178
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          14,
+          524,
+          178
+        ],
+        "actionCount": 5,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "GBR_1956_INFANTRY_OFFICER_A01",
+      "status": "VERIFIED",
+      "totalCredits": 33,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 33,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 33,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          14,
+          341
+        ],
+        "actionCount": 4,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "ISR_1948_INFANTRY_SOLDIER_A01",
+      "status": "VERIFIED",
+      "totalCredits": 36,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 36,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 36,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            524,
+            178
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              524,
+              178
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          14,
+          524,
+          178
+        ],
+        "actionCount": 5,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "ISR_1967_ARMORED_TANK_CREW_A01",
+      "status": "VERIFIED",
+      "totalCredits": 33,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 33,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 33,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          14,
+          341
+        ],
+        "actionCount": 4,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "ISR_1973_SIGNAL_OPERATOR_A01",
+      "status": "VERIFIED",
+      "totalCredits": 33,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 33,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 33,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            341,
+            56
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              341,
+              56
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          341,
+          56
+        ],
+        "actionCount": 4,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+      "status": "EXCLUDED",
+      "totalCredits": null,
+      "operations": [],
+      "excludedFromSpend": true,
+      "blockers": [
+        "NOT_IN_ACTIVE_3D_QUEUE_OR_DEFERRED",
+        "REFERENCE_EXISTS_BUT_NOT_APPROVED",
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ]
+    },
+    {
+      "characterId": "CIV_EGY_1948_CHILD_A01",
+      "status": "VERIFIED",
+      "totalCredits": 33,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 33,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 33,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 4,
+          "credits": 12,
+          "publishedSnapshotCredits": 12,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            14,
+            28
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              14,
+              28
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          14,
+          28
+        ],
+        "actionCount": 4,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "CIV_EGY_1948_MALE_ADULT_A01",
+      "status": "VERIFIED",
+      "totalCredits": 36,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 36,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 36,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            28,
+            56,
+            341
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              28,
+              56,
+              341
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          28,
+          56,
+          341
+        ],
+        "actionCount": 5,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "CIV_EGY_1948_OLDER_ADULT_A01",
+      "status": "VERIFIED",
+      "totalCredits": 36,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 36,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 36,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            553,
+            341,
+            56
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              553,
+              341,
+              56
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          553,
+          341,
+          56
+        ],
+        "actionCount": 5,
+        "taskCount": 1
+      }
+    },
+    {
+      "characterId": "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB",
+      "status": "EXCLUDED",
+      "totalCredits": null,
+      "operations": [],
+      "excludedFromSpend": true,
+      "blockers": [
+        "CHARACTER_ID_NOT_IN_MASTER_CATALOG",
+        "NOT_IN_ACTIVE_3D_QUEUE_OR_DEFERRED",
+        "REFERENCE_EXISTS_BUT_NOT_APPROVED",
+        "CHARACTER_BRIEF_MISSING",
+        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
+        "CHARACTER_CONFIGURATION_INCOMPLETE"
+      ]
+    },
+    {
+      "characterId": "CIV_ISR_1967_OLDER_ADULT_A01",
+      "status": "VERIFIED",
+      "totalCredits": 36,
+      "pricingBasis": "VERIFIED_STANDALONE_OPERATIONS",
+      "combinedWorkflowPrice": null,
+      "standaloneTotalCredits": 36,
+      "calibrationComparison": null,
+      "publishedSnapshotCredits": 36,
+      "optionalOperations": [],
+      "optionalTotalCredits": 0,
+      "operations": [
+        {
+          "operation": "image-to-3d",
+          "count": 1,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "configuration": {
+            "aiModel": "meshy-t2.5",
+            "textureModel": "meshy-n1",
+            "targetPolycount": 15000,
+            "outputFormat": "glb"
+          }
+        },
+        {
+          "operation": "rigging-check",
+          "count": 1,
+          "credits": 1,
+          "publishedSnapshotCredits": 1,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "rigging",
+          "count": 1,
+          "credits": 5,
+          "publishedSnapshotCredits": 5,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing"
+        },
+        {
+          "operation": "animation",
+          "count": 5,
+          "credits": 15,
+          "publishedSnapshotCredits": 15,
+          "pricingStatus": "OFFICIAL_PUBLISHED_PRICE",
+          "priceSource": "https://docs.meshy.ai/en/api/pricing",
+          "actionIds": [
+            0,
+            30,
+            553,
+            341,
+            56
+          ],
+          "taskGroups": [
+            [
+              0,
+              30,
+              553,
+              341,
+              56
+            ]
+          ],
+          "rigType": "biped",
+          "maxActionsPerTask": 10
+        }
+      ],
+      "rigType": "biped",
+      "animationPackage": {
+        "verified": true,
+        "actionIds": [
+          0,
+          30,
+          553,
+          341,
+          56
+        ],
+        "actionCount": 5,
+        "taskCount": 1
+      }
+    }
+  ]
+}

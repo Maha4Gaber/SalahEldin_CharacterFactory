@@ -1,5 +1,61 @@
 # Batch Production Log
 
+## 2026-12-19 — Authorized production and Blender QC complete
+
+- All 14 eligible characters completed their authorized Meshy workflows.
+  Published estimate and actual spend: 483 credits. Authorization ceiling:
+  816 credits, consumed. Post-production official balance: 921 credits.
+- Total paid tasks: 56 (14 Image-to-3D, 14 rigging checks, 14 riggings,
+  14 animation requests). No retry was submitted. Two blocked manifest IDs
+  stayed excluded.
+- The two CLI response parsing mismatches were reconciled against accepted
+  operation-journal entries and remote task GETs. Existing task IDs were
+  reused; each animation task's rig parent and action IDs were verified and
+  recorded. No duplicate paid task was created.
+- All 14 generation, rigged, and animated GLBs passed the controller's
+  structural checks. Blender `3.6.23` QC verified 63/63 expected animation
+  actions, with 7 frames/action (441 samples). 63 actions passed automated
+  tests; 0 hard failures, errors, or geometry flags.
+- Evidence: 63 contact sheets, 14 overviews, and 504 PNG screenshots.
+  Clothing appearance, clipping, equipment semantics, and final visual quality
+  still require human review. All 14 character states are
+  `NEEDS_VISUAL_REVIEW`; no character was marked completed or accepted.
+- The first QC invocation had no expected action IDs and was superseded by a
+  corrected, versioned report after task-input verification. The status
+  checkpoint points at the corrected report; the initial evidence was
+  preserved, not overwritten.
+- Tests: batch 42/42; A01 9/9. No purchases, subscription changes, Git
+  commits/pushes, or delivery verification.
+
+## 2026-12-19 — Authorized 14-ID execution and task reconciliation
+
+- Manifest: `BATCH-20261219-001`, exact 16 IDs preserved; 14 eligible IDs in
+  spend scope and two blocked IDs excluded. Published estimate 483 credits;
+  authorization ceiling 816 credits.
+- Live balance before production: 1,404. Refreshed balance after the first
+  character's workflow: 1,371.
+- `EGY_1973_AIR_DEFENSE_CREW_A01`: Image-to-3D task
+  `01a2907d-0d29-742e-93ad-eb72848627c3`, 15 credits; rigging check
+  `01a29080-22d6-775b-bd69-2c1b9dc62412`, 1 credit; rigging
+  `01a29080-3c22-7557-b371-e6c8ef28b2a3`, 5 credits; animation group
+  `01a29080-7acc-75e1-84b4-2950f8240e50`, actions 0/30/14/341, 12 credits.
+  Total recorded: 33. Generation, rigged, and animated GLBs exist and passed
+  structural validation; character state is `AWAITING_QC`.
+- First submission's task ID was recovered from the accepted Meshy CLI
+  operation journal and task GET after a CLI envelope parsing gap. The
+  animation ID was similarly recovered; task type `animate` and rig/action
+  inputs were verified. Both were resumed by existing task ID; no duplicate
+  paid task was submitted.
+- Parser regression fixed: accept the API task type `animate`; batch tests
+  pass 40/40.
+- At a later checkpoint, `EGY_1948_INFANTRY_NCO_A01` had an animation task
+  submitted, with 54 credits recorded and 15 reserved for that task. Production
+  continues sequentially; check `batch:status` for the latest task state and
+  balance. No Blender QC or final acceptance yet.
+- The two excluded IDs remain blocked; no substitute used. No new reference
+  image, catalog change, A01 asset modification, purchase, subscription
+  change, Git commit/push, or delivery verification.
+
 ## 2026-12-19 — Generalized controller and 16-ID preflight
 
 - Batch: `BATCH-20261219-001`; exact 16 IDs remain bound to the existing

@@ -36,6 +36,7 @@ No candidate-specific visual detail is historically verified. Clothing and footw
 - **Mission status:** `00_Project_Control/Mission_Link_Pending.md`. Lists the candidate as `HISTORICALLY_RELEVANT; BACKGROUND_CANDIDATE; MISSION_LINK_PENDING; CONFIRMATION_REQUIRED`; no mission is assigned here.
 - **Period scope:** `00_Project_Control/Historical_Period_Matrix.md`. Lists this candidate under 1967 as a background/crowd civilian.
 - Repository searches found no candidate-specific source for this candidate's clothing, appearance, location, community, mission or identity. No external visual evidence is claimed.
+- **REF-CIV-ISR-1967-OLDER-CATALOG:** Internal catalog and period records support classification and date only; they are not appearance evidence. This limitation is recorded in `research/source_register.csv`.
 
 ## Proposed image-generation prompt
 

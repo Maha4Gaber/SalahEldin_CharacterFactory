@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "source_library": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+  "verified_on": "2026-12-19",
+  "published_credits_per_action": 3,
+  "maximum_actions_per_task": 10,
+  "presets": {
+    "military_infantry_unarmed_biped_v1": {
+      "rig_type": "biped",
+      "action_ids": [0, 30, 14, 524, 178],
+      "purpose": "General locomotion and combat-context movement without weapon-specific poses.",
+      "limitations": "No firearm, equipment-interaction, or role-specific action is included. Visual retargeting and clothing deformation require QC."
+    },
+    "military_support_biped_v1": {
+      "rig_type": "biped",
+      "action_ids": [0, 30, 14, 341],
+      "purpose": "General locomotion for support and vehicle-crew concepts.",
+      "limitations": "Does not animate medical, air-defense, or vehicle equipment."
+    },
+    "military_signals_biped_v1": {
+      "rig_type": "biped",
+      "action_ids": [0, 30, 341, 56],
+      "purpose": "General locomotion and non-equipment interaction for a signals-role concept.",
+      "limitations": "No radio-specific interaction is included; the generic radio remains static."
+    },
+    "police_patrol_biped_v1": {
+      "rig_type": "biped",
+      "action_ids": [0, 30, 341, 56],
+      "purpose": "Non-combat movement and interaction for the approved generic police concept.",
+      "limitations": "No period-specific uniform, weapon, or police-equipment action is implied."
+    },
+    "civilian_child_biped_v1": {
+      "rig_type": "biped",
+      "action_ids": [0, 30, 14, 28],
+      "purpose": "Basic idle, locomotion, and greeting for the approved child concept.",
+      "limitations": "The API classifies these actions as biped; child-specific proportions and motion are not independently certified and require visual QC."
+    },
+    "civilian_adult_biped_v1": {
+      "rig_type": "biped",
+      "action_ids": [0, 30, 28, 56, 341],
+      "purpose": "Non-combat locomotion and simple social interaction."
+    },
+    "civilian_older_adult_biped_v1": {
+      "rig_type": "biped",
+      "action_ids": [0, 30, 553, 341, 56],
+      "purpose": "General locomotion with an elderly-specific walk and non-combat interaction.",
+      "limitations": "The elderly walk is an animation category match, not a medical or biographical claim."
+    }
+  }
+}

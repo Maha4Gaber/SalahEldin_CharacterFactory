@@ -11,8 +11,11 @@ npm.cmd run batch:estimate -- --batch-id BATCH-20261219-001
 npm.cmd run batch:status -- --batch-id BATCH-20261219-001
 ```
 
-The current 16-ID manifest is blocked: 0/16 are production-ready and its
-estimate has unknown costs. Local preflight and estimate do not call Meshy.
+The 16-ID manifest has 14 eligible and two excluded IDs. All 14 Meshy
+workflows completed for 483 credits under the 816-credit cap; the approval is
+consumed and the live balance is 921. Blender 3.6 QC completed: 63/63 action
+IDs mapped and passed automated checks, while all 14 characters require
+visual review. Check `batch:status` for per-character report paths.
 Current generated reports are:
 
 - `00_Project_Control/BATCH_16_CHARACTER_PREFLIGHT.json`
@@ -22,12 +25,11 @@ Current generated reports are:
 
 ## Live balance, authorization, and paid operations
 
-`batch:balance` performs a live Meshy balance check; it was not run during this
-update. Do not run it until costs are complete and the user wants a live
-balance check. `batch:authorize` and `batch:produce` are also blocked until
-preflight and costing are ready and the user supplies the exact batch
-authorization. Never use A01's `3d:approve` or `3d:produce` commands for this
-batch.
+The original live balance was 1,404 credits; post-production live balance is
+921. The approval for the exact eligible subset has been consumed. Do not run
+`batch:resume` to launch more paid operations without new explicit approval.
+Never use A01's `3d:approve` or `3d:produce` commands for this batch. QC
+reports are local and do not accept characters or authorize Git/LFS delivery.
 
 ## Separate Git/LFS delivery
 

@@ -19,7 +19,9 @@ import {
   deliverBatch,
   estimateBatch,
   executeBatch,
+  isExpectedMeshyTaskType,
   parseBatchApprovalPhrase,
+  parseCliJson,
   preflightBatch,
   recordVerifiedBatchBalance,
   runBatchQc,
@@ -280,6 +282,30 @@ test("invalid or non-catalog ID is blocked rather than substituted", async () =>
   });
 });
 
+test("partial batch costs and executes only eligible manifest IDs", async () => {
+  const ids = [TEST_IDS[0], TEST_IDS[1]];
+  await withFixture(ids, { unapprovedReferenceId: TEST_IDS[1] }, async ({ root }) => {
+    const { report } = preflightBatch(root, BATCH_ID);
+    assert.deepEqual(report.eligibleCharacterIds, [TEST_IDS[0]]);
+    assert.deepEqual(report.excludedCharacterIds, [TEST_IDS[1]]);
+    assert.equal(report.preflightStatus, "PARTIAL");
+
+    const { estimate } = await setupAuthorized(root, ids, { approvedCredits: 816 });
+    assert.equal(estimate.totalCredits, 51);
+    assert.equal(estimate.perCharacter[0].status, "VERIFIED");
+    assert.equal(estimate.perCharacter[1].status, "EXCLUDED");
+    assert.deepEqual(estimate.eligibleCharacterIds, [TEST_IDS[0]]);
+    assert.deepEqual(estimate.excludedCharacterIds, [TEST_IDS[1]]);
+
+    const runner = createFakeMeshyRunner();
+    const result = await executeBatch(root, BATCH_ID, runner, { maxPolls: 1, pollIntervalMs: 0 });
+    assert.deepEqual(result.characterStates.map((item) => item.status), ["AWAITING_QC", "BLOCKED"]);
+    assert.ok(runner.calls
+      .filter((call) => call.type === "createTask")
+      .every((call) => call.request.characterId === TEST_IDS[0]));
+  });
+});
+
 test("insufficient live balance cannot authorize a batch", async () => {
   await withFixture([TEST_IDS[0]], {}, async ({ root, ids }) => {
     const estimate = estimateBatch(root, BATCH_ID);
@@ -321,7 +347,27 @@ test("unknown rig or animation settings block the estimate", async () => {
     const estimate = estimateBatch(root, BATCH_ID);
     assert.equal(estimate.costingReady, false);
     assert.equal(estimate.totalCredits, null);
-    assert.equal(estimate.perCharacter[0].status, "UNKNOWN");
+    assert.equal(estimate.perCharacter[0].status, "EXCLUDED");
+  });
+});
+
+test("unknown total remains blocked rather than reporting insufficient balance", async () => {
+  const incomplete = buildProfile();
+  incomplete.status = "NEEDS_CONFIGURATION";
+  incomplete.rigType = null;
+  incomplete.animationPackage = null;
+  await withFixture([TEST_IDS[0]], {
+    configById: { [TEST_IDS[0]]: incomplete },
+  }, async ({ root }) => {
+    const estimate = estimateBatch(root, BATCH_ID);
+    assert.equal(estimate.totalCredits, null);
+    const balanced = await recordVerifiedBatchBalance(root, BATCH_ID, {
+      async getBalance() { return { available_credits: 1404 }; },
+    });
+    assert.equal(balanced.authorizationReady, false);
+    assert.equal(balanced.totalCredits, null);
+    assert.ok(!balanced.authorizationBlockers.includes("INSUFFICIENT_LIVE_BALANCE"));
+    assert.equal(batchStatus(root, BATCH_ID).request.status, "BLOCKED");
   });
 });
 
@@ -489,11 +535,58 @@ test("successful Blender QC is recorded but not final-accepted automatically", a
       automatedStatus: "PASS",
       inputs: inputs.length,
       actionCount: actionPackage.actions.length,
+      actionIds: inputs[0].actionIds,
     }));
     assert.equal(result.status, "PASS");
+    assert.deepEqual(result.actionIds, batchStatus(root, BATCH_ID).request.characterStates[0]
+      .tasks.find((task) => task.operation === "animation").actionIds);
     assert.equal(batchStatus(root, BATCH_ID).request.characterStates[0].status, "QC_PASSED");
     const manifest = JSON.parse(readFileSync(path.join(root, "00_Project_Control/Character_3D_Batch_Manifest.json"), "utf8"));
     assert.equal(manifest.final_acceptance, undefined);
+  });
+});
+
+test("batch QC refuses to run when animation task action IDs are missing", async () => {
+  await withFixture([TEST_IDS[0]], {}, async ({ root, ids }) => {
+    await setupAuthorized(root, ids);
+    await executeBatch(root, BATCH_ID, createFakeMeshyRunner(), { maxPolls: 1, pollIntervalMs: 0 });
+    const state = batchStatus(root, BATCH_ID);
+    const animationTask = state.request.characterStates[0].tasks
+      .find((task) => task.operation === "animation");
+    delete animationTask.actionIds;
+    writeFileSync(
+      path.join(root, "00_Project_Control/3D_Batch_Requests", BATCH_ID, state.request.requestId, "status.json"),
+      `${JSON.stringify(state.request, null, 2)}\n`,
+    );
+    let runnerCalled = false;
+    await assert.rejects(
+      () => runBatchQc(root, BATCH_ID, ids[0], async () => {
+        runnerCalled = true;
+        return { status: "PASS" };
+      }),
+      /action IDs are missing/i,
+    );
+    assert.equal(runnerCalled, false);
+  });
+});
+
+test("batch QC can be rerun after a visual-review result without new Meshy tasks", async () => {
+  await withFixture([TEST_IDS[0]], {}, async ({ root, ids }) => {
+    await setupAuthorized(root, ids);
+    const runner = createFakeMeshyRunner();
+    await executeBatch(root, BATCH_ID, runner, { maxPolls: 1, pollIntervalMs: 0 });
+    const review = await runBatchQc(root, BATCH_ID, ids[0], async () => ({
+      status: "NEEDS_VISUAL_REVIEW",
+      automatedStatus: "PASS",
+    }));
+    assert.equal(review.status, "NEEDS_VISUAL_REVIEW");
+    const rerun = await runBatchQc(root, BATCH_ID, ids[0], async ({ inputs }) => ({
+      status: "PASS",
+      automatedStatus: "PASS",
+      inputs: inputs.length,
+    }));
+    assert.equal(rerun.status, "PASS");
+    assert.equal(runner.calls.filter((call) => call.type === "createTask").length, 4);
   });
 });
 
@@ -627,6 +720,34 @@ test("successful fake Git/LFS delivery records exact remote verification", async
     }), /already been verified/i);
     assert.equal(duplicatePushCalled, false);
   });
+});
+
+test("Meshy CLI v2 JSON envelopes are unwrapped and failures stay explicit", () => {
+  const task = { id: "mesh-task-001", status: "PENDING" };
+  const envelope = {
+    schema_version: "meshy.cli/v2",
+    command: "image-to-3d",
+    ok: true,
+    result: { task },
+    error: null,
+  };
+  assert.deepEqual(parseCliJson(JSON.stringify(envelope), "Meshy CLI"), { task });
+  assert.deepEqual(parseCliJson(JSON.stringify(task), "Meshy CLI"), task);
+  assert.throws(
+    () => parseCliJson(JSON.stringify({
+      schema_version: "meshy.cli/v2",
+      ok: false,
+      result: null,
+      error: { message: "Create failed." },
+    }), "Meshy CLI"),
+    /reported failure: Create failed/i,
+  );
+});
+
+test("Meshy animation task type matches the API response, not the CLI command name", () => {
+  assert.equal(isExpectedMeshyTaskType("animation", "animate"), true);
+  assert.equal(isExpectedMeshyTaskType("animation", "animations"), false);
+  assert.equal(isExpectedMeshyTaskType("animation", "rig"), false);
 });
 
 test("approval parser rejects duplicate and malformed IDs", () => {

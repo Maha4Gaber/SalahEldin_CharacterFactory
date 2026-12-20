@@ -470,6 +470,8 @@ def main():
                 "contactSheet": item.get("contactSheet"),
             })
     failures = [failure for result in per_input for failure in result["hardFailures"]]
+    if expected_count == 0:
+        failures.append("No expected animation actions were configured for this QC run.")
     if errors:
         status = "FAIL"
     elif failures or len(all_actions) != expected_count:

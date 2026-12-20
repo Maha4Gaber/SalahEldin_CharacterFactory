@@ -1,0 +1,5 @@
+characterId,name,actionId,status,frameRange,curveCount,keyframePointCount,sampleCount,contactSheet
+EGY_1979_1989_FIELD_MEDIC_A01,Idle,0,PASS,"[0.0, 96.0]",280,11389,7,E:\Games\SalahEldin_CharacterFactory\characters\egyptian\EGY_1979_1989_FIELD_MEDIC_A01\Reports\BATCH_QC\BATCH-20261219-001-820def2b21\Idle_CONTACT_SHEET.svg
+EGY_1979_1989_FIELD_MEDIC_A01,Casual Walk,30,PASS,"[0.0, 100.0]",280,11348,7,E:\Games\SalahEldin_CharacterFactory\characters\egyptian\EGY_1979_1989_FIELD_MEDIC_A01\Reports\BATCH_QC\BATCH-20261219-001-820def2b21\Casual_Walk_CONTACT_SHEET.svg
+EGY_1979_1989_FIELD_MEDIC_A01,Run 2,14,PASS,"[0.0, 16.799999237060547]",280,2300,7,E:\Games\SalahEldin_CharacterFactory\characters\egyptian\EGY_1979_1989_FIELD_MEDIC_A01\Reports\BATCH_QC\BATCH-20261219-001-820def2b21\Run_02_CONTACT_SHEET.svg
+EGY_1979_1989_FIELD_MEDIC_A01,Walk Slowly and Look Around,341,PASS,"[0.0, 571.199951171875]",280,62591,7,E:\Games\SalahEldin_CharacterFactory\characters\egyptian\EGY_1979_1989_FIELD_MEDIC_A01\Reports\BATCH_QC\BATCH-20261219-001-820def2b21\Walk_Slowly_and_Look_Around_CONTACT_SHEET.svg

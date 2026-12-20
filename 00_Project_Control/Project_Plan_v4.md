@@ -2,20 +2,19 @@
 
 ## Project Plan v4.0 — Autonomous Batch Production Preparation
 
-**Status:** Active production plan; batch execution remains gated by preflight
+**Status:** Active conditional production; authorized eligible subset is running
 **Phase:** PHASE 5 — 3D CHARACTER PRODUCTION  
 **Reference-image production:** PAUSED — RESUMABLE AT ANY TIME  
-**Batch state:** Awaiting the user's exact Character ID list  
-**Paid work:** Not authorized by this plan update
+**Batch state:** `BATCH-20261219-001`; 14 Meshy workflows complete, awaiting visual review
+**Paid work:** 483 credits spent under the 816-credit cap; authorization consumed; balance 921
 
 ## 1. Scope and authority
 
 This version governs the exact 16-ID batch recorded in
-`Character_3D_Batch_Manifest.json`. The generalized controller and its
-fake-runner suite are implemented, but this update does not start production,
-spend credits, query the Meshy balance, modify character assets, or push to
-GitHub. The batch is currently blocked by local eligibility and configuration
-gaps.
+`Character_3D_Batch_Manifest.json`. The user authorized autonomous execution
+within an 816-credit ceiling, conditional on verified eligibility, costs, and
+live balance. The controller preserves the exact manifest but estimates and
+executes only individually eligible IDs; blocked IDs remain excluded.
 
 The Master Character Catalog remains the source of truth. Preserve all 139
 records, IDs, references, briefs, source registers, checksums, and historical
@@ -42,7 +41,8 @@ record automatically.
 For each supplied ID, independently verify catalog membership, approved
 reference and checksum, Character Brief, Source Register, production
 eligibility, output paths, existing files, rig type, and verified animation
-package. Keep ineligible characters out of the authorized set and report why.
+package. Preserve the exact manifest; cost and execute only IDs that pass
+preflight, and keep every other ID blocked with its reason recorded.
 
 Before any paid work, produce one batch manifest and one cost report covering
 all included IDs, exact operations, current verified prices, uncertainties,
@@ -81,21 +81,50 @@ The generalized controller is `scripts/batch-production.mjs`; the existing
 `scripts/3d-production.mjs` remains A01-specific. The batch controller supports
 local preflight and estimates, operation-specific pricing, manifest-bound
 approval, sequential checkpointed execution/resume, Blender 3.6 QC, and a
-separately gated Git/LFS delivery flow. Its 36 tests use only a fake runner.
+separately gated Git/LFS delivery flow. Its 40 tests use a fake runner; live
+task reconciliation is separately recorded in the request checkpoint.
 
-The current 16-ID preflight is **blocked: 0 of 16 are production-ready**. It
-found 14 approved references with matching checksums and 14 active queue
-entries, but every profile still lacks verified rig/action configuration;
-seven entries have incomplete source-register coverage, and two IDs are
-blocked by catalog/queue/reference issues. The estimate is `UNKNOWN` for all
-16, with a null total. No balance evidence or production/delivery approval
-exists. Do not run paid work until each blocker is resolved and a new complete
-estimate, fresh balance record, and exact approvals are reviewed.
+The current 16-ID preflight is **partial: 14 of 16 are eligible**. All 14
+approved references have matching checksums; their briefs and source-register
+coverage are present, and their biped profiles use verified Meshy library
+actions. The two excluded IDs remain blocked: the ISR 1990–2011 candidate has
+no approved reference or active/deferred queue entry, and the hijab variant is
+not a Master Catalog ID and has no brief. Neither was substituted.
+
+The verified published-standalone estimate for the 14 eligible IDs is **483
+credits**: 14 Image-to-3D tasks, 14 Rigging Check tasks, 14 biped rigging tasks,
+and 63 animation actions. One animation task per character stays below the
+10-action limit. The pre-production live balance was **1,404 credits**; the
+estimate expected 921 credits after production. The batch is authorized up to
+**816 credits**, leaving 333 credits of unused ceiling above the estimate.
+
+All 14 eligible Meshy workflows have completed for **483 credits**, matching
+the published-price estimate and staying below the 816-credit cap. The
+authorization is consumed. The original balance was 1,404 credits; the
+post-production live balance is **921 credits**. The two blocked IDs remain
+excluded.
+
+Blender 3.6.23 QC is complete for all 14 animated outputs. The QC matched all
+**63 expected action IDs** and sampled seven frames per action (441 action
+samples). It produced 504 front/side screenshots, 63 per-action contact
+sheets, and 14 overviews. All 63 action checks passed; no hard failures,
+runtime errors, or geometry flags were recorded. Clothing appearance,
+clipping, equipment semantics, and visual fidelity still require human review.
+Every character remains `NEEDS_VISUAL_REVIEW`; none is accepted or completed.
+The checkpoint contains task IDs, verified animation inputs, costs, QC
+summaries, and per-character report paths. No further paid task is authorized
+by the consumed approval.
+
+The 30-credit A01 manual workflow remains a user-reported, character-specific
+calibration with unavailable transaction details. It is not applied as a
+generic discount. This batch submits separate API operations priced using the
+published standalone API schedule; account-specific or bundled pricing was
+not independently reconciled.
 
 The Blender 3.6.23 QC script was smoke-tested against a disposable animated
 GLB: it mapped one imported clip, sampled seven frames, rendered eight
 screenshots, and emitted contact-sheet, overview, and report files. No real
-character GLB was processed by the batch QC controller.
+character GLB has yet been processed by the batch QC controller.
 
 ## 6. A01 benchmark and current state
 
@@ -115,9 +144,9 @@ calibration example, not a universal price.
 ## 7. Runtime and delivery readiness
 
 - Node.js `v26.15.0`, npm `10.8.2`; use `npm.cmd` in PowerShell.
-- Meshy CLI `1.2.0`; `meshy.cmd doctor` passes local readiness checks. The
-  doctor reports stored OAuth credentials but skips live OAuth/API checks;
-  this update did not query the balance.
+- Meshy CLI `1.2.0`; a live official CLI balance GET succeeded at 1,404
+  credits. No PowerShell execution-policy or authentication controls were
+  bypassed.
 - Blender `3.6.23` is installed and is the supported automated QC runtime.
 - No Git fetch, commit, push, or remote synchronization was performed for this
   implementation. The worktree contains the controller changes and generated
@@ -128,9 +157,8 @@ calibration example, not a universal price.
 
 ## 8. Next action
 
-Resolve source-register, queue/reference, and per-character rig/action
-configuration blockers for the recorded batch. Re-run preflight and produce
-complete verified costs before any live balance check or approval request.
-Do not treat this plan, the fake-runner tests, or any previous A01 approval as
-production authorization. Do not start production or Git delivery until their
-separate gates pass.
+Review the 14 per-character QC reports/contact sheets and record human visual
+review and any corrections. Do not alter the Master Catalog or substitute
+assets. No further paid production is authorized without a new estimate and
+explicit approval. Do not mark characters completed without visual review
+and user acceptance. Git/LFS delivery remains separately unauthorized.

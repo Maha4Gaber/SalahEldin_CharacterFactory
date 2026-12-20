@@ -1,9 +1,11 @@
 # Autonomous Batch 3D Production Workflow
 
-**Version:** 4.1
-**Current state:** Controller implemented and fake-tested; the recorded
-16-character batch is blocked by preflight. No paid task or live balance query
-has been performed.
+**Version:** 4.2
+**Current state:** The exact 16-ID manifest has 14 eligible and two excluded
+IDs. All 14 Meshy workflows completed for 483 credits under the 816-credit
+authorization, which is consumed. The post-production live balance is 921.
+Blender 3.6 QC verified all 63 actions; all 14 characters require visual
+review and none is completed.
 
 ## Batch lifecycle
 
@@ -36,15 +38,21 @@ has been performed.
 ## Resume behavior
 
 Resume from the manifest and per-character status. Reconcile stored task IDs
-before submitting anything new. A timeout, missing response, or missing file is
-not proof that a paid task failed. Pause on uncertain status and request
-direction; never resubmit automatically.
+before submitting anything new. For a CLI create response without a usable
+task ID, correlate the recorded submission time and operation key with the
+local Meshy operation journal, then verify the exact task through the read-only
+task API. Confirm resource, endpoint, task type, input/parent IDs, action IDs,
+credits, and state before attaching it to the checkpoint. A timeout, missing
+response, or missing file is not proof that a paid task failed. Pause on
+uncertain status; never resubmit automatically.
 
 ## Current batch gate
 
-The 16-ID preflight found 14 approved references with matching checksums and
-14 active entries, but **0 characters are production-ready**. All profiles
-still need verified rig/action configuration, seven entries have source
-register gaps, and two IDs fail catalog/queue/reference checks. The estimate
-total is unknown and no live balance has been checked. Resolve these blockers
-and produce a complete estimate before considering any production approval.
+The 16-ID preflight found 14 production-ready characters and two blockers.
+The 14 authorized workflows used 483 of the 816-credit ceiling, leaving 333
+credits of unused authorization and 921 credits in the account. The two
+blocked IDs remain excluded without substitution. Blender QC matched 63/63
+actions, with seven samples per action, and recorded no hard failures or
+geometry flags. All 14 states are `NEEDS_VISUAL_REVIEW`; review the saved
+reports/contact sheets before any acceptance. The authorization is consumed
+and does not authorize retries, new production, or another batch.

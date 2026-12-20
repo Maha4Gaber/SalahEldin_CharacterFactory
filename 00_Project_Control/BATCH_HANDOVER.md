@@ -2,27 +2,36 @@
 
 ## Current state
 
-- Project phase: PHASE 5 — 3D CHARACTER PRODUCTION.
-- Reference production: PAUSED and resumable.
-- Active manifest: `BATCH-20261219-001`, containing the exact 16 IDs sourced
-  from `characters/first.txt`.
-- Batch status: `PREFLIGHT_BLOCKED`; no production or delivery authorization
-  exists.
-- A01 is not complete; its animation QC needs visual review.
-- The generalized controller is implemented and fake-tested, but the batch
-  remains blocked: 0/16 production-ready, unknown total cost, and no live
-  balance evidence.
+- Project phase: PHASE 5 — 3D CHARACTER PRODUCTION; reference production is
+  paused and resumable.
+- Active manifest: `BATCH-20261219-001`, exact 16-ID manifest unchanged.
+- Preflight: 14 eligible IDs; `ISR_1990_2011_INFANTRY_SOLDIER_A01` and
+  `CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB` remain blocked and excluded.
+- Estimate: 483 published-price credits; actual spend 483 under the 816-credit
+  ceiling. Pre-production balance was 1,404; post-production live balance is
+  921.
+- Batch authorization: consumed for the exact 14 eligible IDs. No further
+  paid production or Git/LFS delivery is authorized.
+- Batch state: `AWAITING_QC`; all 14 character records are
+  `NEEDS_VISUAL_REVIEW`. Automated Blender QC matched all 63 expected
+  animation actions and found no hard failures or geometry flags. Visual
+  appearance, clothing, and equipment fit still require human review.
+- A01 (`EGY_1990_2011_INFANTRY_SOLDIER_A01`) remains outside Completed and
+  needs visual animation QC.
 
-## Before the next batch
+The live per-task checkpoint and balance are authoritative; check
+`npm.cmd run batch:status -- --batch-id BATCH-20261219-001` before acting.
 
-1. Preserve the Master Catalog and all approved assets.
-2. Resolve seven source-register gaps, all per-character rig/action
-   configuration, and catalog/queue/reference blockers.
-3. Re-run local preflight and produce a complete verified estimate.
-4. Only after the user reviews the estimate, separately check live balance and
-   obtain explicit production authorization.
-5. Require a distinct plan-hash approval for any Git/LFS delivery.
-6. Do not launch paid work or push to GitHub while blockers remain.
+## Next actions
+
+1. Review the per-character reports and contact sheets recorded in the
+   checkpoint; assess visual similarity, clothing deformation, clipping, and
+   equipment fit.
+2. Record user review/corrections. Do not move any character to Completed
+   until review and explicit acceptance.
+3. Keep the two blocked IDs excluded; do not begin new paid work without a
+   new estimate and explicit authorization.
+4. Require a distinct plan-hash approval for Git/LFS delivery.
 
 ## Files to consult
 

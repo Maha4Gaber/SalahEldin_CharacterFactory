@@ -2,7 +2,8 @@
 
 ## Readiness
 
-**Controller: implemented and fake-tested. Current batch: blocked.**
+**Controller: implemented; 42 fake-runner tests pass. Current batch: all 14
+authorized Meshy workflows complete; awaiting human visual review.**
 
 The generalized controller is `scripts/batch-production.mjs`; it is separate
 from the A01-specific `scripts/3d-production.mjs`. It supports read-only
@@ -10,12 +11,12 @@ preflight and costing, exact manifest-bound approval, sequential resumable
 execution, non-overwriting versioned outputs, Blender 3.6 QC, final acceptance,
 and separately authorized Git/LFS delivery.
 
-The current 16-character manifest is not production-ready: the latest
-preflight has 0 ready characters, all 16 profiles lack verified rig/action
-configuration, seven source-register gaps remain, and two IDs fail
-catalog/queue/reference checks. The non-billable estimate is unknown for every
-character and has no total. No live balance, paid task, batch authorization, or
-GitHub delivery authorization has been recorded.
+The immutable 16-ID manifest has a partial preflight: 14 eligible IDs and two
+blocked IDs. All authorized workflows used 483 of the 816-credit cap; the
+authorization is consumed. Live balance is 921. Blender 3.6 QC matched 63/63
+actions and reported no automated errors or geometry flags. All 14 characters
+remain `NEEDS_VISUAL_REVIEW`; delivery remains separately gated and
+unauthorized.
 
 ## Implemented safeguards
 
@@ -36,11 +37,14 @@ GitHub delivery authorization has been recorded.
 ## Non-billable verification
 
 Run `npm.cmd run test:batch` for fake-runner tests and `npm.cmd run test:3d`
-for the existing A01 controller suite. Current results: 36/36 and 9/9 passed.
-Blender 3.6.23 was smoke-tested with a disposable animated GLB. These checks do
-not verify real Meshy CLI task compatibility or authorize paid work.
+for the existing A01 controller suite. Current results: 42/42 and 9/9 passed.
+Blender 3.6.23 was smoke-tested with a disposable animated GLB. Live task
+reconciliation also verified the CLI v2 response envelope and API animation
+type `animate`; do not generalize this evidence beyond the recorded tasks.
 
-`npm.cmd run batch:preflight` and `npm.cmd run batch:estimate` are local
-operations. Do not run `batch:balance`, `batch:authorize`, or `batch:produce`
-until the blockers are resolved and the user explicitly approves the reviewed
-estimate. Git delivery remains separately gated.
+`npm.cmd run batch:status -- --batch-id BATCH-20261219-001` is read-only.
+Blender QC requires verified animation task action IDs; it refuses missing or
+mismatched mappings and can be rerun after `NEEDS_VISUAL_REVIEW` without paid
+operations. The 816-credit authorization is consumed. Do not run
+`batch:resume` for additional paid work without new explicit authorization.
+Git delivery remains separately gated.

@@ -1,0 +1,1099 @@
+{
+  "schemaVersion": "1.0",
+  "characterId": "EGY_1948_INFANTRY_NCO_A01",
+  "blenderVersion": "3.6.23",
+  "status": "NEEDS_VISUAL_REVIEW",
+  "automatedStatus": "PASS",
+  "expectedActionCount": 5,
+  "foundActionCount": 5,
+  "perInput": [
+    {
+      "inputPath": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Animation\\EGY_1948_INFANTRY_NCO_A01_ANIMATED_v001.glb",
+      "inputSha256": "a4348b6e18e554edfc82855366a87293cfe39f5ee6f7416e678156bb59f54d1a",
+      "armatureInventory": {
+        "armatureCount": 1,
+        "armatures": [
+          {
+            "name": "Armature",
+            "boneCount": 28,
+            "rootBones": [
+              "mixamorig:Hips"
+            ],
+            "poseBoneCount": 28
+          }
+        ],
+        "meshCount": 1,
+        "meshBindings": [
+          {
+            "mesh": "geometry_0",
+            "armatureModifiers": [
+              "Armature"
+            ],
+            "parentedToArmature": true,
+            "vertexGroupCount": 28,
+            "boundToArmature": true
+          }
+        ],
+        "hierarchyStructuralCheck": "PASS"
+      },
+      "importedActions": [
+        "Casual_Walk_Armature",
+        "Cautious_Crouch_Walk_Forward_Armature",
+        "Hit_Reaction_Armature",
+        "Idle_Armature",
+        "Run_02_Armature"
+      ],
+      "expectedActionCount": 5,
+      "animationResults": [
+        {
+          "status": "PASS",
+          "actionName": "Idle_Armature",
+          "actionId": 0,
+          "frameRange": [
+            0.0,
+            96.0
+          ],
+          "curveCount": 280,
+          "keyframePointCount": 11389,
+          "sampleCount": 7,
+          "samples": [
+            {
+              "frame": 0.0,
+              "percent": 0,
+              "bounds": {
+                "min": [
+                  -0.2147238552570343,
+                  -0.2662980258464813,
+                  -0.005292702000588179
+                ],
+                "max": [
+                  0.20544570684432983,
+                  0.1916157454252243,
+                  0.9117027521133423
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.15755492626861944
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 9.6,
+              "percent": 10,
+              "bounds": {
+                "min": [
+                  -0.20739249885082245,
+                  -0.2726520895957947,
+                  -0.005121799185872078
+                ],
+                "max": [
+                  0.18354839086532593,
+                  0.19176387786865234,
+                  0.9134048223495483
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.14816493024051489
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 24.0,
+              "percent": 25,
+              "bounds": {
+                "min": [
+                  -0.2371695637702942,
+                  -0.23335710167884827,
+                  -0.0036572248209267855
+                ],
+                "max": [
+                  0.2970532476902008,
+                  0.2353450059890747,
+                  0.9084798097610474
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.1741889851711978
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 48.0,
+              "percent": 50,
+              "bounds": {
+                "min": [
+                  -0.31289392709732056,
+                  -0.3288591206073761,
+                  -0.0053184907883405685
+                ],
+                "max": [
+                  0.18000182509422302,
+                  0.23182694613933563,
+                  0.8995755314826965
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.16558499865345633
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 72.0,
+              "percent": 75,
+              "bounds": {
+                "min": [
+                  -0.17462192475795746,
+                  -0.37353089451789856,
+                  -0.006819052156060934
+                ],
+                "max": [
+                  0.12780578434467316,
+                  0.3090168833732605,
+                  0.9180939793586731
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.1994367048848192
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 86.4,
+              "percent": 90,
+              "bounds": {
+                "min": [
+                  -0.26440274715423584,
+                  -0.254032701253891,
+                  -0.005387295503169298
+                ],
+                "max": [
+                  0.20084047317504883,
+                  0.1904408037662506,
+                  0.9122672080993652
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.15128490149500595
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 96.0,
+              "percent": 100,
+              "bounds": {
+                "min": [
+                  -0.21477597951889038,
+                  -0.2663193643093109,
+                  -0.005292580462992191
+                ],
+                "max": [
+                  0.20541253685951233,
+                  0.1916155070066452,
+                  0.9117142558097839
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.15754813870438933
+                }
+              ],
+              "nonFiniteBoneNames": []
+            }
+          ],
+          "geometryFlags": [],
+          "visualReviewRequired": true,
+          "name": "Idle",
+          "key": "Idle",
+          "mappedActionId": 0,
+          "rigType": "biped",
+          "contactSheet": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Idle_CONTACT_SHEET.svg"
+        },
+        {
+          "status": "PASS",
+          "actionName": "Casual_Walk_Armature",
+          "actionId": 30,
+          "frameRange": [
+            0.0,
+            100.0
+          ],
+          "curveCount": 280,
+          "keyframePointCount": 11348,
+          "sampleCount": 7,
+          "samples": [
+            {
+              "frame": 0.0,
+              "percent": 0,
+              "bounds": {
+                "min": [
+                  -0.1713847666978836,
+                  -0.2769370377063751,
+                  0.01007002778351307
+                ],
+                "max": [
+                  0.185641348361969,
+                  0.16745993494987488,
+                  0.9439424276351929
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.14989845124434523
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 10.0,
+              "percent": 10,
+              "bounds": {
+                "min": [
+                  -0.18222510814666748,
+                  -0.12900178134441376,
+                  0.00522015243768692
+                ],
+                "max": [
+                  0.21080544590950012,
+                  0.22596612572669983,
+                  0.9511964917182922
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.1237712862745054
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 25.0,
+              "percent": 25,
+              "bounds": {
+                "min": [
+                  -0.14705035090446472,
+                  -0.13281826674938202,
+                  -0.007990681566298008
+                ],
+                "max": [
+                  0.19901147484779358,
+                  0.23584164679050446,
+                  0.9476298093795776
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.12132985642943792
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 50.0,
+              "percent": 50,
+              "bounds": {
+                "min": [
+                  -0.1351906955242157,
+                  -0.1815352588891983,
+                  0.002854426857084036
+                ],
+                "max": [
+                  0.21133367717266083,
+                  0.12407241761684418,
+                  0.9477515816688538
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.12254885014048109
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 75.0,
+              "percent": 75,
+              "bounds": {
+                "min": [
+                  -0.1657857596874237,
+                  -0.177826926112175,
+                  0.003738241735845804
+                ],
+                "max": [
+                  0.19104814529418945,
+                  0.25124844908714294,
+                  0.9471023082733154
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.13399276123678275
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 90.0,
+              "percent": 90,
+              "bounds": {
+                "min": [
+                  -0.13318705558776855,
+                  -0.16497240960597992,
+                  0.001005779136903584
+                ],
+                "max": [
+                  0.20561060309410095,
+                  0.2201436161994934,
+                  0.9438260197639465
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.14329560213498357
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 100.0,
+              "percent": 100,
+              "bounds": {
+                "min": [
+                  -0.17135579884052277,
+                  -0.2485649436712265,
+                  0.010134800337255001
+                ],
+                "max": [
+                  0.19191867113113403,
+                  0.1452416628599167,
+                  0.9497918486595154
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.13262367935677694
+                }
+              ],
+              "nonFiniteBoneNames": []
+            }
+          ],
+          "geometryFlags": [],
+          "visualReviewRequired": true,
+          "name": "Casual Walk",
+          "key": "Casual_Walk",
+          "mappedActionId": 30,
+          "rigType": "biped",
+          "contactSheet": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Casual_Walk_CONTACT_SHEET.svg"
+        },
+        {
+          "status": "PASS",
+          "actionName": "Run_02_Armature",
+          "actionId": 14,
+          "frameRange": [
+            0.0,
+            16.799999237060547
+          ],
+          "curveCount": 280,
+          "keyframePointCount": 2300,
+          "sampleCount": 7,
+          "samples": [
+            {
+              "frame": 0.0,
+              "percent": 0,
+              "bounds": {
+                "min": [
+                  -0.15934470295906067,
+                  -0.39318370819091797,
+                  0.011831370182335377
+                ],
+                "max": [
+                  0.2402815818786621,
+                  0.36742401123046875,
+                  0.93001788854599
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.3029721259012778
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 1.6799999237060548,
+              "percent": 10,
+              "bounds": {
+                "min": [
+                  -0.16871312260627747,
+                  -0.26817986369132996,
+                  -0.0012939992593601346
+                ],
+                "max": [
+                  0.17076674103736877,
+                  0.23356615006923676,
+                  0.8984843492507935
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.15774409989322918
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 4.199999809265137,
+              "percent": 25,
+              "bounds": {
+                "min": [
+                  -0.18904021382331848,
+                  -0.32004621624946594,
+                  0.019867245107889175
+                ],
+                "max": [
+                  0.17017723619937897,
+                  0.3570454716682434,
+                  0.9174323678016663
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.294022388032566
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 8.399999618530273,
+              "percent": 50,
+              "bounds": {
+                "min": [
+                  -0.19382722675800323,
+                  -0.3746800422668457,
+                  0.03263954818248749
+                ],
+                "max": [
+                  0.1666858047246933,
+                  0.39410778880119324,
+                  0.9290536642074585
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.32876571997959414
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 12.59999942779541,
+              "percent": 75,
+              "bounds": {
+                "min": [
+                  -0.1672411859035492,
+                  -0.4309338629245758,
+                  0.06641608476638794
+                ],
+                "max": [
+                  0.21213112771511078,
+                  0.35149651765823364,
+                  0.9200232625007629
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.3525637495162538
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 15.119999313354493,
+              "percent": 90,
+              "bounds": {
+                "min": [
+                  -0.15830330550670624,
+                  -0.43572190403938293,
+                  0.06909830868244171
+                ],
+                "max": [
+                  0.2538115084171295,
+                  0.4113485515117645,
+                  0.9412320852279663
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.3772173998452705
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 16.799999237060547,
+              "percent": 100,
+              "bounds": {
+                "min": [
+                  -0.15819472074508667,
+                  -0.4063166081905365,
+                  0.025911329314112663
+                ],
+                "max": [
+                  0.2463904768228531,
+                  0.39412716031074524,
+                  0.9366195201873779
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.3318767165203725
+                }
+              ],
+              "nonFiniteBoneNames": []
+            }
+          ],
+          "geometryFlags": [],
+          "visualReviewRequired": true,
+          "name": "Run 2",
+          "key": "Run_02",
+          "mappedActionId": 14,
+          "rigType": "biped",
+          "contactSheet": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Run_02_CONTACT_SHEET.svg"
+        },
+        {
+          "status": "PASS",
+          "actionName": "Cautious_Crouch_Walk_Forward_Armature",
+          "actionId": 524,
+          "frameRange": [
+            0.0,
+            27.200000762939453
+          ],
+          "curveCount": 280,
+          "keyframePointCount": 3431,
+          "sampleCount": 7,
+          "samples": [
+            {
+              "frame": 0.0,
+              "percent": 0,
+              "bounds": {
+                "min": [
+                  -0.30730944871902466,
+                  -0.6834300756454468,
+                  -0.003206771332770586
+                ],
+                "max": [
+                  0.0878085345029831,
+                  0.32389184832572937,
+                  0.7675675749778748
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.30294500164826205
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 2.720000076293945,
+              "percent": 10,
+              "bounds": {
+                "min": [
+                  -0.3612476885318756,
+                  -0.7522690296173096,
+                  0.006720081437379122
+                ],
+                "max": [
+                  0.09062473475933075,
+                  0.23087961971759796,
+                  0.773209273815155
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.2702952499638434
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 6.800000190734863,
+              "percent": 25,
+              "bounds": {
+                "min": [
+                  -0.3905859887599945,
+                  -0.8856896758079529,
+                  0.00693488959223032
+                ],
+                "max": [
+                  0.10837472975254059,
+                  0.07014186680316925,
+                  0.7665478587150574
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.2719345852384302
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 13.600000381469727,
+              "percent": 50,
+              "bounds": {
+                "min": [
+                  -0.38678181171417236,
+                  -1.140615463256836,
+                  -0.006779597140848637
+                ],
+                "max": [
+                  0.11808258295059204,
+                  -0.21601088345050812,
+                  0.7715146541595459
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.3489697216747298
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 20.40000057220459,
+              "percent": 75,
+              "bounds": {
+                "min": [
+                  -0.3208782374858856,
+                  -1.3716665506362915,
+                  -0.016620084643363953
+                ],
+                "max": [
+                  0.09950461238622665,
+                  -0.4113166630268097,
+                  0.7798987627029419
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.4227990508855237
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 24.480000686645507,
+              "percent": 90,
+              "bounds": {
+                "min": [
+                  -0.2789786159992218,
+                  -1.5462729930877686,
+                  -0.010433563962578773
+                ],
+                "max": [
+                  0.08956700563430786,
+                  -0.5579729080200195,
+                  0.7729945182800293
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.3810250654324174
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 27.200000762939453,
+              "percent": 100,
+              "bounds": {
+                "min": [
+                  -0.30489790439605713,
+                  -1.6397311687469482,
+                  -0.005055095534771681
+                ],
+                "max": [
+                  0.08786650002002716,
+                  -0.6333394646644592,
+                  0.7679526209831238
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.307987623369069
+                }
+              ],
+              "nonFiniteBoneNames": []
+            }
+          ],
+          "geometryFlags": [],
+          "visualReviewRequired": true,
+          "name": "Cautious Crouch Walk Forward",
+          "key": "Cautious_Crouch_Walk_Forward",
+          "mappedActionId": 524,
+          "rigType": "biped",
+          "contactSheet": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Cautious_Crouch_Walk_Forward_CONTACT_SHEET.svg"
+        },
+        {
+          "status": "PASS",
+          "actionName": "Hit_Reaction_Armature",
+          "actionId": 178,
+          "frameRange": [
+            0.0,
+            39.20000076293945
+          ],
+          "curveCount": 280,
+          "keyframePointCount": 4736,
+          "sampleCount": 7,
+          "samples": [
+            {
+              "frame": 0.0,
+              "percent": 0,
+              "bounds": {
+                "min": [
+                  -0.41156965494155884,
+                  -0.46704065799713135,
+                  -0.020473696291446686
+                ],
+                "max": [
+                  0.12961876392364502,
+                  0.21433553099632263,
+                  0.9157947897911072
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.4124173793325943
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 3.9200000762939453,
+              "percent": 10,
+              "bounds": {
+                "min": [
+                  -0.26090896129608154,
+                  -0.5041046738624573,
+                  -0.020471645519137383
+                ],
+                "max": [
+                  0.1447041630744934,
+                  0.18523478507995605,
+                  1.009446382522583
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.43658368897071065
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 9.800000190734863,
+              "percent": 25,
+              "bounds": {
+                "min": [
+                  -0.018453113734722137,
+                  -0.5226144194602966,
+                  -0.019928792491555214
+                ],
+                "max": [
+                  0.3319571018218994,
+                  0.16448290646076202,
+                  1.0364007949829102
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.42926023248146034
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 19.600000381469727,
+              "percent": 50,
+              "bounds": {
+                "min": [
+                  0.0487201064825058,
+                  -0.1651115119457245,
+                  -0.013024617917835712
+                ],
+                "max": [
+                  0.8154940605163574,
+                  0.2591095268726349,
+                  0.8952437043190002
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.38128496838036346
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 29.40000057220459,
+              "percent": 75,
+              "bounds": {
+                "min": [
+                  0.08701254427433014,
+                  -0.42740803956985474,
+                  -0.021253768354654312
+                ],
+                "max": [
+                  0.6386610269546509,
+                  0.2648314833641052,
+                  0.9006829261779785
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.36806719363141777
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 35.28000068664551,
+              "percent": 90,
+              "bounds": {
+                "min": [
+                  0.11839714646339417,
+                  -0.46581530570983887,
+                  -0.020589618012309074
+                ],
+                "max": [
+                  0.6639122366905212,
+                  0.22370633482933044,
+                  0.9108770489692688
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.4053536402122386
+                }
+              ],
+              "nonFiniteBoneNames": []
+            },
+            {
+              "frame": 39.20000076293945,
+              "percent": 100,
+              "bounds": {
+                "min": [
+                  0.12706536054611206,
+                  -0.46752631664276123,
+                  -0.02047588676214218
+                ],
+                "max": [
+                  0.6687427163124084,
+                  0.214308500289917,
+                  0.9155623912811279
+                ]
+              },
+              "meshMetrics": [
+                {
+                  "mesh": "geometry_0",
+                  "vertexCount": 11160,
+                  "polygonCount": 15760,
+                  "nonFiniteVertexCount": 0,
+                  "edgeLengthMaximum": 0.4123636057315396
+                }
+              ],
+              "nonFiniteBoneNames": []
+            }
+          ],
+          "geometryFlags": [],
+          "visualReviewRequired": true,
+          "name": "Hit Reaction",
+          "key": "Hit_Reaction",
+          "mappedActionId": 178,
+          "rigType": "biped",
+          "contactSheet": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Hit_Reaction_CONTACT_SHEET.svg"
+        }
+      ],
+      "hardFailures": [],
+      "contactSheets": [
+        [
+          "Idle",
+          "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Idle_CONTACT_SHEET.svg"
+        ],
+        [
+          "Casual_Walk",
+          "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Casual_Walk_CONTACT_SHEET.svg"
+        ],
+        [
+          "Run_02",
+          "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Run_02_CONTACT_SHEET.svg"
+        ],
+        [
+          "Cautious_Crouch_Walk_Forward",
+          "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Cautious_Crouch_Walk_Forward_CONTACT_SHEET.svg"
+        ],
+        [
+          "Hit_Reaction",
+          "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\Hit_Reaction_CONTACT_SHEET.svg"
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "visualLimitations": [
+    "Automated bounds and deformation heuristics do not prove clothing appearance or absence of clipping.",
+    "Semantic equipment attachment and weapon alignment require human visual review.",
+    "Contact sheets are evidence for review; no automatic visual acceptance is recorded."
+  ],
+  "overview": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\BATCH_ANIMATION_OVERVIEW.svg",
+  "inventoryCsv": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\EGY_1948_INFANTRY_NCO_A01\\Reports\\BATCH_QC\\BATCH-20261219-001-820def2b21\\BATCH_ANIMATION_INVENTORY.csv",
+  "completedAt": "2026-12-19T23:39:39.501271Z"
+}

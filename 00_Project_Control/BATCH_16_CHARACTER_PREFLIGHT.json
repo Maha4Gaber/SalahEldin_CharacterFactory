@@ -1,23 +1,45 @@
 {
   "schemaVersion": "1.0",
   "batchId": "BATCH-20261219-001",
-  "checkedAt": "2026-12-19T22:14:27.120Z",
+  "checkedAt": "2026-12-19T22:45:36.199Z",
   "requestedCharacterCount": 16,
   "uniqueCharacterCount": 16,
   "masterCatalogRecordCount": 139,
   "approvedReferenceCount": 14,
   "active3dCount": 14,
   "referenceEligibleCount": 14,
-  "readyCount": 0,
-  "needsConfigurationCount": 7,
-  "missingSourceRegisterCount": 7,
+  "readyCount": 14,
+  "needsConfigurationCount": 0,
+  "missingSourceRegisterCount": 0,
   "missingBriefCount": 0,
   "deferredCount": 0,
   "invalidCatalogIdCount": 1,
   "existingGlbCount": 0,
   "existingTaskCount": 0,
-  "blockedCount": 16,
-  "authorizationReady": false,
+  "blockedCount": 2,
+  "eligibleCharacterIds": [
+    "EGY_1973_AIR_DEFENSE_CREW_A01",
+    "EGY_1948_INFANTRY_NCO_A01",
+    "EGY_1979_1989_INFANTRY_SOLDIER_A01",
+    "EGY_1979_1989_FIELD_MEDIC_A01",
+    "POL_EGY_1973_PATROL_OFFICER_A01",
+    "GBR_1956_PARATROOPER_A01",
+    "GBR_1956_INFANTRY_OFFICER_A01",
+    "ISR_1948_INFANTRY_SOLDIER_A01",
+    "ISR_1967_ARMORED_TANK_CREW_A01",
+    "ISR_1973_SIGNAL_OPERATOR_A01",
+    "CIV_EGY_1948_CHILD_A01",
+    "CIV_EGY_1948_MALE_ADULT_A01",
+    "CIV_EGY_1948_OLDER_ADULT_A01",
+    "CIV_ISR_1967_OLDER_ADULT_A01"
+  ],
+  "excludedCharacterIds": [
+    "ISR_1990_2011_INFANTRY_SOLDIER_A01",
+    "CIV_ISR_1967_FEMALE_ADULT_A01_HIJAB"
+  ],
+  "partial": true,
+  "preflightStatus": "PARTIAL",
+  "authorizationReady": true,
   "characters": [
     {
       "index": 1,
@@ -78,24 +100,70 @@
         "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "military_support_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 14,
+              "name": "Run 2",
+              "key": "Run_02",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 341,
+              "name": "Walk Slowly and Look Around",
+              "key": "Walk_Slowly_and_Look_Around",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "NEEDS_CONFIGURATION"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 2,
@@ -167,24 +235,77 @@
         "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "military_infantry_unarmed_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 14,
+              "name": "Run 2",
+              "key": "Run_02",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 524,
+              "name": "Cautious Crouch Walk Forward",
+              "key": "Cautious_Crouch_Walk_Forward",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 178,
+              "name": "Hit Reaction",
+              "key": "Hit_Reaction",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "NEEDS_CONFIGURATION"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 3,
@@ -236,33 +357,84 @@
           "https://catalog.archives.gov/id/6347656"
         ],
         "matchedUrls": [
-          "https://commons.wikimedia.org/wiki/File:Egyptian_soldiers_line_up_in_a_column_to_await_further_orders_during_Exercise_Bright_Star_%2782_DF-ST-82-10154.jpg"
-        ],
-        "missingUrls": [
+          "https://commons.wikimedia.org/wiki/File:Egyptian_soldiers_line_up_in_a_column_to_await_further_orders_during_Exercise_Bright_Star_%2782_DF-ST-82-10154.jpg",
           "https://catalog.archives.gov/id/6347656"
         ],
-        "ready": false
+        "missingUrls": [],
+        "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "military_infantry_unarmed_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 14,
+              "name": "Run 2",
+              "key": "Run_02",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 524,
+              "name": "Cautious Crouch Walk Forward",
+              "key": "Cautious_Crouch_Walk_Forward",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 178,
+              "name": "Hit Reaction",
+              "key": "Hit_Reaction",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "MISSING_SOURCE_REGISTER"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 4,
@@ -323,24 +495,70 @@
         "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "military_support_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 14,
+              "name": "Run 2",
+              "key": "Run_02",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 341,
+              "name": "Walk Slowly and Look Around",
+              "key": "Walk_Slowly_and_Look_Around",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "NEEDS_CONFIGURATION"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 5,
@@ -388,33 +606,77 @@
           "https://www.rosalux.de/en/news/id/51541/in-egypt-the-police-are-soldiers-for-the-regime"
         ],
         "matchedUrls": [
-          "https://english.ahram.org.eg/NewsContent/1/2/478756/Egypt/Society/In-Photos-Egypt;s-unsung-war-photographers--Immort.aspx"
-        ],
-        "missingUrls": [
+          "https://english.ahram.org.eg/NewsContent/1/2/478756/Egypt/Society/In-Photos-Egypt;s-unsung-war-photographers--Immort.aspx",
           "https://www.rosalux.de/en/news/id/51541/in-egypt-the-police-are-soldiers-for-the-regime"
         ],
-        "ready": false
+        "missingUrls": [],
+        "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "police_patrol_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 341,
+              "name": "Walk Slowly and Look Around",
+              "key": "Walk_Slowly_and_Look_Around",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 56,
+              "name": "Stand and Chat",
+              "key": "Stand_and_Chat",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "MISSING_SOURCE_REGISTER"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 6,
@@ -479,24 +741,77 @@
         "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "military_infantry_unarmed_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 14,
+              "name": "Run 2",
+              "key": "Run_02",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 524,
+              "name": "Cautious Crouch Walk Forward",
+              "key": "Cautious_Crouch_Walk_Forward",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 178,
+              "name": "Hit Reaction",
+              "key": "Hit_Reaction",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "NEEDS_CONFIGURATION"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 7,
@@ -557,24 +872,70 @@
         "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "military_support_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 14,
+              "name": "Run 2",
+              "key": "Run_02",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 341,
+              "name": "Walk Slowly and Look Around",
+              "key": "Walk_Slowly_and_Look_Around",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "NEEDS_CONFIGURATION"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 8,
@@ -635,24 +996,77 @@
         "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "military_infantry_unarmed_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 14,
+              "name": "Run 2",
+              "key": "Run_02",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 524,
+              "name": "Cautious Crouch Walk Forward",
+              "key": "Cautious_Crouch_Walk_Forward",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 178,
+              "name": "Hit Reaction",
+              "key": "Hit_Reaction",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "NEEDS_CONFIGURATION"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 9,
@@ -713,24 +1127,70 @@
         "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "military_support_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 14,
+              "name": "Run 2",
+              "key": "Run_02",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 341,
+              "name": "Walk Slowly and Look Around",
+              "key": "Walk_Slowly_and_Look_Around",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "NEEDS_CONFIGURATION"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 10,
@@ -788,35 +1248,79 @@
           "https://www.timesofisrael.com/the-yom-kippur-war-when-israels-arabs-didnt-rise-up/"
         ],
         "matchedUrls": [
+          "https://www.iwm.org.uk/collections/item/object/205117938",
           "https://commons.wikimedia.org/wiki/File:0001_FL151618144.jpg",
           "https://www.amutakesher.org.il/_Uploads/dbsAttachedFiles/Signal_Corps_Yom_Kippur_War_Eng_2.03.pdf",
           "https://www.timesofisrael.com/the-yom-kippur-war-when-israels-arabs-didnt-rise-up/"
         ],
-        "missingUrls": [
-          "https://www.iwm.org.uk/collections/item/object/205117938"
-        ],
-        "ready": false
+        "missingUrls": [],
+        "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "military_signals_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 341,
+              "name": "Walk Slowly and Look Around",
+              "key": "Walk_Slowly_and_Look_Around",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 56,
+              "name": "Stand and Chat",
+              "key": "Stand_and_Chat",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "MISSING_SOURCE_REGISTER"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 11,
@@ -937,35 +1441,83 @@
       "sourceRegister": {
         "registerPath": "research/source_register.csv",
         "registerExists": true,
-        "sourceIds": [],
-        "matchedIds": [],
+        "sourceIds": [
+          "REF-CIV-EGY-CHILD-COMPARATORS"
+        ],
+        "matchedIds": [
+          "REF-CIV-EGY-CHILD-COMPARATORS"
+        ],
         "missingIds": [],
         "sourceUrls": [],
         "matchedUrls": [],
         "missingUrls": [],
-        "ready": false
+        "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "SOURCE_REGISTER_LINK_REQUIRED",
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "civilian_child_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 14,
+              "name": "Run 2",
+              "key": "Run_02",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 28,
+              "name": "Big Wave Hello",
+              "key": "Big_Wave_Hello",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "MISSING_SOURCE_REGISTER"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 13,
@@ -1022,34 +1574,85 @@
           "https://findingaids.library.nyu.edu/akkasah/ad_mc_002/all/"
         ],
         "matchedUrls": [
-          "https://archivesspace.nyuad.nyu.edu/repositories/3/digital_objects/1638"
-        ],
-        "missingUrls": [
+          "https://archivesspace.nyuad.nyu.edu/repositories/3/digital_objects/1638",
           "https://findingaids.library.nyu.edu/akkasah/ad_mc_002/all/"
         ],
-        "ready": false
+        "missingUrls": [],
+        "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
         ],
-        "referenceOverride": "v002"
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "civilian_adult_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 28,
+              "name": "Big Wave Hello",
+              "key": "Big_Wave_Hello",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 56,
+              "name": "Stand and Chat",
+              "key": "Stand_and_Chat",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 341,
+              "name": "Walk Slowly and Look Around",
+              "key": "Walk_Slowly_and_Look_Around",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "referenceOverride": "v002",
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "MISSING_SOURCE_REGISTER"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 14,
@@ -1101,33 +1704,84 @@
           "https://findingaids.library.nyu.edu/akkasah/ad_mc_002/all/"
         ],
         "matchedUrls": [
-          "https://archivesspace.nyuad.nyu.edu/repositories/3/archival_objects/1284"
-        ],
-        "missingUrls": [
+          "https://archivesspace.nyuad.nyu.edu/repositories/3/archival_objects/1284",
           "https://findingaids.library.nyu.edu/akkasah/ad_mc_002/all/"
         ],
-        "ready": false
+        "missingUrls": [],
+        "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "civilian_older_adult_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 553,
+              "name": "Elderly Shaky Walk",
+              "key": "Elderly_Shaky_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 341,
+              "name": "Walk Slowly and Look Around",
+              "key": "Walk_Slowly_and_Look_Around",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 56,
+              "name": "Stand and Chat",
+              "key": "Stand_and_Chat",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "MISSING_SOURCE_REGISTER"
+      "blockers": [],
+      "status": "READY"
     },
     {
       "index": 15,
@@ -1239,34 +1893,90 @@
       "sourceRegister": {
         "registerPath": "research/source_register.csv",
         "registerExists": true,
-        "sourceIds": [],
-        "matchedIds": [],
+        "sourceIds": [
+          "REF-CIV-ISR-1967-OLDER-CATALOG"
+        ],
+        "matchedIds": [
+          "REF-CIV-ISR-1967-OLDER-CATALOG"
+        ],
         "missingIds": [],
         "sourceUrls": [],
         "matchedUrls": [],
         "missingUrls": [],
-        "ready": false
+        "ready": true
       },
       "configuration": {
-        "status": "NEEDS_CONFIGURATION",
-        "rigType": null,
-        "operations": [],
-        "generation": null,
-        "animationPackage": null,
-        "configurationBlockers": [
-          "RIG_TYPE_NOT_VERIFIED",
-          "ACTION_IDS_NOT_VERIFIED"
-        ]
+        "status": "CONFIGURED",
+        "rigType": "biped",
+        "operations": [
+          "image-to-3d",
+          "rigging-check",
+          "rigging",
+          "animation"
+        ],
+        "generation": {
+          "aiModel": "meshy-t2.5",
+          "textureModel": "meshy-n1",
+          "targetPolycount": 15000,
+          "outputFormat": "glb"
+        },
+        "animationPackage": {
+          "verified": true,
+          "presetId": "civilian_older_adult_biped_v1",
+          "verifiedOn": "2026-12-19",
+          "sourceLibrary": "00_Project_Control/MESHY_ANIMATION_LIBRARY.json",
+          "rigType": "biped",
+          "actions": [
+            {
+              "actionId": 0,
+              "name": "Idle",
+              "key": "Idle",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 30,
+              "name": "Casual Walk",
+              "key": "Casual_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 553,
+              "name": "Elderly Shaky Walk",
+              "key": "Elderly_Shaky_Walk",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 341,
+              "name": "Walk Slowly and Look Around",
+              "key": "Walk_Slowly_and_Look_Around",
+              "rigType": "biped",
+              "verified": true
+            },
+            {
+              "actionId": 56,
+              "name": "Stand and Chat",
+              "key": "Stand_and_Chat",
+              "rigType": "biped",
+              "verified": true
+            }
+          ]
+        },
+        "configurationEvidence": {
+          "verifiedOn": "2026-12-19",
+          "animationSource": "Authenticated official Meshy API v2 animation-library GET response; no paid task submitted for lookup.",
+          "riggingNote": "Biped is the planned humanoid rig type; paid Rigging Check determines actual model eligibility before rigging.",
+          "generationPriceBasis": "Official published standalone T2.5/N1 price; not a guaranteed bundled workflow price."
+        }
       },
       "existing": {
         "glbFiles": [],
         "tasks": []
       },
-      "blockers": [
-        "SOURCE_REGISTER_ENTRY_MISSING_OR_UNMATCHED",
-        "CHARACTER_CONFIGURATION_INCOMPLETE"
-      ],
-      "status": "MISSING_SOURCE_REGISTER"
+      "blockers": [],
+      "status": "READY"
     }
   ],
   "noExternalMeshyRequests": true

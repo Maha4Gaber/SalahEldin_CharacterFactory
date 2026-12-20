@@ -1,37 +1,42 @@
 # Production Progress
 
-## Latest batch controller implementation update (2026-12-19)
+## Latest authorized batch execution and QC update (2026-12-19)
 
-- The 16 exact IDs from `characters/first.txt` are recorded in
-  `Character_3D_Batch_Manifest.json`. The manifest is `PREFLIGHT_BLOCKED`;
-  there is no production or GitHub delivery authorization.
-- Local preflight: Master Catalog 139; 14/16 batch references approved with
-  matching checksums; 14 active queue entries; 0/16 production-ready; seven
-  source-register gaps; all 16 character profiles need verified rig/action
-  configuration; two IDs are blocked by catalog/queue/reference issues.
-- No GLB exists under the 16 requested character output folders. The five
-  pre-existing A01 GLBs in the wider workspace were not modified.
-- The non-billable estimate records unknown costs for all 16 characters, with
-  a null total. No live balance check was made; no paid or delivery approval
-  was created.
-- `scripts/batch-production.mjs` now implements preflight, cost gating,
-  manifest-bound batch authorization, sequential task checkpointing/resume,
-  no-overwrite output handling, Blender 3.6 QC, final acceptance, and separate
-  Git/LFS delivery authorization.
-- Validation: 36/36 fake-runner batch tests and 9/9 existing A01 controller
-  tests passed. Blender 3.6.23 smoke-tested the generic QC script on a
-  disposable animated GLB, producing seven samples, eight screenshots, a
-  contact sheet, overview, and report. No production GLB was run through batch
-  QC.
-- Git delivery now keeps approval and verification records local-only and
-  ignored; the post-push flow does not mutate the approved manifest or
-  production authorization. No fetch, commit, push, or remote verification was
-  performed.
-- No Meshy CLI/API task, balance query, authentication flow, credit spend,
-  purchase, or subscription change was performed.
+- Batch `BATCH-20261219-001`: exact 16-ID manifest unchanged; 14 eligible and
+  two blocked/excluded. Estimate 483 credits; actual spend 483; authorization
+  ceiling 816, now consumed. No character substitution.
+- Live balance: 1,404 before production and 921 after production. No purchase
+  or subscription change.
+- All 14 eligible characters completed Image-to-3D, rigging check, rigging,
+  and their configured animation packages. All 56 paid task IDs and 14
+  animation input action lists are recorded in the request checkpoint. The two
+  accepted tasks whose CLI responses were not initially parsed were recovered
+  from the local operation journal and remote task API; neither was
+  resubmitted.
+- All 14 outputs passed structural GLB validation. Blender `3.6.23` QC matched
+  63/63 expected action IDs and tested seven frames per action (441 action
+  samples). All actions passed automated frame checks; there were no hard
+  failures, exceptions, or geometry flags.
+- Evidence generated: 63 contact sheets, 14 overviews, and 504 PNG
+  screenshots (front at all seven sampled frames, plus a side view at the
+  midpoint). All 14 characters remain `NEEDS_VISUAL_REVIEW`; automated checks
+  do not prove clothing appearance, absence of clipping, equipment semantics,
+  or final visual fidelity.
+- Corrected QC handoff to require verified task action IDs and match the full
+  package before running; a zero-action package now fails instead of producing
+  a success-shaped automated result. QC may be rerun after visual-review
+  status without creating any paid tasks.
+- Batch tests: 42/42 passed; A01 regression tests: 9/9 passed. The first
+  character's earlier empty-action QC report remains preserved in the initial
+  report directory; the corrected report is the checkpoint's `_attempt_01`
+  path.
+- No paid task was retried. The blocked IDs remain excluded. No reference,
+  catalog, or pre-existing A01 GLB was changed. No Git commit/push or delivery
+  verification occurred.
 
-The earlier sections below are historical snapshots; use this implementation
-update and the current batch manifest/preflight for present status.
+The earlier sections below are historical snapshots; the task checkpoint at
+`00_Project_Control/3D_Batch_Requests/BATCH-20261219-001/` is authoritative
+for task IDs and report paths.
 
 ## Historical — Project Plan v4.0 batch production preparation (2026-12-19)
 

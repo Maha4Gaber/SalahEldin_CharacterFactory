@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "characterId": "POL_EGY_1973_PATROL_OFFICER_A01",
+  "rigType": "biped",
+  "expectedActions": [
+    {
+      "actionId": 0,
+      "name": "Idle",
+      "key": "Idle",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 30,
+      "name": "Casual Walk",
+      "key": "Casual_Walk",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 341,
+      "name": "Walk Slowly and Look Around",
+      "key": "Walk_Slowly_and_Look_Around",
+      "rigType": "biped",
+      "verified": true
+    },
+    {
+      "actionId": 56,
+      "name": "Stand and Chat",
+      "key": "Stand_and_Chat",
+      "rigType": "biped",
+      "verified": true
+    }
+  ],
+  "inputs": [
+    {
+      "path": "E:\\Games\\SalahEldin_CharacterFactory\\characters\\egyptian\\POL_EGY_1973_PATROL_OFFICER_A01\\Animation\\POL_EGY_1973_PATROL_OFFICER_A01_ANIMATED_v001.glb",
+      "actionIds": [
+        0,
+        30,
+        341,
+        56
+      ]
+    }
+  ]
+}
